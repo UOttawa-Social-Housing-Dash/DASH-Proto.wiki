@@ -3,26 +3,26 @@
 
 The first step involved setting up a Microsoft Azure account on [Azure Portal](https://portal.azure.com/#home), which required the creation of a secure and manageable cloud environment. The team created an Azure subscription, configured access controls, and established billing and monitoring mechanisms. 
 The Process of setting Up:
-* Select SQL servers
+>  Select SQL servers
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/7306e69b-a66b-4358-b830-5cde641ea4e2)
 
-* Create New Server whith the basic setup
+ > Create New Server whith the basic setup
   We set the server name as "dash-admin"
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/792db077-770f-4730-a726-77c909f60657)
-**Select  authentication method
+> > Select  authentication method
 To edit the database, it's essential to connect to a SQL management tool, such as SQL Server Management Studio (SSMS).
 In the "Create SQL Database Server" window, opt for "SQL authentication" as the chosen authentication method. See the image below for reference:
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/fe1b149b-9eda-4236-8b99-e618aad0c201)
  (Please note that for accounts not linked to Microsoft, Azure Active Directory (Azure AD) authentication will not be available as an option. Therefore, you should depend on SQL authentication as the alternative method.)
 
-* Select SQL database
+> Select SQL database
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e283a817-f36c-4615-9d63-2b40fa91acfb)
 
-* Create New Database with the basic setup
+> Create New Database with the basic setup
   We set the server name as "dash-admin" and the database"dash-project (dash-admin/dash-project)"
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/73b8fbb3-93e9-46f2-b009-1ff72ee9f5ba)
@@ -32,33 +32,40 @@ This is the information regarding the creation of the database.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/bb14a057-7312-4981-9d52-a32b0912883b)
 
 -The server name "dash-admin.database.windows.net" will be needed to connect a management tool to the server.
+
 -The database password becomes visible during its initial creation, but it's important to note that you can reset it using this interface.
+
 -The essential connection string required for the application to establish a connection is accessable in this information page.
+
 -When creating a new database, it's recommended to optimize cost efficiency by selecting the DTU-based purchasing model and setting it to "basic" in the Compute and Storage configuration.
 
 ##  Connecting SQL database to Microsoft SQL Server Management Studio
 To edit the database, it's essential to connect to a SQL management tool, such as SQL Server Management Studio (SSMS).These spteps are requied  for connecting Azure SQL database  to Microsoft SQL Server Management Studio.
-* Granting Access to Your Database
-**After the database has been created, you can access it. Select The SQL database (dash-project (dash-admin/dash-project))
+>Granting Access to Your Database
+> > After the database has been created, you can access it. Select The SQL database (dash-project (dash-admin/dash-project))
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/f4fd1216-5562-4cca-a2dd-4672aed59be7)
 
-**navigate To  “Set server firewall”
+> > navigate To  “Set server firewall”
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/44ffba97-7790-4a10-a2fb-edfc590ee4d4)
 
-**In public access choose "Selected Networks"
+> > In public access choose "Selected Networks"
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/38a68f08-71c4-43a1-91c9-870c6f36af62)
 
-** Add a Firewall Rules and Save.
+> >  Add a Firewall Rules and Save.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/aa9e3166-116c-40f6-a18d-b4ca96977d13)
 
-**connect to microsoft sql server management studio
+> > connect to microsoft sql server management studio
 Find the server name in the connection string. 
 
-![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/601cda3c-19a0-4dd8-8ee2-8b9f3f7bd3e3)
-Use the username and password created in "Select  authentication method" step
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/0cb237a8-30ff-42d6-a95f-8bd6003dd889)
+
+Use the username and password created in "Select  authentication method" step
+
+
+
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/601cda3c-19a0-4dd8-8ee2-8b9f3f7bd3e3)
 
 
