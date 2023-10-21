@@ -1,5 +1,31 @@
 The data framework for the DASH system is designed to centralize and organize social housing-related information, enabling stakeholders to access and analyze critical data for better-informed decisions. The framework consists of several interconnected tables, each serving a specific purpose within the system. These tables include information about individuals, housing units, housing applications, disabilities, diverse statuses, and more. 
 This is an  overview of the related tables and  their responsibilities:
+
+## household Table:
+
+> ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/456f46df-d1f8-400f-b819-c7ee8ea349ae)
+ 
+> **Responsibility:** Manages information about households.
+
+> **Reason for Existence:**To store information about households associated with individuals, occupations, and housing applications.
+
+> **Relations**
+> >This table refers to each family. Each individual in the individual table should have one household ID, while the housing application table and the occupation table store the household ID to track the status of each family.
+
+ > > >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e722cd72-8a5a-42ff-b4f6-cc1f78578b1e)
+
+## HousingApplication Table:
+
+> 
+
+> **Responsibility:** Manages housing applications.
+
+>** To store information about housing applications, their states, and related details. When a household submits an application, this table is used to track it through the 'state' field. Each time the state changes, the date of entry into that state is recorded in the "enterStateDate" field. For example, when a household's application is approved, its state changes to "awaiting," and when the household settles in social housing, its state changes to "living," and so on. The household can also populate the fields "BeforeSettlePlaceType" and "AfterMoveOutPlaceType," which refer to the place of residence before settling in social housing and the destination after moving out of social housing.
+
+> **Relations**
+> >
+
+
 ## Individual Table 
 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/dc943209-d160-4483-a7a4-2290db8f73bb)
