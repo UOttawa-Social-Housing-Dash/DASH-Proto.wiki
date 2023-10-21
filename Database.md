@@ -69,3 +69,27 @@ Use the username and password created in "Select  authentication method" step
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/601cda3c-19a0-4dd8-8ee2-8b9f3f7bd3e3)
 
 
+# Database Design and Relationships
+
+We actively worked on acquiring expertise in the art of designing database tables and creating appropriate relationships to ensure they are well-suited for use in analytics tools.Key achievements in this area include:
+
+## 1. Data Modeling
+
+It started by thoroughly analyzing the data requirements of the DASH system. This involved identifying key entities, attributes, and their relationships. The data modeling process resulted in the creation of a comprehensive database schema that accurately represents the social housing offers and demands. Entity-Relationship Diagrams (ERDs) were used to visually depict these relationships.
+
+## 2.Normalization
+
+Normalization is a fundamental concept in database design. The team applied normalization techniques to eliminate data redundancy and ensure data integrity. By breaking down data into smaller, related tables and establishing appropriate relationships, the database was optimized for efficiency and maintainability.
+
+## 3.Data Validation and Constraints
+
+To ensure data accuracy and consistency, the team implemented data validation rules and constraints within the database schema. This included defining data types, unique constraints, and foreign key relationships. These measures contributed to the reliability of the data stored in the DASH system.
+
+## 4. Scalability Considerations
+
+In addition to designing the database schema for current requirements, the team considered future scalability needs. This involved making design choices that would allow the system to accommodate growing data volumes and evolving analytics requirements.
+
+> This is The Database diagram provided for DASH project
+
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/b02eb899-2463-47f0-92b4-e44902f3be4e)
+
