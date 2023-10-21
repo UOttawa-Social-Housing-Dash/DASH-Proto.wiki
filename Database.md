@@ -93,7 +93,7 @@ To ensure data accuracy and consistency, the team implemented data validation ru
 
 In addition to designing the database schema for current requirements, the team considered future scalability needs. This involved making design choices that would allow the system to accommodate growing data volumes and evolving analytics requirements.
 
-> This is The Database diagram provided for DASH project
+> This is The First version of Database diagram provided for DASH project
 
 
 ![drawSQL-dash-project-export-2023-10-21](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2d3eaa75-7e7d-4cdd-b481-e26808c1b7ad)
