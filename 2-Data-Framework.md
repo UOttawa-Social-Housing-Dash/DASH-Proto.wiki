@@ -10,7 +10,7 @@ This is an  overview of the related tables and  their responsibilities:
 
 > **Relations**
 > > This table has 1 foreign key (household ID).Since each individual is associated with one household ID, and multiple individuals can belong to the same household, a many-to-one relationship between the individual table and the household table has been designed. "Individual" refers to each member of a family, and "household" refers to that family.
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/49d5545f-202b-47b0-8a9a-31c903b517d9)
+> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/34723204-59ae-4488-a6cb-12e907eb7b2e)
 
 > > As each individual can have multiple disabilities and require various types of disability support, the 'individual' table should establish a connection to the 'disabilitySupport' table using a junction table called 'individualDisability.' Similarly, the same process applies to 'DiverseStatus,' and it should be connected using a junction table named 'IndividualDiverseStatus.
  
