@@ -18,13 +18,29 @@ This is an  overview of the related tables and  their responsibilities:
 
 ## individualDisability Table 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2fb9a0fc-8b49-453d-9aa5-08951a63f42a)
+
 >**Responsibility:** Manages disability Support of individuals.
+
 >**Reason for Existence:** To store information about an individual's disabilities, linking them to specific disability support types.
+
 > **Relations**
+
 > >As each individual can have multiple disabilities and require various types of disability support, the 'individual' table should establish a connection to the 'disabilitySupport' table using a junction table called 'individualDisability'.To design a database where an individual can have more than one disability, we should normalize the database design by creating a many-to-many relationship between individual Table and disabilitySupport table. We can create a junction table that links the these two tables.
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/ad72d0bb-ae57-476e-8957-9e16b9427d3f)
 
+## individualDiverseStatus Table 
+> ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/1b2a3da1-c6be-4203-b8f6-5841b6c490f8)
+
+>**Responsibility:** manages the diverse status of individuals.
+
+>**Reason for Existence:** To store information about an individual's diverse status, linking them to specific types of diversity.
+
+> **Relations**
+
+> >As each individual can have multiple diversities, the 'individual' table should establish a connection to the 'DiverseStatus' table using a junction table called 'individualDiverseStatus'.To design a database where an individual can have more than one diversity, we should normalize the database design by creating a many-to-many relationship between individual Table and DiverseStatus table. We can create a junction table that links the these two tables.
+
+> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/36d481fa-4ef3-483d-aaa5-947756613e48)
 
 
 
