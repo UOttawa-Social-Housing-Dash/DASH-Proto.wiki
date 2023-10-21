@@ -91,5 +91,5 @@ In addition to designing the database schema for current requirements, the team 
 
 > This is The Database diagram provided for DASH project
 
-![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/b02eb899-2463-47f0-92b4-e44902f3be4e)
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/3f1a456c-9cd9-4860-8d84-a5f52e68f4cd)
 
