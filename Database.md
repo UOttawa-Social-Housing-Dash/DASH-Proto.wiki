@@ -68,6 +68,10 @@ Use the username and password created in "Select  authentication method" step
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/601cda3c-19a0-4dd8-8ee2-8b9f3f7bd3e3)
 
+> We can create tables and edit them by SSMS.
+
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/27364ff8-f4be-48c6-97e5-b46a409de236)
+
 
 # Database Design and Relationships
 
