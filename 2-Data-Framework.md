@@ -30,6 +30,25 @@ This is an  overview of the related tables and  their responsibilities:
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/a406893a-b81c-40be-bc32-40f7a6b212e9)
 
+## HousingRegistry Table
+
+
+>![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/fdf83ee8-0228-450a-a3f4-eb40f1d37990)
+
+
+
+
+> **Responsibility:** Manages housing registries.
+
+>**Reason for Existence:** To track housing registries associated with housing units and applications.
+
+> **Relations**
+
+> >
+> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/7e214db4-aaaa-47c6-98b8-faf85ee1fb57)
+
+
+
 ## HousingUnit Table
 
 
@@ -43,10 +62,9 @@ This is an  overview of the related tables and  their responsibilities:
 
 > **Relations**
 
-> >This table have 1 forien key(registryID).Foreign Key to the "HousingRegistry" table.
+> >This table has 1 foreign key (registryID), which is a foreign key referencing the 'HousingRegistry' table.
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/4f280310-6904-4a43-bcb7-9d19da8ba09c)
-
 
 
 
