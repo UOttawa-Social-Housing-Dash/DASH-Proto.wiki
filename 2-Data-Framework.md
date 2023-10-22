@@ -1,7 +1,7 @@
 The data framework for the DASH system is designed to centralize and organize social housing-related information, enabling stakeholders to access and analyze critical data for better-informed decisions. The framework consists of several interconnected tables, each serving a specific purpose within the system. These tables include information about individuals, housing units, housing applications, disabilities, diverse statuses, and more. 
 This is an  overview of the related tables and  their responsibilities:
 
-## household Table:
+## Household Table
 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/456f46df-d1f8-400f-b819-c7ee8ea349ae)
  
@@ -14,7 +14,7 @@ This is an  overview of the related tables and  their responsibilities:
 
  > > >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e722cd72-8a5a-42ff-b4f6-cc1f78578b1e)
 
-## HousingApplication Table:
+## HousingApplication Table
 
 
 >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/9341b346-dc9c-42fd-9da5-60333a64c9c7)
@@ -29,6 +29,25 @@ This is an  overview of the related tables and  their responsibilities:
 > >This table has 2 forien key.householdID (Foreign Key to the "household" table) .registryID (Foreign Key to the "HousingRegistry" table)
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/a406893a-b81c-40be-bc32-40f7a6b212e9)
+
+## HousingUnit Table
+
+
+>![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/d5610922-3c61-4b07-bf4d-6cd31c6ce2df)
+
+
+
+> **Responsibility:** Manages housing units and their attributes.
+
+>**Reason for Existence:** To store detailed information about housing units available for social housing.
+
+> **Relations**
+
+> >This table have 1 forien key(registryID).Foreign Key to the "HousingRegistry" table.
+
+> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/4f280310-6904-4a43-bcb7-9d19da8ba09c)
+
+
 
 
 ## Individual Table 
