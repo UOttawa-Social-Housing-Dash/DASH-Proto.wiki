@@ -32,29 +32,23 @@ This is an  overview of the related tables and  their responsibilities:
 
 ## HousingRegistry Table
 
-
 >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/fdf83ee8-0228-450a-a3f4-eb40f1d37990)
-
-
-
 
 > **Responsibility:** Manages housing registries.
 
->**Reason for Existence:** To track housing registries associated with housing units and applications.
+>**Reason for Existence:** To track housing registries associated with housing units and applications.Non-profit housing providers registered with Social housing registry.
 
 > **Relations**
 
-> >
+> > Housing providers can register more than one housing unit.
+
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/7e214db4-aaaa-47c6-98b8-faf85ee1fb57)
 
 
 
 ## HousingUnit Table
 
-
 >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/d5610922-3c61-4b07-bf4d-6cd31c6ce2df)
-
-
 
 > **Responsibility:** Manages housing units and their attributes.
 
@@ -66,7 +60,20 @@ This is an  overview of the related tables and  their responsibilities:
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/4f280310-6904-4a43-bcb7-9d19da8ba09c)
 
+## Occupation Table
 
+>![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2992a6cf-9316-47f0-8f7a-1134c8d06865)
+
+
+> **Responsibility:** Records occupation details.
+
+>**Reason for Existence:** To store information about individuals' occupations and their association with households and housing units.
+
+> **Relations**
+
+> > This table has 2 forien key.Foreign Key to the "household" table and Foreign Key to the "housingUnit" table.
+
+> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e5410d5a-a735-4f17-ab9c-1f22f62aecfd)
 
 ## Individual Table 
 
