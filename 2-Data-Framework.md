@@ -11,11 +11,11 @@ This is an  overview of the related tables and  their responsibilities:
 
 > **Relations**
 > >This table refers to each family. Each individual in the individual table should have one household ID, while the housing application table and the occupation table store the household ID to track the status of each family.
-> **data dictionary**
-
-* household ID :Unique identifier for each household. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
 
  > > >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e722cd72-8a5a-42ff-b4f6-cc1f78578b1e)
+
+ > **data dictionary**
+> > *householdID:Unique identifier for each household. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
 
 ## HousingApplication Table
 
