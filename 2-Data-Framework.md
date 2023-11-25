@@ -127,10 +127,10 @@ This is an  overview of the related tables and  their responsibilities:
 > **Data Dictionary**
 
 > > * individualID: Serves as the unique identifier for each individual.
-> > * yearOfBirth: The year of birth of the individual. Must be between 1950 and 2006.
+> > * yearOfBirth: The year of birth of the individual.
 > > * householdID: Links to the Household table, identifying the household to which the individual belongs.
 > > * CitizenshipStatus: Indicates the citizenship status of the individual.
-> > * yearOfDeath: The year of death of the individual. Must be greater than the year of birth and before 2023.
+> > * yearOfDeath: The year of death of the individual. Must be greater than the year of birth.
 > > * GenderType: Describes the gender of the individual.
 > > * diverseStatus: Provides information about the diverse status of the individual.
 
