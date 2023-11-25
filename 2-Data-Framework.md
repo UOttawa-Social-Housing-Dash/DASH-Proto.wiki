@@ -75,7 +75,7 @@ This is an  overview of the related tables and  their responsibilities:
 
 > **Data Dictionary**
 > > * housingUnitID: Serves as the unique identifier for each housing unit. The bigint type allows for a very large range of values, accommodating a vast number of entries.
-> > * unitType: Describes the type of housing unit (e.g., apartment, house, condo).
+> > * unitType: Describes the type of housing unit.
 > > * registryID: Links to an entry in the HousingRegistry table, indicating the registry the unit is associated with.
 > > * address: Provides the full address of the housing unit.
 > > * city: The city where the housing unit is located.
