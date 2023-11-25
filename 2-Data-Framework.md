@@ -100,6 +100,14 @@ This is an  overview of the related tables and  their responsibilities:
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e5410d5a-a735-4f17-ab9c-1f22f62aecfd)
 
+> **Data Dictionary**
+> > * registryID: Connects each occupation record to an entry in the HousingRegistry table.
+> > * OccupationID: Serves as the unique identifier for each occupation record.
+> > * startDate: The date when the occupation of the housing unit started.
+> > * endDate: The date when the occupation of the housing unit ended.
+> > * householdID: Links to the Household table, identifying the household involved in the occupation.
+> > * housingUnitID: Associates the occupation record with a specific housing unit from the HousingUnit table.
+
 ## Individual Table 
 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/dc943209-d160-4483-a7a4-2290db8f73bb)
