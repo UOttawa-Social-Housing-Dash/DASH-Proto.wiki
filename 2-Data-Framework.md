@@ -56,7 +56,8 @@ This is an  overview of the related tables and  their responsibilities:
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/7e214db4-aaaa-47c6-98b8-faf85ee1fb57)
 
-
+> **Data Dictionary**
+> * registryID:Acts as the unique identifier for each entry in the HousingRegistry. The use of bigint as the data type suggests a capacity for a very large range of unique values, accommodating a vast number of entries.
 
 ## HousingUnit Table
 
