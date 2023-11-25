@@ -148,6 +148,11 @@ This is an  overview of the related tables and  their responsibilities:
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/ad72d0bb-ae57-476e-8957-9e16b9427d3f)
 
+> **Data Dictionary**
+> > * IndividualDisabilityId: Serves as the unique identifier for each record in the IndividualDisability table.
+> > * individualID: Links to the Individual table, identifying the individual associated with the disability record.
+> > * DisabilitySuportTypeID: Associates the record with a specific type of disability support, linking to the DisabilitySupportType table.
+
 ## individualDiverseStatus Table 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/1b2a3da1-c6be-4203-b8f6-5841b6c490f8)
 
