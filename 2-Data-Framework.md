@@ -73,6 +73,18 @@ This is an  overview of the related tables and  their responsibilities:
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/4f280310-6904-4a43-bcb7-9d19da8ba09c)
 
+> **Data Dictionary**
+> > * housingUnitID: Serves as the unique identifier for each housing unit. The bigint type allows for a very large range of values, accommodating a vast number of entries.
+> > * unitType: Describes the type of housing unit (e.g., apartment, house, condo).
+> > * registryID: Links to an entry in the HousingRegistry table, indicating the registry the unit is associated with.
+> > * address: Provides the full address of the housing unit.
+> > * city: The city where the housing unit is located.
+> > * province: The province where the housing unit is located.
+> > * postalCode: The postal code of the housing unit's location.
+> > * numberOfBedrooms: Specifies the number of bedrooms in the housing unit.
+> > * wheelchairAccessible: Indicates whether the housing unit is wheelchair accessible (1 for yes, 0 for no).
+
+
 ## Occupation Table
 
 >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2992a6cf-9316-47f0-8f7a-1134c8d06865)
