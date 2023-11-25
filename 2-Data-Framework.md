@@ -34,11 +34,11 @@ This is an  overview of the related tables and  their responsibilities:
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/a406893a-b81c-40be-bc32-40f7a6b212e9)
 
 > **Data Dictionary**
-> > * applicationID (Primary Key) :Serves as the unique identifier for each housing application. The bigint type allows for a very large range of values.
-> > * householdID (Foreign Key to the "household" table):Links to the householdID in the Household table. It identifies the household associated with the housing application.
-> > * registryID (Foreign Key to the "HousingRegistry" table):Associates the application with an entry in the HousingRegistry table, linking to the specific housing registry.
-> > * state :Represents the current state of the housing application. The nvarchar type supports Unicode characters.
-> > * enterStateDate:Indicates the date when the current state of the application was set.
+> > * applicationID: Acts as the unique identifier for each housing application.
+> > * householdID : Links to the Household table, identifying the household associated with the housing application.
+> > * registryID: Connects the application to an entry in the HousingRegistry table, indicating the registry to which it belongs.
+> > * State: Represents the current state or status of the housing application.
+> > * enterStateDate: The date when the application entered its current state.
 > > * BeforeSettlePlaceType:Describes the type of place where the applicant resided before applying.
 > > * AfterMoveOutPlaceType:Describes the type of place where the applicant  resides after moving out.
 
