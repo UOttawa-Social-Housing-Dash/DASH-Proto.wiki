@@ -124,6 +124,17 @@ This is an  overview of the related tables and  their responsibilities:
  
 > > >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/c90f7c84-a647-49f6-8fb0-ac67dc8337bc)
 
+> **Data Dictionary**
+
+> > * individualID: Serves as the unique identifier for each individual.
+> > * yearOfBirth: The year of birth of the individual. Must be between 1950 and 2006.
+> > * householdID: Links to the Household table, identifying the household to which the individual belongs.
+> > * CitizenshipStatus: Indicates the citizenship status of the individual.
+> > * yearOfDeath: The year of death of the individual. Must be greater than the year of birth and before 2023.
+> > * GenderType: Describes the gender of the individual.
+> > * diverseStatus: Provides information about the diverse status of the individual.
+
+
 ## individualDisability Table 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2fb9a0fc-8b49-453d-9aa5-08951a63f42a)
 
