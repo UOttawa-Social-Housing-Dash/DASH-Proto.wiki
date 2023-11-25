@@ -7,7 +7,7 @@ This is an  overview of the related tables and  their responsibilities:
  
 > **Responsibility:** Manages information about households.
 
-> **Reason for Existence:**To store information about households associated with individuals, occupations, and housing applications.
+>**Reason for Existence:**To store information about households associated with individuals, occupations, and housing applications.
 
 > **Relations**
 > >This table refers to each family. Each individual in the individual table should have one household ID, while the housing application table and the occupation table store the household ID to track the status of each family.
@@ -15,7 +15,7 @@ This is an  overview of the related tables and  their responsibilities:
  > > >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e722cd72-8a5a-42ff-b4f6-cc1f78578b1e)
 
  > **data dictionary**
-> > *householdID:Unique identifier for each household. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
+> >*  householdID: Unique identifier for each household. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
 
 ## HousingApplication Table
 
@@ -32,6 +32,15 @@ This is an  overview of the related tables and  their responsibilities:
 > >This table has 2 forien key.householdID (Foreign Key to the "household" table) .registryID (Foreign Key to the "HousingRegistry" table)
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/a406893a-b81c-40be-bc32-40f7a6b212e9)
+
+> **Data Dictionary**
+> > * applicationID (Primary Key) :Serves as the unique identifier for each housing application. The bigint type allows for a very large range of values.
+* householdID (Foreign Key to the "household" table):Links to the householdID in the Household table. It identifies the household associated with the housing application.
+* registryID (Foreign Key to the "HousingRegistry" table):Associates the application with an entry in the HousingRegistry table, linking to the specific housing registry.
+* state :Represents the current state of the housing application. The nvarchar type supports Unicode characters.
+* enterStateDate:Indicates the date when the current state of the application was set.
+* BeforeSettlePlaceType:Describes the type of place where the applicant resided before applying.
+* AfterMoveOutPlaceType:Describes the type of place where the applicant  resides after moving out.
 
 ## HousingRegistry Table
 
