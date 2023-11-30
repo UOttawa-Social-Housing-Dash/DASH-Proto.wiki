@@ -1,6 +1,6 @@
 # Cloud Technology Creation
 ## Azure Account Setup
-
+ 
 The first step involved setting up a Microsoft Azure account on [Azure Portal](https://portal.azure.com/#home), which required the creation of a secure and manageable cloud environment. The team created an Azure subscription, configured access controls, and established billing and monitoring mechanisms. 
 The Process of setting Up:
 >  Select SQL servers
