@@ -7,7 +7,7 @@ The Process of setting Up:
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/7306e69b-a66b-4358-b830-5cde641ea4e2)
 
- > Create New Server whith the basic setup
+ > Create New Server with the basic setup
   We set the server name as "dash-admin"
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/792db077-770f-4730-a726-77c909f60657)
