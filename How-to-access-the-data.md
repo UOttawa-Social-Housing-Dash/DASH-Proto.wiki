@@ -33,7 +33,5 @@ A final report summarizing the results is anticipated to be released in 2023.The
 
 4. Handling Data: The process involves ensuring secure transmission and storage of data, implementing efficient comparison methods between IDs, and ensuring that data anonymization processes are irreversible – for this we need to implement the Data Anonymization requirements & Hash Function requirements.
 
-5. Technical Requirements: Understanding and meeting the technical requirements for data access, including software and hardware necessities, secure data transmission protocols, and encrypted data storage, is essential.
-
-6. Collaboration with ESDC: Since ESDC receives all the necessary data, collaborating with them could be a viable way to access the required information without directly asking it from HIFIS – the first step to it – it’s our meeting with Ziad.
+5. Collaboration with ESDC: Since ESDC receives all the necessary data, collaborating with them could be a viable way to access the required information without directly asking it from HIFIS – the first step to it – it’s our meeting with Ziad.
 
