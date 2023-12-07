@@ -5,7 +5,6 @@
 Data collected through HIFIS supports the creation of key reports on the national state of homelessness, such as the [National Shelter Study](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/publications-eng.html). Other examples of National Homelessness Information Initiative reports include:
 * [Shelter Capacity Report](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/publications-eng.html)
 * [National Coordinated Point-in-Time Counts](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/publications-eng.html)
-**Shelter Capacity Report**
 * [Homelessness Data Snapshot: The National Shelter Study 2020 Update](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/data-shelter-2020-donnees-refuge-eng.html)
 * [Homelessness data snapshot: Homelessness experienced by Newcomers to Canada](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/data-newcomers-donnees-nouveaux-arrivants-eng.html)
 * [Homelessness data snapshot: Veteran homelessness in Canada](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/data-veterans-donnees-eng.html)
@@ -23,13 +22,13 @@ A final report summarizing the results is anticipated to be released in 2023.The
 
 # Accessing Data from HIFIS
 
-* 1.     Signing Required Agreements: Communities must sign specific agreements to use HIFIS and share data. These include:
-* a.     Data Provision Agreement (DPA): Between the HIFIS Lead organization and ESDC, detailing roles, responsibilities, and authorizing ESDC’s collection of non-directly identifiable export fields.
-* b.     Community Data Sharing Agreement (CDSA): Developed by the HIFIS Lead organization, this agreement is between the HIFIS Lead organization and service providers in the community.
-* c.     Client Consent Form (CCF): This form is developed by the HIFIS Lead organization or during the Coordinated Access process. It is an agreement between service providers or Coordinated Access system agencies and the client, authorizing the collection, use, and disclosure of personal information.
-* 2. Data Fields and Privacy Compliance: The non-directly identifiable export fields are mandatory data fields collected through HIFIS and exported to ESDC each quarter. This data includes service provider information, client information, shelter stay information, and turn-away information. The data export process involves a hashing algorithm that produces a randomized unique character identifier, ensuring that datasets cannot be reversed or re-identified once encrypted and exported to ESDC.
-* 3. Legal and Ethical Considerations: It is crucial to comply with local, state, or federal privacy laws to ensure the data sharing does not violate any regulations. This includes understanding the flow of data between entities and adhering to privacy standards.
-* 4. Handling Data: The process involves ensuring secure transmission and storage of data, implementing efficient comparison methods between IDs, and ensuring that data anonymization processes are irreversible – for this we need to implement the Data Anonymization requirements & Hash Function requirements.
-* 5. Technical Requirements: Understanding and meeting the technical requirements for data access, including software and hardware necessities, secure data transmission protocols, and encrypted data storage, is essential.
-* 6. Collaboration with ESDC: Since ESDC receives all the necessary data, collaborating with them could be a viable way to access the required information without directly asking it from HIFIS – the first step to it – it’s our meeting with Ziad.
+1. Signing Required Agreements: Communities must sign specific agreements to use HIFIS and share data. These include:
+> a. Data Provision Agreement (DPA): Between the HIFIS Lead organization and ESDC, detailing roles, responsibilities, and authorizing ESDC’s collection of non-directly identifiable export fields.
+> b. Community Data Sharing Agreement (CDSA): Developed by the HIFIS Lead organization, this agreement is between the HIFIS Lead organization and service providers in the community.
+> c. Client Consent Form (CCF): This form is developed by the HIFIS Lead organization or during the Coordinated Access process. It is an agreement between service providers or Coordinated Access system agencies and the client, authorizing the collection, use, and disclosure of personal information.
+2. Data Fields and Privacy Compliance: The non-directly identifiable export fields are mandatory data fields collected through HIFIS and exported to ESDC each quarter. This data includes service provider information, client information, shelter stay information, and turn-away information. The data export process involves a hashing algorithm that produces a randomized unique character identifier, ensuring that datasets cannot be reversed or re-identified once encrypted and exported to ESDC.
+3. Legal and Ethical Considerations: It is crucial to comply with local, state, or federal privacy laws to ensure the data sharing does not violate any regulations. This includes understanding the flow of data between entities and adhering to privacy standards.
+4. Handling Data: The process involves ensuring secure transmission and storage of data, implementing efficient comparison methods between IDs, and ensuring that data anonymization processes are irreversible – for this we need to implement the Data Anonymization requirements & Hash Function requirements.
+5. Technical Requirements: Understanding and meeting the technical requirements for data access, including software and hardware necessities, secure data transmission protocols, and encrypted data storage, is essential.
+6. Collaboration with ESDC: Since ESDC receives all the necessary data, collaborating with them could be a viable way to access the required information without directly asking it from HIFIS – the first step to it – it’s our meeting with Ziad.
 
