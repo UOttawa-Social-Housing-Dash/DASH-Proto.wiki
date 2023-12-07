@@ -33,11 +33,11 @@
 # Limitations
 
 1. Performance BI could be slow on the encrypted database.
-2. If data is to be transferred across provincial or national borders, the system must ensure such transfers comply with all applicable laws and maintain the same level of protection as within Canada.
+2. If data is to be transferred across provincial or national borders, the system must ensure such transfers comply with all applicable laws and maintain the same level of protection as within Canada.
 3. A lack of real-time data and the analysis of this data.
-4. There is a likelihood of small errors and typos in the collected information, and the proposed hash function should be able to handle this.
-5. If DASH operates across all the provinces, it needs to meet all of the provinces and territories' regulations provided above. 
-6. Right now we have fake data, so it is really difficult to train the model.
-7. We need to fake cross-table constraints - DB forth, and synthetic data does not make sense.
-8. People outside of the University of Ottawa do not have access. For example, we cannot report multiple items.
-9. Power BI cannot support bilingual reports at one time.
+4. There is a likelihood of small errors and typos in the collected information, and the proposed hash function should be able to handle this.
+5. If DASH operates across all the provinces, it needs to meet all of the provinces and territories' regulations provided above. 
+6. Right now we have fake data, so it is really difficult to train the model.
+7. We need to fake cross-table constraints - DB forth, and synthetic data does not make sense.
+8. People outside of the University of Ottawa do not have access. For example, we cannot report multiple items.
+9. Power BI cannot support bilingual reports at one time.
