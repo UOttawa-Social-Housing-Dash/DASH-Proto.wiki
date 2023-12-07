@@ -44,12 +44,38 @@
 
 #  Canadian data governance frameworks from information providers
 
+## Canada-wide
+
 1. [Personal Information Protection and Electronic Documents Act (PIPEDA)](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/) - is the federal privacy law for private-sector organizations. It sets out the ground rules for how businesses must handle personal information during their commercial activity. – will be changed to the [Consumer Privacy Protection Act (CPPA)](https://www.dataguidance.com/opinion/canada-overview-bill-c-27-and-its-proposed-changes)
 
 2. [DND/CAF Data Governance Framework](https://www.canada.ca/en/department-national-defence/corporate/reports-publications/data-governance.html) - a structured approach designed to manage and utilize large amounts of data. It focuses on transitioning data access from a 'need to know' to a 'need to share' basis, emphasizing data integration, orchestration, and interoperability.
  
 3. [Canadian Cybersecurity Framework](https://www.cyber.gc.ca/en/education-community/academic-outreach-cyber-skills-development/canadian-cyber-security-skills-framework): Developed by the Canadian Centre for Cyber Security, this framework provides standards and guidelines for organizations to follow in order to protect their systems and data from cyber threats.
 4. [The Canadian Tri-Council Policy Statement: Ethical Conduct for Research Involving Humans (TCPS 2):](https://ethics.gc.ca/eng/tcps2-eptc2_2022_introducing-presentation.html) This is important for researchers handling personal data. It provides guidelines for the ethical conduct of research involving human participants, including data governance.
-5. [ISO/IEC Standards - to find specific ones](https://www.ccohs.ca/products/standards/) 
-6. [CANASA](https://www.canasa.org/CANASA) - is a national not-for-profit organization dedicated to advancing the security industry. [VK1] 
-7. [SCE](https://www.cse-cst.gc.ca/en) – Communication Security Establishment
+5. [CANASA](https://www.canasa.org/CANASA) - is a national not-for-profit organization dedicated to advancing the security industry. [VK1] 
+6. [SCE](https://www.cse-cst.gc.ca/en) – Communication Security Establishment
+
+## Provincial
+
+1. Personal Health Information Protection Act:
+ 
+* Ontario: [Personal Health Information Protection Act (PHIPA)](https://www.ontario.ca/laws/statute/04p03) 
+* British Columbia: [Personal Information Protection Act (PIPA)](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/03063_01) for private sectors and the [Freedom of Information and Protection of Privacy Act (FIPPA)](https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/96165_00) for public sectors.
+* Manitoba: [The Personal Health Information Act (PHIA)](https://www.gov.mb.ca/health/phia/index.html).
+* Newfoundland and Labrador: [The Personal Health Information Act (PHIA)](https://www.gov.nl.ca/hcs/phia/).
+
+2. Health Information Act:
+
+* Alberta: [Health Information Act (HIA)](https://www.alberta.ca/health-information-act) 
+* Saskatchewan: [The Health Information Protection Act (HIPA)](https://www.saskatchewan.ca/residents/health/accessing-health-care-services/your-personal-health-information-and-privacy).
+* Prince Edward Island: [The Health Information Act (HIA).](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https:/www.princeedwardisland.ca/sites/default/files/legislation/h-01-41-health_information_act.pdf)
+* Northwest Territories: [The Health Information Act (HIA).](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https:/www.justice.gov.nt.ca/en/files/legislation/health-information/health-information.a.pdf)
+* Nunavut: [The Health Information Act](https://gov.nu.ca/health/information/new-public-health-act)
+* New Brunswick: [The Personal Health Information Privacy and Access Act (PHIPAA)](https://laws.gnb.ca/en/document/cs/P-7.05).
+* Nova Scotia: [The Personal Health Information Act (PHIA)](https://nslegislature.ca/legc/bills/61st_2nd/3rd_read/b089.htm).
+* Yukon: [The Health Information Privacy and Management Act (HIPMA)](https://yukon.ca/healthprivacy).
+
+3. Quebec Act [An Act Respecting the Protection of Personal Information in the Private Sector and the Health Information Act](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1/20180713).
+
+
+
