@@ -23,9 +23,9 @@ A final report summarizing the results is anticipated to be released in 2023.The
 # Accessing Data from HIFIS
 
 1. Signing Required Agreements: Communities must sign specific agreements to use HIFIS and share data. These include:
-> a. Data Provision Agreement (DPA): Between the HIFIS Lead organization and ESDC, detailing roles, responsibilities, and authorizing ESDC’s collection of non-directly identifiable export fields.
-> b. Community Data Sharing Agreement (CDSA): Developed by the HIFIS Lead organization, this agreement is between the HIFIS Lead organization and service providers in the community.
-> c. Client Consent Form (CCF): This form is developed by the HIFIS Lead organization or during the Coordinated Access process. It is an agreement between service providers or Coordinated Access system agencies and the client, authorizing the collection, use, and disclosure of personal information.
+> * a. Data Provision Agreement (DPA): Between the HIFIS Lead organization and ESDC, detailing roles, responsibilities, and authorizing ESDC’s collection of non-directly identifiable export fields.
+> * b. Community Data Sharing Agreement (CDSA): Developed by the HIFIS Lead organization, this agreement is between the HIFIS Lead organization and service providers in the community.
+> * c. Client Consent Form (CCF): This form is developed by the HIFIS Lead organization or during the Coordinated Access process. It is an agreement between service providers or Coordinated Access system agencies and the client, authorizing the collection, use, and disclosure of personal information.
 
 2. Data Fields and Privacy Compliance: The non-directly identifiable export fields are mandatory data fields collected through HIFIS and exported to ESDC each quarter. This data includes service provider information, client information, shelter stay information, and turn-away information. The data export process involves a hashing algorithm that produces a randomized unique character identifier, ensuring that datasets cannot be reversed or re-identified once encrypted and exported to ESDC.
 
