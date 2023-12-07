@@ -114,6 +114,15 @@ This U.K.-based dashboard focuses on children and youth, providing detailed data
 
 <img width="470" alt="image" src="https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/58180420/e0c13810-675b-4791-b143-32ae81ddcd53">
 
-4. 
+4.  Homelessness Census Data Dashboard (https://homelessnessnsw.org.au/homelessness-census-data-dashboard/ )
+ 
+This dashboard gives information about the features of homelessness divided by sub-groups in Australia's New South Wales based on data from the homelessness census.
+
+<img width="470" alt="image" src="https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/58180420/1a5ec29d-36ac-498c-9c3a-aa075dff1f28">
+
+# Summary 
+
+It is clear from the context of the presented dashboards and other resources that different homelessness management information systems have different functionality. These systems provide insights from data collection to guide relief and policy initiatives in an effort to reduce homelessness. But there is a noticeable difference in the features that these systems provide, especially when it comes to housing availability data.
+Typical features shared by these dashboards include tracking service utilization, demographic analysis of the homeless population, and patterns of homelessness (e.g., system enters and exits). As demonstrated in the attached screenshots and the several linked dashboards, the demographic analysis, for instance, is a crucial component that enables stakeholders to comprehend the age, gender, race, and veteran status composition of the homeless population.
 
 
