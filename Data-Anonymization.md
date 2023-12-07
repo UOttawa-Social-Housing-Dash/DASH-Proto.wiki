@@ -41,3 +41,19 @@
 7. We need to fake cross-table constraints - DB forth, and synthetic data does not make sense.
 8. People outside of the University of Ottawa do not have access. For example, we cannot report multiple items.
 9. Power BI cannot support bilingual reports at one time.
+
+#  CANADIAN DATA GOVERNANCE FRAMEWORKS FROM INFORMATION PROVIDERS
+
+1. [Personal Information Protection and Electronic Documents Act (PIPEDA)](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/) - is the federal privacy law for private-sector organizations. It sets out the ground rules for how businesses must handle personal information during their commercial activity. – will be changed to the [Consumer Privacy Protection Act (CPPA)](https://www.dataguidance.com/opinion/canada-overview-bill-c-27-and-its-proposed-changes)
+ 
+[DND/CAF Data Governance Framework](https://www.canada.ca/en/department-national-defence/corporate/reports-publications/data-governance.html) - a structured approach designed to manage and utilize large amounts of data. It focuses on transitioning data access from a 'need to know' to a 'need to share' basis, emphasizing data integration, orchestration, and interoperability.
+ 
+[Canadian Cybersecurity Framework](https://www.cyber.gc.ca/en/education-community/academic-outreach-cyber-skills-development/canadian-cyber-security-skills-framework): Developed by the Canadian Centre for Cyber Security, this framework provides standards and guidelines for organizations to follow in order to protect their systems and data from cyber threats.
+ 
+[The Canadian Tri-Council Policy Statement: Ethical Conduct for Research Involving Humans (TCPS 2):](https://ethics.gc.ca/eng/tcps2-eptc2_2022_introducing-presentation.html) This is important for researchers handling personal data. It provides guidelines for the ethical conduct of research involving human participants, including data governance.
+ 
+[ISO/IEC Standards - to find specific ones](https://www.ccohs.ca/products/standards/) 
+ 
+[CANASA](https://www.canasa.org/CANASA) - is a national not-for-profit organization dedicated to advancing the security industry. [VK1] 
+ 
+[SCE](https://www.cse-cst.gc.ca/en) – Communication Security Establishment
