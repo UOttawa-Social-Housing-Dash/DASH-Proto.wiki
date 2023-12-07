@@ -29,3 +29,16 @@ This dashboard visualizes such information as demographics (like immigration/cit
 ***
 
 # DASHBOARD-2
+
+The DASHBOARD-2 shows trends of shelter occupancies, the wait time and the demographics for social housing, and availability of shelters, their features and amenities in order to anticipate demand advocate for funding. 
+
+**For Penny, the Homelessness/Shelter Manager:**
+* As Homelessness/Shelter Manager, I need visualizations to show trends in shelter occupancy based on the region, to anticipate demand and coordinate with other shelters.
+* As Homelessness/Shelter Manager, I require visualizations to show the average age and demographics of people on the waitlist, to advocate for targeted support services.
+* As Homelessness/Shelter Manager, I require visualizations about the wait time for certain categories of homeless people in order to advocate for funding.
+**For Howard, the Director of the Non-profit Housing Organization:**
+* As the Director of the Non-profit Housing Organization, I want to see visualizations of available shelters, their features and amenities, to identify opportunities for collaboration and expansion.
+* As the Director of the Non-profit Housing Organization, I need visualizations to show the number of households and individuals on the waitlist, along with wait times, to prioritize resource allocation and funding requests.
+* As the Director of the Non-profit Housing Organization, I require visualizations to show trends, comparisons, and the number of deaths occurred among those waiting for housing, to highlight the urgency of housing needs in advocacy efforts.
+* As the Director of the Non-profit Housing Organization, I require visualizations about the wait time for certain categories of homeless people in order to advocate for funding.
+
