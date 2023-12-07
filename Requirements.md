@@ -36,6 +36,7 @@ The DASHBOARD-2 shows trends of shelter occupancies, the wait time and the demog
 * As Homelessness/Shelter Manager, I need visualizations to show trends in shelter occupancy based on the region, to anticipate demand and coordinate with other shelters.
 * As Homelessness/Shelter Manager, I require visualizations to show the average age and demographics of people on the waitlist, to advocate for targeted support services.
 * As Homelessness/Shelter Manager, I require visualizations about the wait time for certain categories of homeless people in order to advocate for funding.
+
 **For Howard, the Director of the Non-profit Housing Organization:**
 * As the Director of the Non-profit Housing Organization, I want to see visualizations of available shelters, their features and amenities, to identify opportunities for collaboration and expansion.
 * As the Director of the Non-profit Housing Organization, I need visualizations to show the number of households and individuals on the waitlist, along with wait times, to prioritize resource allocation and funding requests.
