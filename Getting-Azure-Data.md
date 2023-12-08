@@ -44,7 +44,7 @@ and then select "include relationship columns" and press "OK".
 ![Screenshot (29)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/fe32e55d-07a2-4fef-a1b1-6ef5e8f7effa)
 9) Then click on the table view as shown and click on Enter Data. 
 ![Screenshot (31)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/62510812-8490-4352-b6ca-138a0e3fc933)
-10) Paste the data of metrics which is generated using python script in Azure ML Studio into the enter data and press Load.
+10) Enter the rows as shown for the metrics table which is generated using python script in Azure ML Studio and press Load.
 ![Screenshot (32)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/5391df0b-4de2-4526-b792-3bd71126c09a)
 11) Then again click on the report view as shown.
 ![Screenshot (33)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/22c892c4-a402-44dc-ae2a-9eb1cb8c21ec)
