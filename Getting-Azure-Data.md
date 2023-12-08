@@ -41,7 +41,7 @@ LEFT JOIN
      GROUP BY i.individualID) ds
 ON Ind.individualID = ds.individual_id;`
 and then select "include relationship columns" and press "OK".
-![Screenshot (29)](https://github.com/UOttawa-Socia
+![Screenshot (29)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/fe32e55d-07a2-4fef-a1b1-6ef5e8f7effa)
 9) Then click on the table view as shown and click on Enter Data. 
 ![Screenshot (31)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/62510812-8490-4352-b6ca-138a0e3fc933)
 10) Paste the data of metrics which is generated using python script in Azure ML Studio into the enter data and press Load.
