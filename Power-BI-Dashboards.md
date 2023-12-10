@@ -1,0 +1,96 @@
+# Getting Azure Data
+
+1) Open Microsoft Power BI.
+2) Click on Get Data.
+![Screenshot (25)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/29d03505-9073-41b7-819a-6a8ad1c1e89e)
+3) Click on Azure and select Azure SQL Database and then press connect.
+![Screenshot (26)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/d55110cb-27f4-44bf-aff3-03d71278af98)
+4) Then enter the Azure server URL which is - "dash-admin.database.windows.net", the connectivity mode must be "Import" and then press "OK".
+![Screenshot (27)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/b88b97fa-87d1-409a-a245-3e51f5247b8f)
+5) It will open a navigator tab in which select the tables which you want to use. Here we will be using 8 tables which are selected in the image below and then click on load.
+![Screenshot (28)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/dcc33eae-24c5-4a15-a493-2fb0b6ff0b02)
+6) Again follow the steps, select get data.
+![Screenshot (25)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/3043c648-df8a-40ae-9c38-7975119bc968)
+7) Select Azure and click on Azure SQL Database.
+![Screenshot (26)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/23e94482-61d0-4766-88e8-d3f9438ac9cd)
+8) Enter the same Azure server URL - "dash-admin.database.windows.net", the connectivity mode here should be DirectQuery, so click on DirectQuery and click on Advanced options and paste the SQL query here which is - 
+`SELECT
+    Ind.*,
+    HA.applicationID, HA.registryID, HA.AfterMoveOutPlaceType, HA.BeforeSettlePlaceType, HA.state, HA.enterStateDate,
+    HU.housingUnitID, HU.unitType, HU.adress, HU.city, HU.numberOfBedroom, HU.postalCode, HU.provience, HU.wheelchairAccessible,
+    COALESCE(ds.disability_support, 'No Disability Support') AS disability_support
+FROM 
+    Individual Ind
+INNER JOIN 
+    HousingApplication HA ON Ind.householdID = HA.householdID
+INNER JOIN 
+    HousingUnit HU ON HA.registryID = HU.registryID
+LEFT JOIN 
+    (SELECT
+         i.individualID AS individual_id,
+         STRING_AGG(ds.type, ' | ') AS disability_support
+     FROM
+         Individual i
+     JOIN
+         (SELECT DISTINCT
+              d.individualID,
+              ds.type
+          FROM
+              IndividualDisability d
+          JOIN
+              DisabilitySupportType ds ON d.DisabilitySuportTypeID = ds.DisabilitySupportTypeID) ds
+     ON i.individualID = ds.individualID
+     GROUP BY i.individualID) ds
+ON Ind.individualID = ds.individual_id;`
+and then select "include relationship columns" and press "OK".
+![Screenshot (29)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/fe32e55d-07a2-4fef-a1b1-6ef5e8f7effa)
+9) Then click on the table view as shown and click on Enter Data. 
+![Screenshot (31)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/62510812-8490-4352-b6ca-138a0e3fc933)
+10) Enter the rows as shown for the metrics table which is generated using python script in Azure ML Studio and press Load.
+![Screenshot (32)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/5391df0b-4de2-4526-b792-3bd71126c09a)
+11) Then again click on the report view as shown.
+![Screenshot (33)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/22c892c4-a402-44dc-ae2a-9eb1cb8c21ec)
+12) In all, we will have 10 tables which we will be using for report generations and creating dashboards as shown.
+![Screenshot (34)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/e97f55d3-860d-4c6b-a98e-da32af64a2dc)
+
+
+# Dashboard - 1 - Demographics, Trends
+1) After gathering the required tables to be used, we will start creating dashboards. Our first dashboard will have 2 views which will be Demographics, and Trends.
+2) First visual will be of Clustered column chart to show distribution of diversity. X - axis will be "diverse status" and y - axis will be count of "diverse status".
+![Screenshot (35)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/fa2f6b50-8442-4eb3-9654-5aa458cf9a94)
+3) Second visual will be a KPI to show the count of people who are waitlisted for social housing. First we will create a new measure by clicking on "New Measure" as shown in the picture in a red highlight box to calculate count of people who are waiting to get allocation. 
+`AwaitingAllocation = COUNTROWS(FILTER(HousingApplication, HousingApplication[state]="Awaiting"))`
+![Screenshot (38)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/df52c5f4-e4ec-415b-a22c-0d93409e0be5)
+4) Next visual will be another KPI to show the count of people who are allocated social housing. Again, we will create new measure by clicking on "New Measure" as shown in the picture in a red highlight box to calculate count of people who are allocated social housing.
+`AllocatedLiving = COUNTROWS(FILTER(HousingApplication, HousingApplication[state]="Allocated_Living"))`
+![Screenshot (39)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/7db8a92e-9650-4f61-8b25-77f26643836a)
+5) Next, we will show a clustered column chart to show Immigration status of people where x - axis will be "Citizenship status" and y - axis will be "Count of Citizenship status". 
+![Screenshot (40)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/39e9a066-85e2-484a-b929-6b780b4e48fc)
+6) Next visual is to show Gender Demographics to show the distribution of each gender as shown. The legend will be "Gender Type" and values will be "Count of Gender Type".
+![Screenshot (41)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/319dc2f9-3dbd-4a69-997b-bdf4ba7755b0)
+7) Next, is a map of canada in which user can select a province and drill down to see the cities in that province to get the demographics of that particular region.
+![Screenshot (42)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/d3a01cba-4d39-45ce-b219-b8f27842fb38)
+8) To drill down, select "click to turn on drill-down" as shown and then select the province which you want to drill down.
+![Screenshot (43)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/14628538-5bb0-4f4d-97fe-0d13a6d0deba)
+9) Then, we will create a new column by selecting table view and then clicking on new column.
+`DisabilityType = LOOKUPVALUE(DisabilitySupportType[Type], DisabilitySupportType[DisabilitySupportTypeID],IndividualDisability[DisabilitySuportTypeID])`
+![Screenshot (44)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/2c6a0661-6913-4866-aab3-ee129befd6d3)
+10) Then, we will again go back to report view and we will use the created column to create a donut visual to show the disability needs of people. The legend will be "disability type" and values will be "Count of Disability support".
+![Screenshot (45)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/d2ef8046-0604-4666-8379-f23f170de3d9)
+11) Next, click on the plus at the bottom to create a new page to create "Trends" view.
+![Screenshot (47)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/e92d3469-82d8-46d1-ab3b-1f619fa4795f)
+12) Next, we will again go the table view and create a new column in individual table as shown.
+`State = LOOKUPVALUE(HousingApplication[state], HousingApplication[householdID],Individual[householdID])`
+![Screenshot (48)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/a27d3f5d-44c0-452e-af75-cc06ef3dafb5)
+13) We will again go back to report view, and create a clustered column chart to show the demograhics of housing state. The x - axis will be "province" and "city", y - axis will be "count of state" and legend will be "state". We can also drill down to get count of a particular city in the same way as we did in the map by selecting "click to turn on drill down" and then selecting province which you want to drill down.
+![Screenshot (49)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/0c729aeb-5fa8-409b-a06c-b3268652ec58)
+14) Next is a matrix to show the stock of housing i.e, different types of housing and it's count. The rows will be "province" and "city", column will be "unit type" and values will be "count of unit type". We can also drill down to get count of a particular city in the same way as we did in the map by selecting "click to turn on drill down" and then selecting province which you want to drill down.
+![Screenshot (50)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/bc934b5a-4769-4868-9872-9eef205041fa)
+15) Next visual is of a line chart to show social housing allocation trend per year as shown. The x - axis will be "enter state date" and under that, we will use "year", y - axis will be allocated living.
+![Screenshot (51)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/e9e6b0bb-9e34-494f-9bb6-917444f0a510)
+16) Next is a pie chart visual to shown bedroom count demographics i.e, 1 bedroom count, 2 bedroom count and so on.
+![Screenshot (52)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/778d0a83-1ffb-4ecf-b5e7-3488c72aa931)
+17) Next is a line chart to show the trend in waitlist for social housing as shown. The x - axis will be "enter State date" and under that we will use "year", y - axis will be "Awaiting allocation".
+![Screenshot (53)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/d5480b71-fbfb-4f79-83b3-71e2e6b04b0b)
+18) Finally, we will name these two views as Demogrphics and Trends by double clicking on their view names at the bottom as shown.
+![Screenshot (54)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/c3e2bd13-c43b-4100-86a7-2c4833c7ce69)
