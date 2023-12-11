@@ -7,7 +7,7 @@ This is an  overview of the related tables and  their responsibilities:
  
 > **Responsibility:** Manages information about households.
 
-> **Reason for Existance:** To store information about households associated with individuals, occupations, and housing applications.
+> **Reason for Existence:** To store information about households associated with individuals, occupations, and housing applications.
 
 > **Relations**
 > >This table refers to each family. Each individual in the individual table should have one household ID, while the housing application table and the occupation table store the household ID to track the status of each family.
