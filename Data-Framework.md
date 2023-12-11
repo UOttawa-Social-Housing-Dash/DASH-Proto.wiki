@@ -92,7 +92,8 @@ This is an  overview of the related tables and  their responsibilities:
 
 > **Responsibility:** Records occupation details.
 
->**Reason for Existence:** To store information about individuals' occupations and their association with households and housing units.
+>**Reason for Existence:** To store information about individuals' occupations and their association with households and housing units.This table stores information about the allocation of Household IDs to HousingUnit IDs during the period from the start to the end date of occupation.
+
 
 > **Relations**
 
