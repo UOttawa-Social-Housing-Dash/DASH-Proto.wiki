@@ -16,6 +16,7 @@ To edit the database, it's essential to connect to a SQL management tool, such a
 In the "Create SQL Database Server" window, opt for "SQL authentication" as the chosen authentication method. See the image below for reference:
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/fe1b149b-9eda-4236-8b99-e618aad0c201)
+
  (Please note that for accounts not linked to Microsoft, Azure Active Directory (Azure AD) authentication will not be available as an option. Therefore, you should depend on SQL authentication as the alternative method.)
 
 > Select SQL database
