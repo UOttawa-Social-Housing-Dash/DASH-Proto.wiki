@@ -94,3 +94,23 @@ and then select "include relationship columns" and press "OK".
 ![Screenshot (53)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/d5480b71-fbfb-4f79-83b3-71e2e6b04b0b)
 18) Finally, we will name these two views as Demogrphics and Trends by double clicking on their view names at the bottom as shown.
 ![Screenshot (54)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/c3e2bd13-c43b-4100-86a7-2c4833c7ce69)
+
+#Dashboard - 2 - Awaiting
+1) Next dashboard will be demographics about people who are in awaiting state, i.e, people who still have not been allocated social housing.
+2) First we will create a new measure to calculate the waittime of each individual. The measure will be 
+`waittime = DATEDIFF(HousingApplication[enterStateDate],TODAY(),YEAR)`
+![Screenshot (56)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/f9f7e9a9-a196-4a23-9a4d-22a20498c641)
+3) First, we will create a KPI to show the average waittime for individuals. The field will be "waittime" and we will use it's average by selecting average from the dropdown as shown.
+![Screenshot (57)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/4ecb719d-a827-469a-96b2-a6743cc1910f)
+4) Next is a pie chart to show the citizenship status demographics of people who are in awaiting state. The legend will be "CitizenshipStatus" and values will be "Count of State".
+![Screenshot (58)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/1baea53f-f931-4782-a357-420ae1054ac4)
+5) Next again is a KPI to show the average age of people who are in awaiting state.
+![Screenshot (59)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/93c8ddd1-742b-4fa8-ab67-17631453a545)
+6) Next again is a pie chart to show the gender demographics of people who are in awaiting state. The legend will be "GenderType" and values will be "Count of State".
+![Screenshot (61)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/44a10f6d-7ffe-4835-8b28-d6804ca75f88)
+7) Next is a 100% stacked column chart to show the count of houses who have features available. Here, we only have feature of wheelchair so we will show that. The Y - axis will be "Count of Wheelchair accessible" and legend will be "Wheelchair accessible".
+![Screenshot (62)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/13969c5a-4dc4-4275-8a55-cfb1aa7f66c0)
+8) Next visual is a donut chart to show the diversity demographics of people. The legend will be "diverseStatus" and values will be "Count of State".
+![Screenshot (64)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/5fb446bd-f1af-47d2-8cac-c114c2fef48c)
+
+ 
