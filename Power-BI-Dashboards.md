@@ -95,7 +95,7 @@ and then select "include relationship columns" and press "OK".
 18) Finally, we will name these two views as Demogrphics and Trends by double clicking on their view names at the bottom as shown.
 ![Screenshot (54)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/c3e2bd13-c43b-4100-86a7-2c4833c7ce69)
 
-#Dashboard - 2 - Awaiting
+# Dashboard - 2 - Awaiting
 1) Next dashboard will be demographics about people who are in awaiting state, i.e, people who still have not been allocated social housing.
 2) First we will create a new measure to calculate the waittime of each individual. The measure will be 
 `waittime = DATEDIFF(HousingApplication[enterStateDate],TODAY(),YEAR)`
