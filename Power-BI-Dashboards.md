@@ -112,5 +112,5 @@ and then select "include relationship columns" and press "OK".
 ![Screenshot (62)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/13969c5a-4dc4-4275-8a55-cfb1aa7f66c0)
 8) Next visual is a donut chart to show the diversity demographics of people. The legend will be "diverseStatus" and values will be "Count of State".
 ![Screenshot (64)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/5fb446bd-f1af-47d2-8cac-c114c2fef48c)
-
+9) Finally, we will name this report as "Awaiting".
  
