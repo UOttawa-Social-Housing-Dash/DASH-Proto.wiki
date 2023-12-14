@@ -20,6 +20,8 @@ A final report summarizing the results is anticipated to be released in 2023.The
 * [Report - Everyone Counts 2018: Highlights](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/pit-counts-dp-2018-highlights-eng.html)
 * [Highlights – 2016 Coordinated Point-in-Time Count of Homelessness in Canadian Communities](https://www.infrastructure.gc.ca/homelessness-sans-abri/reports-rapports/pit-counts-dp-eng.html)
 
+> As per discussion 12/13/2023 we figured that Administrative data/Social housing data could be an additional data source.
+
 # Accessing Data from HIFIS
 
 1. Signing Required Agreements: Communities must sign specific agreements to use HIFIS and share data. These include:
@@ -29,9 +31,9 @@ A final report summarizing the results is anticipated to be released in 2023.The
 
 2. Data Fields and Privacy Compliance: The non-directly identifiable export fields are mandatory data fields collected through HIFIS and exported to ESDC each quarter. This data includes service provider information, client information, shelter stay information, and turn-away information. The data export process involves a hashing algorithm that produces a randomized unique character identifier, ensuring that datasets cannot be reversed or re-identified once encrypted and exported to ESDC.
 
-3. Legal and Ethical Considerations: It is crucial to comply with local, state, or federal privacy laws to ensure the data sharing does not violate any regulations. This includes understanding the flow of data between entities and adhering to privacy standards.
+3. Legal and Ethical Considerations: It is crucial to comply with local, state, or federal privacy laws to ensure that data sharing does not violate any regulations. This includes understanding data flow between entities and adhering to privacy standards.
 
 4. Handling Data: The process involves ensuring secure transmission and storage of data, implementing efficient comparison methods between IDs, and ensuring that data anonymization processes are irreversible – for this we need to implement the Data Anonymization requirements & Hash Function requirements.
 
-5. Collaboration with ESDC: Since ESDC receives all the necessary data, collaborating with them could be a viable way to access the required information without directly asking it from HIFIS – the first step to it – it’s our meeting with Ziad.
+5. Collaboration with ESDC: Since ESDC receives all the necessary data, collaborating with them could be a viable way to access the required information without directly asking for it from HIFIS – the first step to it – it’s our meeting with Ziad.
 
