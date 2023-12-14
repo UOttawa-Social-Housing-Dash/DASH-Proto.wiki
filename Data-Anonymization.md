@@ -28,24 +28,25 @@
 13. Use homomorphic encryption-based secure computation techniques for analyses while maintaining privacy by leaving underlying source data undecrypted.
 14. Delete fields or convert them into tokens, pseudonyms, or fake data. Unique fields can be eliminated using data transformations based on publicly known traits.
 15. In the case of cryptographic keys, the storage and usage must comply with basic pseudonymization, while strong pseudonymization requires irreversible destruction of keys in a legal context involving secondary usage.
-16. Follow all ethical and legal standards.
+16. Set up the K-anonymity of the data that ensures that each individual is indistinguishable from at least k-1 other individuals in the dataset. This value will represent the smallest group size in which a data subject's information can be ‘hidden’ to preserve anonymity. a higher K-value is recommended to ensure robust privacy.
+17. Follow all ethical and legal standards.
 
 # Limitations
 
-1. Performance BI could be slow on the encrypted database.
-2. If data is to be transferred across provincial or national borders, the system must ensure such transfers comply with all applicable laws and maintain the same level of protection as within Canada.
-3. A lack of real-time data and the analysis of this data.
-4. There is a likelihood of small errors and typos in the collected information, and the proposed hash function should be able to handle this.
-5. If DASH operates across all the provinces, it needs to meet all of the provinces and territories' regulations provided above. 
-6. Right now we have fake data, so it is really difficult to train the model.
-7. We need to fake cross-table constraints - DB forth, and synthetic data does not make sense.
-8. People outside of the University of Ottawa do not have access. For example, we cannot report multiple items.
-9. Power BI cannot support bilingual reports at one time.
-
-#  Canadian data governance frameworks from information providers
+* 1. Performance BI could be slow on the encrypted database.
+* 2. If data is to be transferred across provincial or national borders, the system must ensure such transfers comply with all applicable laws and maintain the same level of protection as within Canada.
+* 3. A lack of real-time data and the analysis of this data.
+* 4. There is a likelihood of small errors and typos in the collected information, and the proposed hash function should be able to handle this.
+* 5. If DASH operates across all the provinces, it needs to meet all of the provinces and territories' regulations provided above. 
+* 6. Right now we have fake data, so it is really difficult to train the model.
+* 7. We need to fake cross-table constraints - DB forth, and synthetic data does not make sense.
+* 8. People outside of the University of Ottawa do not have access.
+* 9. Power BI cannot support bilingual reports at one time.
+* 10. There is a possibility of missing information for the Hash function, e.g. not everyone can tell the month or year of birth, and the field can be blank.
+* 11. PowerBI dashboard does not have the indicators (the targets against which metrics are assessed) for specific stakeholders.
+# Canadian data governance frameworks from information providers
 
 ## Canada-wide
-
 1. [Personal Information Protection and Electronic Documents Act (PIPEDA)](https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/) - is the federal privacy law for private-sector organizations. It sets out the ground rules for how businesses must handle personal information during their commercial activity. – will be changed to the [Consumer Privacy Protection Act (CPPA)](https://www.dataguidance.com/opinion/canada-overview-bill-c-27-and-its-proposed-changes)
 
 2. [DND/CAF Data Governance Framework](https://www.canada.ca/en/department-national-defence/corporate/reports-publications/data-governance.html) - a structured approach designed to manage and utilize large amounts of data. It focuses on transitioning data access from a 'need to know' to a 'need to share' basis, emphasizing data integration, orchestration, and interoperability.
@@ -72,7 +73,6 @@
 * Northwest Territories: [The Health Information Act (HIA).](chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https:/www.justice.gov.nt.ca/en/files/legislation/health-information/health-information.a.pdf)
 * Nunavut: [The Health Information Act](https://gov.nu.ca/health/information/new-public-health-act)
 * New Brunswick: [The Personal Health Information Privacy and Access Act (PHIPAA)](https://laws.gnb.ca/en/document/cs/P-7.05).
-* Nova Scotia: [The Personal Health Information Act (PHIA)](https://nslegislature.ca/legc/bills/61st_2nd/3rd_read/b089.htm).
 * Yukon: [The Health Information Privacy and Management Act (HIPMA)](https://yukon.ca/healthprivacy).
 
 3. Quebec Act [An Act Respecting the Protection of Personal Information in the Private Sector and the Health Information Act](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-39.1/20180713).
