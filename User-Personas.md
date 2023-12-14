@@ -1,0 +1,1 @@
+The description and characteristics of all user personas of the DASH project can be found by this link - https://docs.google.com/presentation/d/1aNfVgLSR1q5iigw-zfZrXgePTxbxYPGJNTmPjiZi9ZU/edit#slide=id.g2850def9de8_0_76. 
