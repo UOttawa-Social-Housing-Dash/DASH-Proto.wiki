@@ -139,9 +139,6 @@ and then select "include relationship columns" and press "OK".
 ![Screenshot (80)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/73aef457-edf6-4fc2-97cb-9235b896969a)
 13) We will name this visual as ML-2.
 
-# Limitations
-1) The python script visuals cannot be seen in the published report as it uses local python environment to show the visual in the system and it does not have access to python environment when published, so python script visuals are not shown in the published report.
-
 # Publishing the report
 1) Save the report and name as required.
 2) Next, click on home and click publish.
@@ -150,3 +147,6 @@ and then select "include relationship columns" and press "OK".
 ![Screenshot (82)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/d1585a10-328d-40f2-b939-401acc11d2f5)
 4) Our visual is published, you can click on the link to open the published report.
 ![Screenshot (83)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/b63160cf-d565-4798-a459-090282e0d711)
+
+# Limitations
+1) The python script visuals cannot be seen in the published report as it uses local python environment to show the visual in the system and it does not have access to python environment when published, so python script visuals are not shown in the published report.
