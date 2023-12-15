@@ -113,4 +113,40 @@ and then select "include relationship columns" and press "OK".
 8) Next visual is a donut chart to show the diversity demographics of people. The legend will be "diverseStatus" and values will be "Count of State".
 ![Screenshot (64)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/5fb446bd-f1af-47d2-8cac-c114c2fef48c)
 9) Finally, we will name this report as "Awaiting".
- 
+
+# Predictive analytics - ML1, ML2
+1) Next is the visuals to show the predictive analytics. We have 2 views to show the analytics.
+2) First visual is to show mortality rate prediction. We will use a python script visual to show this visual.
+![Screenshot (69)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/56f3846c-5091-4bad-9216-9c3ba735dba0)
+3) Next visual is to show mortality rate analysis. We will use a python script visual to show this visual.
+![Screenshot (70)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/937c586c-9449-4823-b8d6-e1baf1a4d927)
+4) Next visual is to show Housing preferences over time. We will use a python script visual to show this visual.
+![Screenshot (71)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/a0c2e3c5-9fe5-4290-88c0-1b71cc02c4f5)
+5) Next visual is to show wheelchair need analysis and trends. We will use a python script visual to show this visual.
+![Screenshot (72)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/305a1dda-aacb-4b58-9763-3dc4d1f01f47)
+6) Next visual is to show Disability support requirement analysis and trends. We will use a python script visual to show this visual.
+![Screenshot (73)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/3f167620-de92-4d4d-ab7b-382254fd3f9e)
+7) Next visual is to show type of disability support required. We will use a python script visual to show this visual.
+![Screenshot (74)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/82b09719-b179-46c4-94f6-d67bfb234970)
+8) We will name this view as ML-1.
+9) We will create another view. Our first visual will be comparison between accuracies of different supervised models. We will use a python script visual to show this visual.
+![Screenshot (75)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/eca45798-719c-4ecd-a5a2-debd7c687368)
+10) Next visual will be K-means prediction cluster. We will use a python script visual to show this visual.
+![Screenshot (77)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/df6c7cc2-323a-4f4c-9739-5fd617e6860b)
+11) Next visual will be K-means example prediction cluster. We will use a python script visual to show this visual.
+![Screenshot (78)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/74e9aa0d-f2f0-4ed8-8ac1-f8aa67b91366)
+12) Next visual is an image of decision tree.
+![Screenshot (80)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/73aef457-edf6-4fc2-97cb-9235b896969a)
+13) We will name this visual as ML-2.
+
+# Limitations
+1) The python script visuals cannot be seen in the published report as it uses local python environment to show the visual in the system and it does not have access to python environment when published, so python script visuals are not shown in the published report.
+
+# Publishing the report
+1) Save the report and name as required.
+2) Next, click on home and click publish.
+![Screenshot (81)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/5aca711e-c3ff-4e48-91bb-19709c7ebd24)
+3) Click on myworkspace to select a destination.
+![Screenshot (82)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/d1585a10-328d-40f2-b939-401acc11d2f5)
+4) Our visual is published, you can click on the link to open the published report.
+![Screenshot (83)](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/41386141/b63160cf-d565-4798-a459-090282e0d711)
