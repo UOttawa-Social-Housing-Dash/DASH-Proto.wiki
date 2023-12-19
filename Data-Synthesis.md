@@ -22,8 +22,9 @@
 4. Click 'New' to enter server name and login credentials. Select the 'dash-project' database and click 'Connect'.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/7ab34860-c151-47fc-9b54-7a2496138209)
 
-5. After connecting, click 'Next' and configure the data generation properties, like the number of rows (e.g., 1000) and data types. Ensure 'Truncate data from table before generation' is set and 'Null values' are not set for this project. Click 'Open' to begin data generation.
+5. After connecting, click 'Next' and configure the data generation properties, like the number of rows (e.g., 1000) and data types. Click 'Open' to begin data generation.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/f61f78c1-a6ee-4a2d-9fca-b49386482178)
+> Note:  Ensure 'Truncate data from table before generation' is set and 'Null values' are not set for this project. 
 
 6. Once the configuration is complete, the dialogue shows the database tables loaded on the left side of the interface. Tables marked with a tick indicate those selected for data generation. The bottom dialog box displays a preview of the data that will be inserted into the database.
 The right-side dialog shows the properties of each selected table, allowing you to review and make any final adjustments before proceeding.
@@ -43,8 +44,8 @@ Users can explore these options via the dropdown menu, selecting the one that be
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/5499cf05-953a-45b8-aef3-b640fc8a1330)
 
 10. After configuring the generator for each column and table, it's important to check the preview of the data in the dialog at the bottom of the interface.
-This step ensures that the data is correctly configured and looks as expected before inserting it into the database.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/ea0d3830-5d6c-44c7-9850-c6b47f67c23c)
+> Note: This step ensures that the data is correctly configured and looks as expected before inserting it into the database.
 
 11. To start the data insertion process, click the green arrow icon.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/f744efee-a3d2-43c1-ae30-316ace4d5b8e)
@@ -53,13 +54,14 @@ This step ensures that the data is correctly configured and looks as expected be
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/ba364e5c-b061-43c2-8c66-03dd12eae95e)
 
 13. The next screen presents options like backing up the database and disabling foreign keys if required.
-For this project, no changes are needed, so simply click 'Next'.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/e607a59c-9d71-4bf4-9fce-d4df2dcf8347)
+> Note: For this project, no changes are needed, so simply click 'Next'.
 
 14. No additional scripts are needed, proceed by clicking 'Next'.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/d87382be-17c2-4cfb-a652-fbe7264e4d3c)
 
-15. Here a summary is shown where data population and warnings can be reviewed. A warning may appear regarding the lack of database backup and the truncation of data. In this case, as the old data is not needed and overwriting is not an option, proceed by clicking 'Generate'.
+15. Here a summary is shown where data population and warnings can be reviewed. A warning may appear regarding the lack of database backup and the truncation of data. 
+In this case, as the old data is not needed and overwriting is not an option, proceed by clicking 'Generate'.
 The software will then populate the database with the configured data.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/d6053cb8-94dc-4439-ab70-7ad0536368a0)
 
