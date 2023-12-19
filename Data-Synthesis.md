@@ -11,6 +11,11 @@
 2. The tool offers a 30-day free trial, allowing users to explore its features fully.
 > Note: Post-trial, a license purchase is necessary for continued use.
 
+# Data Constraints
+Before using dbForge Data Generator, it's necessary to add data constraints within the tables.
+Constraints within a database table ensure that the data adheres to specific rules, making the generated data more realistic.
+For example, in the 'Individual' table, it is necessary to ensure that 'yearOfDeath' is always after 'yearOfBirth'. Such constraints help in maintaining logical consistency in database.
+
 # Using the Tool
 1. Launch dbForge Data Generator
 2. Click on 'New Data Generation'.
