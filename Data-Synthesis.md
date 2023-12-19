@@ -66,7 +66,7 @@ The software will then populate the database with the configured data.
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/d6053cb8-94dc-4439-ab70-7ad0536368a0)
 
 # Limitations
-Tt's important to acknowledge certain limitations of the tool. One significant limitation is its handling of cross-table constraints, particularly when these constraints involve complex relationships between different tables.dbForge Data Generator may struggle with constraints that require coordination between two different tables.
+It's important to acknowledge certain limitations of the tool. One significant limitation is its handling of cross-table constraints, particularly when these constraints involve complex relationships between different tables.dbForge Data Generator may struggle with constraints that require coordination between two different tables.
 For example, suppose there's a need to align the 'yearOfDeath' column in an 'Individual' table with the 'enterStateDate' in a 'HousingApplication' table. The tool might not be able to automatically enforce a constraint that ensures the 'yearOfDeath' in the 'Individual' table corresponds logically with the 'enterStateDate' in the 'HousingApplication' table.
 
 
