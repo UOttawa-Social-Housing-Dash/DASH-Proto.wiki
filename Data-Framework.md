@@ -1,6 +1,16 @@
 The data framework for the DASH system is designed to centralize and organize social housing-related information, enabling stakeholders to access and analyze critical data for better-informed decisions. The framework consists of several interconnected tables, each serving a specific purpose within the system. These tables include information about individuals, housing units, housing applications, disabilities, diverse statuses, and more. 
 This is an  overview of the related tables and  their responsibilities:
 
+## Overview
+- [Household Table](#household-table)
+- [HousingApplication Table](#housingapplication-table)
+- [HousingRegistry Table](#housingregistry-table)
+- [HousingUnit Table](#housingunit-table)
+- [Occupation Table](#occupation-table)
+- [Individual Table](#individual-table)
+- [individualDisability Table](#individualdisability-table)
+- [individualDiverseStatus Table](#individualdiversestatus-table)
+
 ## Household Table
 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/456f46df-d1f8-400f-b819-c7ee8ea349ae)
