@@ -1,3 +1,11 @@
+# Overview
+- [Hash Function Requirements](#hash-function-requirements)
+- [Data Anonymization requirements](#data-anonymization-requirements)
+- [Limitations](#limitations)
+- [Canadian data governance frameworks from information providers](#canadian-data-governance-frameworks-from-information-providers)
+  * [Canada-wide](#canada-wide)
+  * [Provincial](#provincial)
+
 # Hash Function Requirements 
 
 1. The hashing function must handle variability in input data, such as common misspellings or variations in name recording, especially relevant in homelessness data collection.
