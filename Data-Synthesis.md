@@ -1,6 +1,12 @@
 # Introduction
 **dbForge Data Generator** is a powerful tool for populating SQL databases with large volumes of test data. It is designed to help developers and database administrators simulate a real-world environment for testing and analysis purposes. This tool is known for its ease of use and ability to generate realistic data sets quickly and efficiently. 
 
+- [System Requirements](#system-requirements)
+- [Installation](#installation)
+- [Data Constraints](#data-constraints)
+- [Using the Tool](#using-the-tool)
+- [Limitations](#limitations)
+
 # System Requirements
 * Operating System: Windows 7 or later.
 * Database Compatibility: Microsoft SQL Server Management Studio (SSMS) 2012 or higher.
