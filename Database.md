@@ -1,3 +1,13 @@
+# Overview
+- [Cloud Technology Creation](#cloud-technology-creation)
+  * [Azure Account Setup](#azure-account-setup)
+  * [Connecting SQL database to Microsoft SQL Server Management Studio](#connecting-sql-database-to-microsoft-sql-server-management-studio)
+- [Database Design and Relationships](#database-design-and-relationships)
+  * [1. Data Modeling](#1-data-modeling)
+  * [2.Normalization](#2normalization)
+  * [3.Data Validation and Constraints](#3data-validation-and-constraints)
+  * [4. Scalability Considerations](#4-scalability-considerations)
+
 # Cloud Technology Creation
 ## Azure Account Setup
  
