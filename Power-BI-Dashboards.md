@@ -1,3 +1,11 @@
+# Overview
+- [Getting Azure Data](#getting-azure-data)
+- [Dashboard - 1 - Demographics, Trends](#dashboard---1---demographics--trends)
+- [Dashboard - 2 - Awaiting](#dashboard---2---awaiting)
+- [Predictive analytics - ML1, ML2](#predictive-analytics---ml1--ml2)
+- [Publishing the report](#publishing-the-report)
+- [Limitations](#limitations)
+
 # Getting Azure Data
 
 1) Open Microsoft Power BI.
