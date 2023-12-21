@@ -19,4 +19,4 @@ Visit the pages on the right side of the screen for developer and user documenta
 - [Power BI Dashboards](../Power-BI-Dashboards)
 
 ## Predictive Analytics Documentation
-- [ML Azure] (../Predictive-Analysis)
+- [ML Azure](../Predictive-Analysis)
