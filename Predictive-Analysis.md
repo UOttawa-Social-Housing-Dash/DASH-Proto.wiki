@@ -118,4 +118,28 @@ In the realm of supervised learning, a series of models were developed to predic
 > Note: Understanding feature importance helps in recognizing the key factors that impact an individual’s duration in the housing system.
 
 # Unsupervised Learning 
+In the domain of unsupervised learning, a K-means clustering algorithm was utilized to categorize data into two distinct clusters. These clusters represent two different states: 'stay' and 'withdraw'. 
 
+1. The K-means algorithm was trained to form two clusters.
+This algorithm operates by partitioning the dataset into 'k' (in this case, 2) clusters. Each cluster is defined by its centroid, which is the arithmetic mean of all data points belonging to that cluster.The centroid functions as a focal point, minimizing the sum of squared distances between it and all points in the cluster.
+
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/5d430c9c-044b-42f4-a31c-e3ac9254ada6)
+
+2. The distribution of data within these clusters was plotted to visually understand how the algorithm categorized the data.
+This visualization helps in identifying patterns and the nature of data segmentation between 'stay' and 'withdraw' categories.
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/7107d297-c44b-4bb0-a227-979bc97ffd88)
+
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/efdb0304-bdf9-4bec-9d94-d343652622b2)
+> Note: The clusters formed are not effective due to the entirely random nature of the data, resulting in inadequate clustering.
+
+
+3. To evaluate the model's effectiveness, two completely new examples were introduced.
+The algorithm calculated the distance of these examples from each centroid.
+Based on these distances, the examples were allocated to the nearest centroid, thereby identifying the cluster to which each example most likely belongs.
+This process illustrates the model's ability to categorize new data based on the established clustering parameters.
+![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/56780486/1b46f2e6-5ded-463a-a791-135205d8b8b3)
+
+# Future Directions
+Unsupervised learning is particularly suitable in this context as the target variable (e.g., stay or withdraw) is not fixed.
+It allows exploration of broader questions, such as how individuals' requirements might change over time or the need for modifications in housing units based on trends in disability support.
+Unsupervised learning can offer valuable insights into complex datasets, revealing trends and patterns that might not be immediately apparent in a supervised framework.
