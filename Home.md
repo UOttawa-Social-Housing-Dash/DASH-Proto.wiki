@@ -8,7 +8,7 @@ Visit the pages on the right side of the screen for developer and user documenta
 - [User Personas](User-Personas)
 - [Data Anonymization](Data-Anonymization)
 - [How to access the data](How-to-access-the-data) from other existing systems
-- See also the open and closed [Issues](../../issues)
+- See also the open and closed [Issues](../issues)
 
 ## Database Documentation
 - [Database](Database) setup on Azure and schema overview
