@@ -2,6 +2,7 @@
 - [Cloud Technology Creation](#cloud-technology-creation)
   * [Azure Account Setup](#azure-account-setup)
   * [Connecting SQL database to Microsoft SQL Server Management Studio](#connecting-sql-database-to-microsoft-sql-server-management-studio)
+  * [Migrating the DB to a New Server](#migrating-the-db-to-a-new-server)
 - [Database Design and Relationships](#database-design-and-relationships)
   * [1. Data Modeling](#1-data-modeling)
   * [2.Normalization](#2normalization)
