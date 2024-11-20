@@ -95,7 +95,7 @@ Use the username and password created in "Select  authentication method" step
 
 > TBD 
 
-![DevFest](https://github.com/user-attachments/assets/b1eee921-8018-4954-a485-f46c95950c52)
+
 
 
 
