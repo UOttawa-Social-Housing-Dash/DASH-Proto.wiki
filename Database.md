@@ -86,8 +86,8 @@ Use the username and password created in "Select  authentication method" step
 
 ## Migrating the DB to a New Server in Fall 2024
 
-> As the previous database (source) was in another Azure account, we created a new Azure account for the DASH project.
-> Then, a new SQL Server (logical server) was created in the new Azure account, to host the new, target SQL Database. The steps are as follows: 
+> As the previous database (source) was in a different Azure account, we created a new dedicated Azure account for the DASH project.
+> Then, the SQL database was migrated to a new SQL Server (target) under a new Azure account. The steps are as follows:
 
 > First, login to the Azure account and make sure that you are in the Home page. Click on the 'create new resource'. 
 > Search through the resources to find 'SQL Server (Logical Server). Click create.
