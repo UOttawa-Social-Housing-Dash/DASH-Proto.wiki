@@ -93,8 +93,9 @@ Use the username and password created in "Select  authentication method" step
 > Search through the resources to find 'SQL Server (Logical Server). Click create.
 > Then, specify the configurations as follows: 
 
-> TBD
+> TBD 
 
+![DevFest](https://github.com/user-attachments/assets/b1eee921-8018-4954-a485-f46c95950c52)
 
 
 
