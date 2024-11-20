@@ -84,10 +84,19 @@ Use the username and password created in "Select  authentication method" step
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/27364ff8-f4be-48c6-97e5-b46a409de236)
 
-## Migrating the DB to a New Server  
+## Migrating the DB to a New Server in Fall 2024
 
-> As the previous database was in another Azure account, we created a new Azure account for the DASH project using the DASH project email.
-> Then we created a new SQL Server (logical server) in the new Azure account.
+> As the previous database (source) was in another Azure account, we created a new Azure account for the DASH project.
+> Then, a new SQL Server (logical server) was created in the new Azure account, to host the new, target SQL Database. The steps are as follows: 
+
+> First, login to the Azure account and make sure that you are in the Home page. Click on the 'create new resource'. 
+> Search through the resources to find 'SQL Server (Logical Server). Click create.
+> Then, specify the configurations as follows: 
+
+
+
+
+
 
 
 # Database Design and Relationships
