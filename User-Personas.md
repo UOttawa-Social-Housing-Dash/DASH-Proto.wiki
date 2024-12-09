@@ -2,7 +2,7 @@
 
 ### Background
 
-* Demographics: 42, Ottawa, Master of Public Administration 
+* Demographics: 42Y, Master of Public Administration 
 
 * Qualifications: 15 years of experience in public administration at the City
 
@@ -72,7 +72,7 @@ Collaborates with:
 
 ### User Stories: 
 
-* As a City Councilor, I want to see the number of people who are unhoused (known) and in hidden homelessness (unknown), so that I can comprehend the severity of the problem in Ottawa and request for funding accordingly.  
+* As a City Councilor, I want to see the number of people who are unhoused (known) and in hidden homelessness (unknown), so that I can comprehend the severity of the problem in the city and request for funding accordingly.  
 
 * As a City Councilor, I want to their demographics (i.e., age, marital status, income or working/student status, health status like disability or mental health addictions and origin location) and categorization of people (i.e., as singles, families, youth, women experiencing violence, priority groups), so that I can identify the vulnerable groups and the most in need.   
 
