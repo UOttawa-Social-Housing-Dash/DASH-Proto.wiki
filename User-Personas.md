@@ -1,4 +1,4 @@
-## City Councillor 
+## City Councilor 
 
 ### Background
 
@@ -24,71 +24,74 @@ Collaborates with:
 
 * Public housing residents 
 
-Goals: 
+### Goals: 
 
-* Draft strategic plans for housing and homelessness eradication, and policy for ending homelessness, for the City of Ottawa.  
+* Draft strategic plans for housing and homelessness eradication, and policy for ending homelessness, for the City.  
 
 * To build affordable housing, including supportive housing and make available and provide a shelter bed in community centers to those who are in need.  
 
 * Put together motions and directions for staff regarding homelessness.  
 
-  
+### Needs: 
 
-Needs: 
+* Access to recent reliable and up-to-date demographics, housing data, homelessness, affected groups to put together motions and directions for staff, speak to the media and make decisions.  
 
-Access to recent reliable and up-to-date demographics, housing data, homelessness, affected groups to put together motions and directions for staff, speak to the media and make decisions.  
+* Updates on all the figures as and when needed, to provide updates to federal and provincial governments to obtain funding.  
 
-Updates on all the figures as and when needed, to provide updates to federal and provincial governments to obtain funding.  
+* Data to inform the governments on how much funding is needed by the City to design appropriate programs to rehouse people.  
 
-Data to inform the governments on how much funding is needed by the City to design appropriate programs to rehouse people.  
+* Rapidly rehouse people on the streets and in encampments.   
 
-Rapidly rehouse people on the streets and in encampments.   
+### Pain Points:  
 
-  
+* Securing adequate funding for social housing programs is often a significant challenge.  
 
-Pain Points:  
+* The need for better coordination between 3 levels of Government on housing issues and data, to design relevant programs.  
 
-Securing adequate funding for social housing programs is often a significant challenge.  
+* Having to make formal requests for data and wait for almost a week or more to have that data prepared and sent.  
 
-The need for better coordination between 3 levels of Government on housing issues and data, to design relevant programs.  
+* Lack of data on hidden homelessness due to no tracking.   
 
-Having to make formal requests for data and wait for almost a week or more to have that data prepared and sent.  
+* Lack of outcomes regarding the success of housing people.  
 
-Lack of data on hidden homelessness due to no tracking.   
+* Having to turn away people from Interval House during an epidemic of gender-based violence.  
 
-Lack of outcomes regarding the success of housing people.  
+* Obtaining data on people’s health status such as disability, including mental health addictions is difficult.   
 
-Having to turn away people from Interval House during an epidemic of gender-based violence.  
+### Responsibilities:  
 
-Obtaining data on people’s health status such as disability, including mental health addictions is difficult.   
+* Obtain funding from Provincial and Federal Governments for homelessness eradication programs.  
 
-  
+* Influence the City to buy property to build supportive housing hubs and affordable housing in the city.   
 
-Responsibilities:  
+* Collaborate with relevant departments and stakeholders to develop and recommend housing programs and initiatives.  
 
-Obtain funding from Provincial and Federal Governments for homelessness eradication programs.  
+* Serve on the Emergency Task Force to provide short term housing options to ensure people are not out in the cold in winter months.  
 
-Influence the City to buy property to build supportive housing hubs and affordable housing in the city.   
+* Sit in committees, boards and City Council with regards to housing and homelessness including any Community Housing Boards and the Community Services Committees that look after issues of shelters, unhoused, homelessness and transitional housing.   
 
-Collaborate with relevant departments and stakeholders to develop and recommend housing programs and initiatives.  
+### User Stories: 
 
-Serve on the Emergency Task Force to provide short term housing options to ensure people are not out in the cold in winter months.  
+* As a City Councilor, I want to see the number of people who are unhoused (known) and in hidden homelessness (unknown), so that I can comprehend the severity of the problem in Ottawa and request for funding accordingly.  
 
-Sit in committees, boards and City Council with regards to housing and homelessness including the Ottawa Community Housing Board and the Community Services Committee that look after issues of shelters, unhoused, homelessness and transitional housing.   
+* As a City Councilor, I want to their demographics (i.e., age, marital status, income or working/student status, health status like disability or mental health addictions and origin location) and categorization of people (i.e., as singles, families, youth, women experiencing violence, priority groups), so that I can identify the vulnerable groups and the most in need.   
 
- 
+* As a City Councilor, I want to know the retention of people being housed and what sort of setting that people are placed in are best meeting their needs, so that I can understand which facilities need to be maintained.   
 
-User Stories: 
+* As a City Councilor, I want to know how long people are being housed in each housing type, so that I can shape policies to expand those housing options and address bottlenecks in others.  
 
-As a City Councilor, I want to see the number of people who are unhoused (known) and in hidden homelessness (unknown), so that I can comprehend the severity of the problem in Ottawa and request for funding accordingly.  
+* As a City Councilor, I want to know the reasons why people lost their housing (i.e., eviction, inability to pay bills, substance abuse, mental health issues), so that I can provide the right support programs to ensure they can maintain their tenancy in the long-term.   
 
-As a City Councilor, I want to their demographics (i.e., age, marital status, income or working/student status, health status like disability or mental health addictions and origin location) and categorization of people (i.e., as singles, families, youth, women experiencing violence, priority groups), so that I can identify the vulnerable groups and the most in need.   
 
-As a City Councilor, I want to know the retention of people being housed and what sort of setting that people are placed in are best meeting their needs, so that I can understand which facilities need to be maintained.   
 
-As a City Councilor, I want to know how long people are being housed in each housing type, so that I can shape policies to expand those housing options and address bottlenecks in others.  
 
-As a City Councilor, I want to know the reasons why people lost their housing (i.e., eviction, inability to pay bills, substance abuse, mental health issues) , so that I can provide the right support programs to ensure they can maintain their tenancy in the long-term.   
+
+
+
+
+
+
+
 
 
 
