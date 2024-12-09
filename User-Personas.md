@@ -153,63 +153,55 @@ Collaborates with:
 
 * We disagree with SPADAT questions; hence we recommend it be removed because some of the questions are not fair to vulnerable people. Otherwise, it should be made less invasive about past traumas and abuse. 
 
-* There is a lot of stigmas against homeless people, and it is getting worse as the population grows, along with the use of drugs. The public is frustrated with homelessness issues. Hence, it is important to capture qualitative factors like how happy people are, however, it is a subjective thing. It is important to have the data to show the public and change their perception about homelessness.  
+* There is a lot of stigma against homeless people, and the public is frustrated with homelessness issues. Hence, it is important to capture qualitative factors like how happy people are, because it is important to have the data to show the public and change their perception about homelessness.  
 
-* A lot of the resource centers have a gap in facilitating transition from homelessness to housing because the people do not have the wrap around supports, they need to succeed in their new home. For example, lack of furniture in their home. The gap exists unless clients come to access support via the office. Otherwise, we would not know if clients had that issue.  
+* A lot of the resource centers have a gap in facilitating transition from homelessness to housing because the people do not have the wrap around supports to succeed in their new home. The gap exists unless clients come to access support via the office.
 
 * Lack of a comprehensive siloed database that we can have to access to or a comprehensive program that everyone can have access to and use instead of using different sources or programs.  
 
 * We do not have programs for people that are newly homeless. 
 
-  
+### Responsibilities 
 
-Responsibilities 
+* Maintain Partnerships with Municipality, Building Owners and Managers to place tenants and follow up with them. They refer clients who are struggling with living arrangements to ensure they do not lose their housing. 
 
-Maintain Partnerships with Municipality, Building Owners and Managers to place tenants and follow up with them. They refer clients who are struggling with living arrangements to ensure they do not lose their housing. 
+* Obtain referrals from city through the coordinated access system. Filter out referrals and pick those who are chronically homeless and have high acuity.  
 
-Obtain referrals from city through the coordinated access system. Filter out referrals and pick those who are chronically homeless and have high acuity.  
+* Connect people with various housing opportunities and track the housing information of where they are going and follow up with them. 
 
-Connect people with various housing opportunities and track the housing information of where they are going and follow up with them. 
+* We offer peer programs to ensure clients are engaged in their communities. 
 
-We offer peer programs to ensure clients are engaged in their communities. 
+* Manage the hoarding assistance and the peer-assisted community engagement teams. I work with partner agencies on delivering programs and services in the organization, whether it be a need for food security or social isolation. 
 
-Manage the hoarding assistance and the peer-assisted community engagement teams. I work with partner agencies on delivering programs and services in the organization, whether it be a need for food security or social isolation. 
+* We provide self-referrals, especially for the education, health or employment programs and for Community resident facilities, halfway houses. We also receive referrals from the city and other places like the prisons, CHMA, Royal Hospital etc. 
 
-Hoarding assistance team offers case management support and targets people who are at risk of eviction due to hoarding behaviors.  
+* I work with a team that concentrates on housing people with subsidies, housing people in rooming houses, supportive housing.  
 
-Peer-assisted community engagement team helps with community integration for newly housed people in social or supportive housing. 
+* We help run the Food bank at the main office, do taxes for clients through the CVITP program with the CRA.  
 
-We provide self-referrals, especially for the education programs, health programs or employment programs and for things like Community resident facilities, halfway houses. And we also receive referrals from the city and other places like the prisons, CHMA, Royal Hospital etc. 
+### User Stories 
 
-I work with a team that concentrates on housing people with subsidies, housing people in rooming houses, supportive housing.  
+* As a Housing Case Manager, I want to know if a client is housed or not and their details, so that I can update or close the file for when a case is completed.  
 
-We help run the Food bank at the main office, do taxes for clients through the CVITP program with the CRA.  
+* As a Housing Case Manager, I want to know if a client is housed or not and their details, so that people who work in shelters can book new clients in and out.  
 
- 
+* As a Housing Case Manager, I want to track the success in progress of a client so that I can learn if they have decreased in alcohol use/ overdose or satisfaction in life or their wellbeing and inform the public so that their perception on homelessness can change over time. 
 
-User Stories 
+* As a Housing Case Manager, I want to know the date a client is housed and follow-up if they’re housed at 6, 12, 24 months so that I can report the outcomes to the funders.  
 
-As a Housing Case Manager, I want to know if a client is housed or not and their details, so that I can update or close the file for when a case is completed.  
+* As a Housing Case Manager, I want to know if a client was rehoused and the position, so that I can understand their history in the locations and homeless cycle. 
 
-As a Housing Case Manager, I want to know if a client is housed or not and their details, so that people who work in shelters can book new clients in and out.  
+* As a Housing Case Manager, I want to know the supports that a person is using, so that I can track that information in one centralized location.  
 
-As a Housing Case Manager, I want to track the success in progress of a client so that I can learn if they have decreased in alcohol use/ overdose or satisfaction in life or their wellbeing and inform the public so that their perception on homelessness can change over time. 
+* As a Housing Case Manager, I want to analyze program statistics and success so that I can report them to the City and Funders.  
 
-As a Housing Case Manager, I want to know the date a client is housed and follow-up if they’re housed at 6, 12, 24 months so that I can report the outcomes to the funders.  
+* As a Housing Case Manager, I want to track how much is spent on food, technology and other things so that I can report them to the City and Funders.  
 
-As a Housing Case Manager, I want to know if a client was rehoused and the position, so that I can understand their history in the locations and homeless cycle. 
+* As a Housing Case Manager, I want to track in what areas people are being housed along with landlord information so that I can find landlords and deal with over saturation situation and make appropriate decisions.  
 
-As a Housing Case Manager, I want to know the supports that a person is using, so that I can track that information in one centralized location.  
+* As a Housing Case Manager, I want to track client’s mental health if they have a doctor, so that I can track if they are going through medication therapy.  
 
-As a Housing Case Manager, I want to analyze program statistics and success so that I can report them to the City and Funders.  
-
-As a Housing Case Manager, I want to track how much is spent on food, technology and other things so that I can report them to the City and Funders.  
-
-As a Housing Case Manager, I want to track in what areas people are being housed along with landlord information so that I can find landlords and deal with over saturation situation and make appropriate decisions.  
-
-As a Housing Case Manager, I want to track client’s mental health if they have a doctor, so that I can track if they are going through medication therapy.  
-
-As a Housing Case Manager, I want to know what the actual rent in different areas and reviews of rental units is so that I can understand the market situation of housing prices. 
+* As a Housing Case Manager, I want to know what the actual rent in different areas and reviews of rental units is so that I can understand the market situation of housing prices. 
 
 
 
