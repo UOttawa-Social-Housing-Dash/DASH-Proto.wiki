@@ -139,9 +139,9 @@ Collaborates with:
 
 ### Pain Points 
 
-* From the triage assessment for shelter clients, only the score is entered into HIS, but it does not capture the scoring criteria which is meaningless. The criteria are in one place and score in HIS, so we must search in multiple places. The idea is to have the assessment stored in HIS and redesign some of the questions in it.  
+* From the triage assessment for shelter clients, only the score is entered into HIS, but not the scoring criteria. The criteria are in one place and score in HIS, so we must search in multiple places.
 
-* If you give explicit consent to HIS, unless you state otherwise, any agency who uses HIFIS can see your basic information. The agency’s hesitation around transitioning to use HIS full is just around the privacy concerns. There is a need to maintain those levels of confidentiality for clients.  
+* If you give explicit consent to HIS, unless you state otherwise, any agency who uses HIS can see your basic information. The agency’s hesitation around transitioning to use HIS full is just around the privacy concerns.
 
 * There is no information available in some of our organizations/ units for making decisions and carrying out work.  
 
@@ -153,7 +153,7 @@ Collaborates with:
 
 * We disagree with SPADAT questions; hence we recommend it be removed because some of the questions are not fair to vulnerable people. Otherwise, it should be made less invasive about past traumas and abuse. 
 
-* There is a lot of stigma against homeless people, and the public is frustrated with homelessness issues. Hence, it is important to capture qualitative factors like how happy people are, because it is important to have the data to show the public and change their perception about homelessness.  
+* There is a lot of stigma against homeless people, and the public is frustrated with homelessness issues. Hence, it is important to capture qualitative factors like how happy people are, because it is important to show the public and change their perception.  
 
 * A lot of the resource centers have a gap in facilitating transition from homelessness to housing because the people do not have the wrap around supports to succeed in their new home. The gap exists unless clients come to access support via the office.
 
