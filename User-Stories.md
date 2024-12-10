@@ -1,7 +1,5 @@
 This page will contain the user stories for the DASH-System project for each persona.
 
-This dashboard visualizes such information as demographics (like immigration/citizenship status, indigenous populations, gender/identity, veterans, and disabilities)required for government analysts and housing providers to assess the homelessness/social housing situation.
-
 ## Bernadette: City Councilor
 
 ### User Stories: 
