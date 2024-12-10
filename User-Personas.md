@@ -133,7 +133,7 @@
 
 ## Raj: The Data Analyst 
 
-**Demographics**
+**Background**
 
 * Demographics: 35, Ottawa, Bachelor’s degree in Statistics and Data Science​
 * Qualifications: Over 15 years at the City of Ottawa, previously worked in business analysis, project management, web application development, statistical reporting, and data analysis​
