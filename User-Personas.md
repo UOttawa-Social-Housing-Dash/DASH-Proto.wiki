@@ -140,7 +140,7 @@ Collaborates with:
 * Equipment: Work phone, Computer​
 
 
-COLLABORATES WITH:
+Collaborates with:
 * Service Providers (Shelters and Housing Organizations)​
 * The Internal Management​
 * IT and Technical Support Teams​
