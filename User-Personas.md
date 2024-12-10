@@ -1,13 +1,13 @@
 ## Bernadette: City Councilor, Municipal Government
 
-### Background
+**Background**
 
 * Demographics: 42Y, Master of Public Administration 
 * Qualifications: 15 years of experience in public administration at the City
 * Work environment: The City
 * Equipment: Phone + Computer 
 
-Collaborates with:  
+**Collaborates with:  **
 
 * Federal and Provincial Governments 
 * Local Government Departments 
@@ -16,19 +16,19 @@ Collaborates with:
 * Social Service agencies 
 * Public housing residents 
 
-### Goals: 
+**Goals:** 
 * Draft strategic plans for housing and homelessness eradication, and policy for ending homelessness, for the City.  
 * To build affordable housing, including supportive housing and make available and provide a shelter bed in community centers to those who are in need.  
 * Put together motions and directions for staff regarding homelessness.  
 
-### Needs: 
+**Needs:**
 
 * Access to recent reliable and up-to-date demographics, housing data, homelessness, affected groups to put together motions and directions for staff, speak to the media and make decisions.  
 * Updates on all the figures as and when needed, to provide updates to federal and provincial governments to obtain funding.  
 * Data to inform the governments on how much funding is needed by the City to design appropriate programs to rehouse people.  
 * Rapidly rehouse people on the streets and in encampments.   
 
-### Pain Points:  
+**Pain Points:  **
 
 * Securing adequate funding for social housing programs is often a significant challenge.  
 * The need for better coordination between 3 levels of Government on housing issues and data, to design relevant programs.  
@@ -38,7 +38,7 @@ Collaborates with:
 * Having to turn away people from Interval House during an epidemic of gender-based violence.  
 * Obtaining data on people’s health status such as disability, including mental health addictions is difficult.   
 
-### Responsibilities:  
+**Responsibilities:  **
 
 * Obtain funding from Provincial and Federal Governments for homelessness eradication programs.  
 * Influence the City to buy property to build supportive housing hubs and affordable housing in the city.   
@@ -57,21 +57,21 @@ Collaborates with:
 
 ## Penny: Housing Case Manager
 
-### Background
+**Background**
 
 * 46Y, Bachelor’s degree in Statistics, background in property management and real estate.  
 * Qualifications: is an experienced housing provider who manages and operates multiple residential properties, including affordable housing units and subsidized housing developments. 
 * Work environment: Works in an office setting, visits housing properties to oversee maintenance, tenant relations, and compliance with property regulations. 
 * Equipment: Work phone, Computer  
 
-Collaborates with:   
+**Collaborates with:**   
 
 * The City, Partner Agencies, Housing Partners and Shelters 
 * The Hoarding Assistance Team 
 * Resource Centers and Peer Assisted Team 
 * Community and Partnership Development Team 
 
-### Goals 
+**Goals **
 
 * The main goal is to end homelessness and let people live with dignity.  
 * We manage supportive housing building locations in the city.  
@@ -82,7 +82,7 @@ Collaborates with:
 * Help with youth and those who want to get a pardon or criminal record taken off.  
 * Provide mental health programs, provide food security and community engagement. 
 
-### Needs 
+**Needs **
 
 * There is a gap between data and frontline, and data needs to be more accessible. The frontline workers find it hard to read data and express their needs or express what they found worked or didn’t work right.  
 * There is a need to record health care data, whether they have access to it or not, and not store names. This data is needed by the Federal and Provincial Governments.  
@@ -91,7 +91,7 @@ Collaborates with:
 * The HIS does not capture who our clients are and what their needs are or are they getting better on a personal level. 
 * HIS does not capture and record disability data unless it is something visible. 
 
-### Pain Points 
+**Pain Points** 
 
 * From the triage assessment for shelter clients, only the score is entered into HIS, but not the scoring criteria. The criteria are in one place and score in HIS, so we must search in multiple places.
 * If you give explicit consent to HIS, unless you state otherwise, any agency who uses HIS can see your basic information. The agency’s hesitation around transitioning to use HIS full is just around the privacy concerns.
@@ -105,7 +105,7 @@ Collaborates with:
 * Lack of a comprehensive siloed database that we can have to access to or a comprehensive program that everyone can have access to and use instead of using different sources or programs.  
 * We do not have programs for people that are newly homeless. 
 
-### Responsibilities 
+**Responsibilities **
 
 * Maintain Partnerships with Municipality, Building Owners and Managers to place tenants and follow up with them. They refer clients who are struggling with living arrangements to ensure they do not lose their housing. 
 * Obtain referrals from city through the coordinated access system. Filter out referrals and pick those who are chronically homeless and have high acuity.  
@@ -117,6 +117,7 @@ Collaborates with:
 * We help run the Food bank at the main office, do taxes for clients through the CVITP program with the CRA.  
 
 ### User Stories 
+
 * As a Housing Case Manager, I want to know if a client is housed or not and their details, so that I can update or close the file for when a case is completed.  
 * As a Housing Case Manager, I want to know if a client is housed or not and their details, so that people who work in shelters can book new clients in and out.  
 * As a Housing Case Manager, I want to track the success in progress of a client so that I can learn if they have decreased in alcohol use/ overdose or satisfaction in life or their wellbeing and inform the public so that their perception on homelessness can change over time. 
@@ -132,15 +133,14 @@ Collaborates with:
 
 ## Raj: The Data Analyst 
 
-### Demographics
+**Demographics**
 
 * Demographics: 35, Ottawa, Bachelor’s degree in Statistics and Data Science​
 * Qualifications: Over 15 years at the City of Ottawa, previously worked in business analysis, project management, web application development, statistical reporting, and data analysis​
 * Work environment: Works in an office setting, managing HIFIS data and functions, solving system issues, working with stakeholders from shelters and supportive housing.​
 * Equipment: Work phone, Computer​
 
-
-Collaborates with:
+**Collaborates with:**
 * Service Providers (Shelters and Housing Organizations)​
 * The Internal Management​
 * IT and Technical Support Teams​
@@ -148,13 +148,13 @@ Collaborates with:
 * Government Agencies
 
 
-### Goals 
+**Goals **
 * Help people experiencing homelessness to actually get out of homeless shelters by connecting them with housing and related services.  
 * Provide beds for people who do not have anywhere to go, and provide three meals a day for those who stay with them and also for community members. 
 * Serve as an emergency shelter while providing programs on addiction support, food services, food services training programs, social housing, employment and education services, hospice care/ end of life care, intense chronic illness care and primary care.  
 
 
-### Pain Points 
+**Pain Points **
 
 * High workload, hence perform all levels of work related to data collection and analysis alone and expecting to have a staff team. Currently, work with team of volunteers for data entry. As some volunteer staff work in data entry once or twice a month, getting people trained to enter information accurately into the system is a challenge.  
 * A huge challenge is that refugees are flooding into the shelter system. * There is a lack of shelter beds, especially in the winter. So, the work involves analyzing data and trying to find ways to get a better sense of how many are coming in, where they are coming from, how long they are staying with us and finding to get that information to decision making teams. This data helps us to hire more people to help.  
@@ -168,7 +168,7 @@ Collaborates with:
 * CRMS system has not upgraded in the past 12 years. It is rated at five for now. We are also underutilizing it. These systems are never perfect and not built for shelters. It is more specific to housing organizations and specifically for case management.  
 * Entering data by humans has a human error component. We manually go through data pulled out and double-check for errors. 
 
-### Needs 
+**Needs **
 
 * Ensuring data going into the system is as clean as possible so that it is usable and reliable for use.  
 * Use data to justify new hires to the organization so that a growing number of clients can be catered to. 
@@ -181,7 +181,8 @@ Collaborates with:
 * There is a need to have digestible, real usable information close to real-time.   
 * There is a need to increase knowledge and capacity with predictive analytics by using machine learning and AI. 
 
-### Responsibilities 
+**Responsibilities **
+
 * Carry out activities related to research statistics and data. Collect information based on who is staying with us, and their connection with different support services. I will explore that data to get a better understanding of who our clients are and what their needs are.  
 * Work with different programs to build program evaluations and oversee client data management. 
 * Promote data collection in the organization. 
