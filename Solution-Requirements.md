@@ -5,12 +5,12 @@ This page contains the Functional Requirements of the DASH System Project.
 | Req # | Category | Requirement | Priority | 
 |----------|----------|----------|----------|
 | FR-001   | Unhoused and housed Tracking  | The dashboard should display the number of people who are known to be housed, unhoused or homeless as well as estimates for hidden homelessness to help City Councilors understand the severity of the problem in Ottawa. This is calculated by comparing the list of individuals and the dashboard should display the aggregated number for each city   | 1    |
-| FR-002   | The dashboard should allow viewing of demographic details (e.g., age, marital status, gender, income, student/working status, disability, mental health conditions, origin location) of all the people who are unhoused and housed. * The age dashboard should categorize age into groups such as 0-18, 19-64, 65+ (youth, adults, seniors) * Marital status should be categorized as never married, married, separated, divorced, widowed.     | Data 4   | Row 2    |
-| FR-003    | Demographic Information    | Data 4   | Row 2    |
-| FR-004    | Demographic Information    | Data 4   | Row 2    |
-| FR-005    | Demographic Information    | Data 4   | Row 2    |
-| FR-006    | Demographic Information    | Data 4   | Row 2    |
-| FR-007    | Demographic Information    | Data 4   | Row 2    |
+| FR-002   | Demographic Information     | The dashboard should allow viewing of demographic details of all the people who are unhoused and housed. The age dashboard should categorize age into groups such as 0-18, 19-64, 65+ (youth, adults, seniors)  | 1    |
+| FR-003    | Demographic Information    | Marital status should be categorized as never married, married, separated, divorced, widowed.   | 1    |
+| FR-004    | Demographic Information    | Gender should be categorized as male, female, non-binary person.    | 1    |
+| FR-005    | Demographic Information    | Employment status should be categorized as student, worker, open to work, unemployed, retired.    | 1    |
+| FR-006    | Demographic Information    | Disability should be categorized as cognitive, hearing, visual, service dog, wheelchair, walker, mental health.    | 1    |
+| FR-007    | Demographic Information    | Mental health conditions should be categorized as mood disorder, anxiety disorders, schizophrenia, personality disorders, eating disorders, gambling, and substance dependency.    | 2    |
 | FR-008    | Data 3   | Data 4   | Row 2    |
 | FR-009    | Data 3   | Data 4   | Row 2    |
 | FR-010    | Data 3   | Data 4   | Row 2    |
