@@ -1,4 +1,4 @@
-## Bernadette: City Councilor, Municipal Government
+## Bernadette: City Councilor
 
 **Background**
 
