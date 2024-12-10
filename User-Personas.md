@@ -204,6 +204,139 @@ Collaborates with:
 * As a Housing Case Manager, I want to know what the actual rent in different areas and reviews of rental units is so that I can understand the market situation of housing prices. 
 
 
+## The Analyst 
+
+### Demographics
+
+
+
+### Goals 
+
+* Help people experiencing homelessness to actually get out of homeless shelters by connecting them with housing and related services.  
+
+* Provide beds for people who do not have anywhere to go.  
+
+* We provide three meals a day for those who stay with us and also for community members. 
+
+* Serve as an emergency shelter while providing programs on addiction support, food services, food services training programs, social housing, employment and education services, hospice care/ end of life care, intense chronic illness care and primary care.  
+
+* Offer specialized services for addiction programs.  
+
+  
+
+### Pain Points 
+
+* Perform all levels of work related to data collection and analysis in the organization alone and expecting to have a team as the workload is high.  
+
+* Work with team of volunteers for data entry.  
+
+* A huge challenge is that refugees are flooding into the shelter system. So, the work involves analyzing data and trying to find ways to get a better sense of how many are coming in, where they are coming from, how long they are staying with us and finding to get that information to decision making teams. This data helps us to hire more people to help.  
+
+* There is a lack of shelter beds, especially in the winter.  
+
+* Opioid epidemic is an issue in the city, and we provide a range of services from harm reduction programs to a five-month residential program that’s abstinence based to support that.  
+
+* We are less good at tracking social housing information.  
+
+* The software does not change at the same pace as the environment in the homeless situation. The current system is 12 years old and has not changed in a long time.  
+
+* As some volunteer staff work in data entry once or twice a month, getting people trained to enter information accurately into the system is a challenge.  
+
+* We do not have up to date information because staff administration time to keep this going is a lot.  
+
+* The information that goes into HIFIS is difficult to take out from HIFIS. And HIFIS is not compatible with our internal system, so we have to enter twice into HIFIS and our systems. Funding that we get relies on the information in HIFIS. 
+
+* Funders always come and go so they have more demands and more spreadsheets to complete and fill out. These tasks add redundancy and take more time and effort.  
+
+* Multiple systems to pull out data makes it tougher on the analysis side.  
+
+* For some of the city funded positions, they change the requirements for stats every year, so there is a new spreadsheet to fill each year.  
+
+* CRMS system has not upgraded in the past 12 years. It is rated at five for now. We are also underutilizing it. These systems are never perfect and not built for shelters. It is more specific to housing organizations and specifically for case management.  
+
+* The IHS system improvements are delayed every six months. 
+
+* Entering data by humans has a human error component.  
+
+* The waitlist started 25 years ago on Lotus Notes.  
+
+* We manually go through data pulled out and double-check for errors. 
+
+* We have a huge challenge of refugees entering the shelter system.  
+
+### Needs 
+
+* Ensuring data going into the system is as clean as possible so that it is usable and reliable for use.  
+
+* Use data to justify new hires to the organization so that a growing number of clients can be catered to. 
+
+* There is a need to pull information from multiple places and staff.  
+
+* The need to maintain consistent data in excel sheets maintained by Staff and then input that data into the online client management system. 
+
+* There is a need to track clients who come in and go out, and their allocation to beds each night. 
+
+* The current system largely is a manual process, and it is tedious to work with it.  
+
+* The indigenous status has been built into the system but there is a need to enter veteran data which is a priority because a lot of the funding comes through that. However, there is a need to get the initial development contract closed out.  
+
+* There is a need to automate drillable charts and dashboards which were created long ago. 
+
+* There is a need to have digestible, real usable information close to real-time.   
+
+* There is a need to increase knowledge and capacity with predictive analytics by using machine learning and AI. 
+
+ 
+
+### Responsibilities 
+
+* Carry out activities related to research statistics and data.  
+
+* Work with different programs to build program evaluations and oversee client data management. 
+
+* Collect information based on who is staying with us, and their connection with different support services. I will explore that data to get a better understanding of who our clients are and what their needs are.  
+
+* Promote data collection in the organization.  
+
+* Take raw data, clean it up and get it ready for communications, so that fundraising teams can use it in different ways.  
+
+* Prepare statistics and reports for monthly board meetings and for senior leadership teams. 
+
+* Maintain relationships with managers to ensure that the data prepared goes into the right hands for decision making.  
+
+* Volunteers help with data entry, so I work with them as well. But I do all the levels of work.  
+
+* We track if a client is working with a case manager to find housing.  
+
+* I work closely with the housing registry. I work to migrate their waitlist data from an antiquated program, Lotus Notes, to a new proprietary system built by some developers through a consortium.  
+
+* Involved in migrating to the new system and decommissioning “Shamus” the existing system. Conducting test cycles, scrubbing and exporting data.  
+
+* I manage HIFIS as a community coordinator. I deal with web applications and support in the back end running statistical analysis reports, doing business analyst work, and project management. 
+
+* My direct services are supporting the shelters primarily or service providers in helping them make sure that they have a smooth operating piece of software that they can collect data, help create reports for them, help them training as well, but also getting them to realize that the date of their inputting is not just for us, that is to be consumed by the end used for them for their purposes.  
+
+* Making custom reports and helping them get structured data back for them (shelters) and their use. 
+
+  
+
+### User Stories 
+
+* As an analyst, I want to track housing unit vacancies down to the unit level (e.g., Unit 304) so that I can update the system and feed vacancy information into the waitlist data, ensuring up-to-date tracking of available units. 
+
+* As an analyst, I want to allow different programs to pick key indicators and client interactions with programs, so that we can track client progress in a program. 
+
+* As an analyst, I want to track below-market rent or affordable housing units where rent is set at 70-80% of the average market rent so that I can monitor and report on affordable housing availability. 
+
+* As an analyst, I want to track how many refugees are coming in, where they are coming from, how long they are staying with us so that the decision-making teams can make programming decisions to help refugees.  
+
+* As an analyst, I want to collect information about clients’ eligibility for supportive housing - as being an active client of the Canadian Mental Health Association) so that I can direct clients to the appropriate supportive housing provider based on their specific needs and program requirements. 
+
+* As an analyst, I want to provide a public dashboard that displays common demographic data (e.g., average length of stay, families, individuals, singles, children) so that stakeholders and the public can access and download this data easily from the city’s open data project. 
+
+* As an analyst, I want to track key indicators of client interactions and various types of data across different programs so that I can assess program performance and ensure data is available for analysis and reporting. 
+
+* As an analyst, I want to track how many clients come in and go out so that we can track who is in what bed each night and improve allocation rates. 
 
 
 
@@ -211,8 +344,7 @@ Collaborates with:
 
 
 
-
-
+> 
 
 Previous Version (2023 - outdated): 
 The description and characteristics of all user personas of the DASH project can be found by this link - https://docs.google.com/presentation/d/1aNfVgLSR1q5iigw-zfZrXgePTxbxYPGJNTmPjiZi9ZU/edit#slide=id.g2850def9de8_0_76. 
