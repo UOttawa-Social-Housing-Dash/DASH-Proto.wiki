@@ -7,7 +7,7 @@
 * Work environment: The City
 * Equipment: Phone + Computer 
 
-**Collaborates with:  **
+**Collaborates with:**
 
 * Federal and Provincial Governments 
 * Local Government Departments 
@@ -28,7 +28,7 @@
 * Data to inform the governments on how much funding is needed by the City to design appropriate programs to rehouse people.  
 * Rapidly rehouse people on the streets and in encampments.   
 
-**Pain Points:  **
+**Pain Points:**
 
 * Securing adequate funding for social housing programs is often a significant challenge.  
 * The need for better coordination between 3 levels of Government on housing issues and data, to design relevant programs.  
@@ -38,7 +38,7 @@
 * Having to turn away people from Interval House during an epidemic of gender-based violence.  
 * Obtaining data on people’s health status such as disability, including mental health addictions is difficult.   
 
-**Responsibilities:  **
+**Responsibilities:**
 
 * Obtain funding from Provincial and Federal Governments for homelessness eradication programs.  
 * Influence the City to buy property to build supportive housing hubs and affordable housing in the city.   
@@ -71,7 +71,7 @@
 * Resource Centers and Peer Assisted Team 
 * Community and Partnership Development Team 
 
-**Goals **
+**Goals**
 
 * The main goal is to end homelessness and let people live with dignity.  
 * We manage supportive housing building locations in the city.  
@@ -82,7 +82,7 @@
 * Help with youth and those who want to get a pardon or criminal record taken off.  
 * Provide mental health programs, provide food security and community engagement. 
 
-**Needs **
+**Needs**
 
 * There is a gap between data and frontline, and data needs to be more accessible. The frontline workers find it hard to read data and express their needs or express what they found worked or didn’t work right.  
 * There is a need to record health care data, whether they have access to it or not, and not store names. This data is needed by the Federal and Provincial Governments.  
@@ -105,7 +105,7 @@
 * Lack of a comprehensive siloed database that we can have to access to or a comprehensive program that everyone can have access to and use instead of using different sources or programs.  
 * We do not have programs for people that are newly homeless. 
 
-**Responsibilities **
+**Responsibilities**
 
 * Maintain Partnerships with Municipality, Building Owners and Managers to place tenants and follow up with them. They refer clients who are struggling with living arrangements to ensure they do not lose their housing. 
 * Obtain referrals from city through the coordinated access system. Filter out referrals and pick those who are chronically homeless and have high acuity.  
@@ -148,13 +148,13 @@
 * Government Agencies
 
 
-**Goals **
+**Goals**
 * Help people experiencing homelessness to actually get out of homeless shelters by connecting them with housing and related services.  
 * Provide beds for people who do not have anywhere to go, and provide three meals a day for those who stay with them and also for community members. 
 * Serve as an emergency shelter while providing programs on addiction support, food services, food services training programs, social housing, employment and education services, hospice care/ end of life care, intense chronic illness care and primary care.  
 
 
-**Pain Points **
+**Pain Points**
 
 * High workload, hence perform all levels of work related to data collection and analysis alone and expecting to have a staff team. Currently, work with team of volunteers for data entry. As some volunteer staff work in data entry once or twice a month, getting people trained to enter information accurately into the system is a challenge.  
 * A huge challenge is that refugees are flooding into the shelter system. * There is a lack of shelter beds, especially in the winter. So, the work involves analyzing data and trying to find ways to get a better sense of how many are coming in, where they are coming from, how long they are staying with us and finding to get that information to decision making teams. This data helps us to hire more people to help.  
@@ -168,7 +168,7 @@
 * CRMS system has not upgraded in the past 12 years. It is rated at five for now. We are also underutilizing it. These systems are never perfect and not built for shelters. It is more specific to housing organizations and specifically for case management.  
 * Entering data by humans has a human error component. We manually go through data pulled out and double-check for errors. 
 
-**Needs **
+**Needs**
 
 * Ensuring data going into the system is as clean as possible so that it is usable and reliable for use.  
 * Use data to justify new hires to the organization so that a growing number of clients can be catered to. 
@@ -181,7 +181,7 @@
 * There is a need to have digestible, real usable information close to real-time.   
 * There is a need to increase knowledge and capacity with predictive analytics by using machine learning and AI. 
 
-**Responsibilities **
+**Responsibilities**
 
 * Carry out activities related to research statistics and data. Collect information based on who is staying with us, and their connection with different support services. I will explore that data to get a better understanding of who our clients are and what their needs are.  
 * Work with different programs to build program evaluations and oversee client data management. 
