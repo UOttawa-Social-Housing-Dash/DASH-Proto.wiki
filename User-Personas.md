@@ -1,4 +1,4 @@
-## Persona 1: City Councilor 
+## Bernadette: City Councilor, Municipal Government
 
 ### Background
 
@@ -55,7 +55,7 @@ Collaborates with:
 * As a City Councilor, I want to know the reasons why people lost their housing (i.e., eviction, inability to pay bills, substance abuse, mental health issues), so that I can provide the right support programs to ensure they can maintain their tenancy in the long-term.   
 
 
-## Persona 2: Housing Case Manager
+## Penny: Housing Case Manager
 
 ### Background
 
@@ -130,7 +130,7 @@ Collaborates with:
 * As a Housing Case Manager, I want to know what the actual rent in different areas and reviews of rental units is so that I can understand the market situation of housing prices. 
 
 
-## The Analyst 
+## Raj: The Data Analyst 
 
 ### Demographics
 
@@ -213,13 +213,3 @@ COLLABORATES WITH:
 * As an analyst, I want to track key indicators of client interactions and various types of data across different programs so that I can assess program performance and ensure data is available for analysis and reporting. 
 * As an analyst, I want to track how many clients come in and go out so that we can track who is in what bed each night and improve allocation rates. 
 
-
-
-
-
-
-
-> 
-
-Previous Version (2023 - outdated): 
-The description and characteristics of all user personas of the DASH project can be found by this link - https://docs.google.com/presentation/d/1aNfVgLSR1q5iigw-zfZrXgePTxbxYPGJNTmPjiZi9ZU/edit#slide=id.g2850def9de8_0_76. 
