@@ -11,15 +11,30 @@ This page contains the Functional Requirements of the DASH System Project.
 | FR-005    | Demographic Information    | Employment status should be categorized as student, worker, open to work, unemployed, retired.    | 1    |
 | FR-006    | Demographic Information    | Disability should be categorized as cognitive, hearing, visual, service dog, wheelchair, walker, mental health.    | 1    |
 | FR-007    | Demographic Information    | Mental health conditions should be categorized as mood disorder, anxiety disorders, schizophrenia, personality disorders, eating disorders, gambling, and substance dependency.    | 2    |
-| FR-008    | Data 3   | Data 4   | Row 2    |
-| FR-009    | Data 3   | Data 4   | Row 2    |
-| FR-010    | Data 3   | Data 4   | Row 2    |
-| FR-011    | Data 3   | Data 4   | Row 2    |
-| FR-012    | Data 3   | Data 4   | Row 2    |
-| FR-013    | Data 3   | Data 4   | Row 2    |
-| FR-014    | Data 3   | Data 4   | Row 2    |
-| FR-015    | Data 3   | Data 4   | Row 2    |
+| FR-008    | Demographic Information   | Origin location should be noted as the city of origin.     | 2    |
+| FR-009    | Demographic Information   | When the homeless category is selected on the dashboard, the rest of the demographics should be amended accordingly to reflect the homeless population.   | 1    |
+| FR-010    | Demographic Information   | The dashboard should categorize people into diversity groups, considering, black, visible minority, indigenous – First Nations, indigenous – Inuit, indigenous – Métis, veteran, and none. These groups must be clearly defined according to a nationally accepted standard.   | 1    |
+| FR-011    | Housing Needs   | For each housing type, the dashboard should provide insights into types of housing settings that are best meeting people’s needs, helping maintain the most effective facilities. Housing facilities should include housing supports, furniture, food, technology, disability, addiction support etc.   | Row 2    |
+| FR-012    | Housing Needs   | Data 4   | Row 2    |
+| FR-013    | Housing Needs   | Data 4   | Row 2    |
+| FR-014    | Housing Needs   | Data 4   | Row 2    |
+| FR-015    | Housing Needs   | Data 4   | Row 2    |
+| FR-016    | Housing Needs   | Data 4   | Row 2    |
+| FR-016    | Housing Needs   | Data 4   | Row 2    |
+| FR-016    | Housing Needs   | Data 4   | Row 2    |
+| FR-016    | Housing Needs   | Data 4   | Row 2    |
+| FR-016    | Housing Needs   | Data 4   | Row 2    |
 | FR-016    | Data 3   | Data 4   | Row 2    |
-
-
-
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
+| FR-016    | Data 3   | Data 4   | Row 2    |
