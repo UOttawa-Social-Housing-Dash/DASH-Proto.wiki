@@ -156,22 +156,17 @@ COLLABORATES WITH:
 
 ### Pain Points 
 
-* High workload, hence perform all levels of work related to data collection and analysis in the organization alone and expecting to have a team. Currently, work with team of volunteers for data entry.  
-* As some volunteer staff work in data entry once or twice a month, getting people trained to enter information accurately into the system is a challenge.  
-* A huge challenge is that refugees are flooding into the shelter system. So, the work involves analyzing data and trying to find ways to get a better sense of how many are coming in, where they are coming from, how long they are staying with us and finding to get that information to decision making teams. This data helps us to hire more people to help.  
-* We have a huge challenge of refugees entering the shelter system.  
-* There is a lack of shelter beds, especially in the winter.  
+* High workload, hence perform all levels of work related to data collection and analysis alone and expecting to have a staff team. Currently, work with team of volunteers for data entry. As some volunteer staff work in data entry once or twice a month, getting people trained to enter information accurately into the system is a challenge.  
+* A huge challenge is that refugees are flooding into the shelter system. * There is a lack of shelter beds, especially in the winter. So, the work involves analyzing data and trying to find ways to get a better sense of how many are coming in, where they are coming from, how long they are staying with us and finding to get that information to decision making teams. This data helps us to hire more people to help.  
 * Opioid epidemic is an issue in the city, and we provide a range of services from harm reduction programs to a five-month residential program that’s abstinence based to support that.  
 * The software does not change at the same pace as the environment in the homeless situation. The current system is 12 years old and has not changed in a long time.  
-* We do not have up to date information because staff administration time to keep this going is a lot.  
+* We do not have up to date information because staff administration's time to keep this going is a lot.  
 * Funders always come and go so they have more demands and more spreadsheets to complete and fill out. These tasks add redundancy and take more time and effort.  
-* For some of the city funded positions, they change the requirements for stats every year, so there is a new spreadsheet to fill each year.  
+* For some of the city funded positions, they change the requirements for statistics every year, so there is a new spreadsheet to fill each year.  
 * The information that goes into HIS is difficult to take out from HIS. And HIS is not compatible with our internal system, so we have to enter twice into HIS and our systems. Funding that we get relies on the information in HIS. 
 * Multiple systems to pull out data makes it tougher on the analysis side.  
 * CRMS system has not upgraded in the past 12 years. It is rated at five for now. We are also underutilizing it. These systems are never perfect and not built for shelters. It is more specific to housing organizations and specifically for case management.  
-* The HIS2 system improvements are delayed every six months. 
-* Entering data by humans has a human error component.  
-* We manually go through data pulled out and double-check for errors. 
+* Entering data by humans has a human error component. We manually go through data pulled out and double-check for errors. 
 
 ### Needs 
 
@@ -187,18 +182,17 @@ COLLABORATES WITH:
 * There is a need to increase knowledge and capacity with predictive analytics by using machine learning and AI. 
 
 ### Responsibilities 
-* Carry out activities related to research statistics and data.  
+* Carry out activities related to research statistics and data. Collect information based on who is staying with us, and their connection with different support services. I will explore that data to get a better understanding of who our clients are and what their needs are.  
 * Work with different programs to build program evaluations and oversee client data management. 
-* Collect information based on who is staying with us, and their connection with different support services. I will explore that data to get a better understanding of who our clients are and what their needs are.  
-* Promote data collection in the organization.  
+* Promote data collection in the organization. 
 * Take raw data, clean it up and get it ready for communications, so that fundraising teams can use it in different ways.  
 * Prepare statistics and reports for monthly board meetings and for senior leadership teams. 
 * Maintain relationships with managers to ensure that the data prepared goes into the right hands for decision making.  
 * Volunteers help with data entry, so I work with them as well. But I do all the levels of work.  
 * Track if a client is working with a case manager to find housing.  
-* I work closely with the housing registry. I work to migrate their waitlist data from an antiquated program, Lotus Notes, to a new proprietary system built by some developers through a consortium.  
+* I work closely with the housing registry. I work to migrate their waitlist data from an antiquated program, L-Notes, to a new proprietary system built by some developers through a consortium.  
 * Involved in migrating to the new system and decommissioning the existing system. Conducting test cycles, scrubbing and exporting data.  
-* I manage HIS as a community coordinator. I deal with web applications and support in the back end running statistical analysis reports, doing business analyst work, and project management. 
+* I manage HIS as a coordinator. I deal with web applications and support in the back end running statistical analysis reports, doing analysis work. 
 * My direct services are supporting the shelters primarily or service providers in helping them make sure that they have a smooth operating piece of software that they can collect data, help create reports for them, help them training as well, but also getting them to realize that the date of their inputting is not just for us, that is to be consumed by the end user for their purposes.  
 * Making custom reports and helping them get structured data back for them (shelters) and their use. 
 
