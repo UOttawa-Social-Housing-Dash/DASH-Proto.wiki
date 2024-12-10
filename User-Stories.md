@@ -5,7 +5,7 @@ This page will contain the user stories for the DASH-System project for each per
 ### User Stories: 
 
 * As a City Councilor, I want to see the number of people who are unhoused (known) and in hidden homelessness (unknown), so that I can comprehend the severity of the problem in the city and request for funding accordingly.  
-* As a City Councilor, I want to their demographics (i.e., age, marital status, income or working/student status, health status like disability or mental health addictions and origin location) and categorization of people (i.e., as singles, families, youth, women experiencing violence, priority groups), so that I can identify the vulnerable groups and the most in need.   
+* As a City Councilor, I want to understand their demographics (i.e., age, marital status, income or working/student status, health status like disability or mental health addictions and origin location) and categorization of people (i.e., as singles, families, youth, women experiencing violence, priority groups), so that I can identify the vulnerable groups and the most in need.   
 * As a City Councilor, I want to know the retention of people being housed and what sort of setting that people are placed in are best meeting their needs, so that I can understand which facilities need to be maintained.   
 * As a City Councilor, I want to know how long people are being housed in each housing type, so that I can shape policies to expand those housing options and address bottlenecks in others.  
 * As a City Councilor, I want to know the reasons why people lost their housing (i.e., eviction, inability to pay bills, substance abuse, mental health issues), so that I can provide the right support programs to ensure they can maintain their tenancy in the long-term.   
