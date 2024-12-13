@@ -7,7 +7,7 @@
 **Requirements**
 
 * **Req. No.: FR-001** 
-* The dashboard should allow viewing of demographic details (e.g., age, marital status, gender, income, student/working status, disability, mental health conditions, origin location) of all the individuals who are unhoused or unhoused. 
+* The dashboard should allow viewing of demographic details (e.g., age, marital status, gender, income, student/working status, disability, mental health conditions, origin location) of all the individuals who are unhoused or unhoused. Each visualization should be self explanatory, and include a short title, legend, name the X and Y axes, and label the data. 
 * **Req. No.: FR-002:** 
 * The dashboard should depict the age of individuals and categorize age into groups as 0-18, 19-34, 35-44, 45-54, 55-64 and 65+.
 * **Req. No.: FR-003:** 
@@ -21,9 +21,10 @@
 * **Req. No.: FR-007:** 
 * The dashboard should depict the mental health conditions of individuals. Mental health conditions should be categorized as mood disorder, anxiety disorders, schizophrenia, personality disorders, eating disorders, gambling, and substance dependency. https://www.canada.ca/en/public-health/services/chronic-diseases/mental-illness.html 
 * **Req. No.: FR-008:** 
+The dashboard should depict the origin location of individuals. This is where an individual originated from in Canada or outside the country to be able to track their previous location. Origin location should be recorded as the city and province/territory of origin. 
 
 * **Req. No.: FR-009:** 
-
+The dashboard should enable filtering by each demographic data category. When a particular demographic category is selected on the dashboard, the rest of the demographics should be filtered to represent the exact population belonging to that demographic criteria. 
 * **Req. No.: FR-010:** 
 
 
