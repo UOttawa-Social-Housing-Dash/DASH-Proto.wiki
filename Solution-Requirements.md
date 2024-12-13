@@ -20,7 +20,11 @@
 * The dashboard should depict the disabilities of individuals. Disability should be categorized as cognitive, hearing, visual, service dog, wheelchair, walker, and mental health. These disabilities belong to standard categories as per Canadian definitions.
 * **Req. No.: FR-007:** 
 * The dashboard should depict the mental health conditions of individuals. Mental health conditions should be categorized as mood disorder, anxiety disorders, schizophrenia, personality disorders, eating disorders, gambling, and substance dependency. https://www.canada.ca/en/public-health/services/chronic-diseases/mental-illness.html 
+* **Req. No.: FR-008:** 
 
+* **Req. No.: FR-009:** 
+
+* **Req. No.: FR-010:** 
 
 
 
