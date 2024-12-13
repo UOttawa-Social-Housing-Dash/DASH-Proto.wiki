@@ -6,7 +6,7 @@
 
 **Requirements**
 
-* **Req. No.: FR-001** * The dashboard should allow viewing of demographic details (e.g., age, marital status, gender, income, student/working status, disability, mental health conditions, origin location) of all the individuals who are unhoused or unhoused. Each visualization should be self explanatory, and include a short title, legend, name the X and Y axes, and label the data. 
+* **Req. No.: FR-001** The dashboard should allow viewing of demographic details (e.g., age, marital status, gender, income, student/working status, disability, mental health conditions, origin location) of all the individuals who are unhoused or unhoused. Each visualization should be self explanatory, and include a short title, legend, name the X and Y axes, and label the data. 
 * **Req. No.: FR-002:** 
 * The dashboard should depict the age of individuals and categorize age into groups as 0-18, 19-34, 35-44, 45-54, 55-64 and 65+.
 * **Req. No.: FR-003:** 
