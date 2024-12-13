@@ -6,8 +6,7 @@
 
 **Requirements**
 
-**Req. No.: FR-001** 
-
+* **Req. No.: FR-001** 
 * **Req. No.: FR-001:** The dashboard should allow viewing of demographic details (e.g., age, marital status, gender, income, student/working status, disability, mental health conditions, origin location) of all the individuals who are unhoused or unhoused. 
 * **Req. No.: FR-002:** The dashboard should depict the age of individuals and categorize age into groups as 0-18, 19-34, 35-44, 45-54, 55-64 and 65+.
 * **Req. No.: FR-003:** The dashboard should depict the marital status of individuals. Marital status should be categorized as single, married, separated, and widowed. The categorization follows standards in Canada, Reference: https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1314707  
