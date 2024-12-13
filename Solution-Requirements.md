@@ -1,6 +1,7 @@
 ## Functional Requirements
 
 **User:** City Councilor 
+
 **Category:** Demographic Information
 
 **Requirements**
@@ -27,8 +28,34 @@ The dashboard should enable filtering by each demographic data category. When a 
 
 **User:** City Councilor 
 
-**Category:** Demographic Information
+**Category:** Housing Status
+
 * **Req. No.: FR-010:** 
+* The dashboard should display the number of people who are known to be housed and unhoused to help understand the severity of the problem. 
+The visualization should display the aggregated number for each city. 
+
+* **Req. No.: FR-011:** 
+* The dashboard should track the retention rate of housed individuals in rental housing. The retention rate is calculated as = number of tenants that move out over 12 months/ number of housed in that housing type in a year x 100%. The visualization should specify the retention rate per type of housing for each year.
+
+* **Req. No.: FR-012:** 
+* For each housing type, the dashboard should provide insights into types of housing amenities that are best meeting people’s needs, helping maintain the most effective facilities. Housing amenities should include housing supports, furniture, food, technology, disability, addiction support etc. They should be categorized based on the housing amenities. 
+
+* **Req. No.: FR-013:** 
+The dashboard should track accommodation types to enable people with disabilities to overcome physical, technological, or informational barriers in housing. Aligned with Canadian standards, following types of accommodation are required: physical accommodation; communication accommodation; assistive accommodation through technological and human support; procedural accommodation through flexible work /educational schedules and alternate formats. Reference: https://www.canada.ca/en/employment-social-development/programs/disability/arc/reference-guide.html#h2.3-h3.1
+
+* **Req. No.: FR-014:** 
+
+* **Req. No.: FR-015:** 
+
+* **Req. No.: FR-016:** 
+
+* **Req. No.: FR-017:** 
+
+* **Req. No.: FR-018:** 
+
+* **Req. No.: FR-019:** 
+
+
 
 
 
