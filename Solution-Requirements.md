@@ -44,18 +44,28 @@ The visualization should display the aggregated number for each city.
 The dashboard should track accommodation types to enable people with disabilities to overcome physical, technological, or informational barriers in housing. Aligned with Canadian standards, following types of accommodation are required: physical accommodation; communication accommodation; assistive accommodation through technological and human support; procedural accommodation through flexible work /educational schedules and alternate formats. Reference: https://www.canada.ca/en/employment-social-development/programs/disability/arc/reference-guide.html#h2.3-h3.1
 
 * **Req. No.: FR-014:** 
-* The dashboard should track the average duration of stay in rental and permanent housing units for each year, for the purpose of understanding how long people are being housed in each type of housing to help City Councilors shape policies to expand housing options that work and address bottlenecks in underperforming types. Duration of stay is calculated for an individual by using the start date and end date of an occupancy for a housing type, and taken as an average over the total number of individuals.
+* The dashboard should track the average duration of stay in rental and permanent housing units for each year. Duration of stay is calculated for an individual by using the start date and end date of an occupancy for a housing type, and taken as an average over the total number of individuals.
 
 * **Req. No.: FR-015:** 
+* The dashboard should track the reasons why people lost their housing (e.g., non-payment of rent, disturbing other tenants, damage, persistent late payment, illegal activity, overcrowding, ceases to qualify for subsidized housing, inability to pay bills, substance abuse) and indicate how many individuals lost housing under each reason.
+
+
+**User:** Housing Case Manager 
+
+**Category:** Housing Status
 
 * **Req. No.: FR-016:** 
+* The dashboard should provide access to client housing status (housed and unhoused) and the number of individuals for each type of housing status. 
 
 * **Req. No.: FR-017:** 
+* The dashboard should track the in and out status of shelter clients to identify the number of individuals booked in the shelter per year. Clients’ in or out status is calculated using the start date and end date of an occupancy for the housing type called ‘shelter’ and other 'types of shelters' such as emergency and women's shelters. 
 
 * **Req. No.: FR-018:** 
+* The dashboard should track housing locations with the city and province/ territory and associated landlord details (including landlord name, address and contact number) to prevent over-saturation and aid decision-making. 
+
 
 * **Req. No.: FR-019:** 
-
+* The dashboard should display permanent housing and rental housing unit prices for each city to provide insights into the housing market. 
 
 
 
