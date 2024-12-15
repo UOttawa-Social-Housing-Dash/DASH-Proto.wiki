@@ -91,19 +91,23 @@ The dashboard should track accommodation types to enable people with disabilitie
 **Category:** Housing Information Tracking
 
 * **Req. No.: FR-025:** 
-* The system should allow housing providers to track vacancies at the unit level (e.g., Unit 304). For this purpose, the system must automatically feed vacancy data into the waitlist system for real-time updates. 
+* The dashboard should allow housing providers to track vacancies at the unit level (e.g., Unit 304). For this purpose, the system must automatically feed vacancy data into the waitlist system for real-time updates. 
 The vacancy status should be displayed as occupied, vacant, under maintenance.
 
 * **Req. No.: FR-026:** 
-* The system must allow program administrators to input and track rent data for affordable housing units set at 70-80% of the average market rent. 
-
-The system must enable reporting on affordable housing availability and occupancy. 
-
-The system must calculate and display a comparison between actual rent and market rent. 
+* The dashboard should track and display rent data for various types of affordable housing units set at 70-80% of the average market rent. The system must calculate and display a comparison between actual rent and market rent, separately. 
 
 * **Req. No.: FR-027:** 
-* 
+* The dashboard should track and display client eligibility data for supportive housing programs by means of an individual's housing application and registry application. The dashboard should display the number of individuals who are eligible for housing under each application for each year.
 
+* **Req. No.: FR-028:** 
+* The dashboard should maintain a client’s eligibility history and record interactions for each year. These individuals have a housing application in place or have applied to the registry and have a registry ID. 
+
+* **Req. No.: FR-029:** 
+* The dashboard should allow program managers to track key performance indicators related to client interactions across various programs. The system should allow the collection of outcome data on programs and services. 
+
+* **Req. No.: FR-030:** 
+* The system dashboard should support real-time updates to the demographic data displayed on the dashboard to ensure all data is up to date. 
 
 
 ## Non-Functional Requirements
