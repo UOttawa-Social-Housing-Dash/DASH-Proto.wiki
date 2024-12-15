@@ -63,10 +63,46 @@ The dashboard should track accommodation types to enable people with disabilitie
 * **Req. No.: FR-018:** 
 * The dashboard should track housing locations with the city and province/ territory and associated landlord details (including landlord name, address and contact number) to prevent over-saturation and aid decision-making. 
 
-
 * **Req. No.: FR-019:** 
 * The dashboard should display permanent housing and rental housing unit prices for each city to provide insights into the housing market. 
 
+**User:** Housing Case Manager 
+
+**Category:** Programs and Services
+
+* **Req. No.: FR-020:** 
+* The dashboard should track a client’s success in Support Program areas such as reduced alcohol use, decreased overdoses, life satisfaction, and overall wellbeing for public reporting and changing perceptions of homelessness. The success is evaluated on a rating assigned to their progress in the program, after completion. 
+
+* **Req. No.: FR-021:** 
+* The dashboard should display the status of individuals / households in a occupied housing unit for outcome reporting to funders. The housing status outcome should be recorded as stable, in housing support, at risk, unstable, or inactive. Inactive individuals are those without a status update. 
+
+* **Req. No.: FR-022:** 
+* The dashboard should track all support services offered (e.g., technology, housing support, ID and documentation, employment, education, food) by shelters and housing providers used by clients in one centralized location.  
+
+* **Req. No.: FR-023:** 
+* The dashboard should provide features to analyze program statistics and success rates for reporting to the City and Funders. The programs include physical health support, mental health support, addiction support, and wellbeing support. These programs should be assigned measurable statistics.
+
+* **Req. No.: FR-024:** 
+* The dashboard should allow tracking of financial data by each organizations (i.e. shelter, housing providers), such as spending on food and beverages, technology, furniture supplies, support services, health and wellness, education, employment, clothing and personal items, financial assistance, reintegration support and other resources, for inclusion in City and Funder reports. 
+
+
+**User:** The Analyst
+
+**Category:** Housing Information Tracking
+
+* **Req. No.: FR-025:** 
+* The system should allow housing providers to track vacancies at the unit level (e.g., Unit 304). For this purpose, the system must automatically feed vacancy data into the waitlist system for real-time updates. 
+The vacancy status should be displayed as occupied, vacant, under maintenance.
+
+* **Req. No.: FR-026:** 
+* The system must allow program administrators to input and track rent data for affordable housing units set at 70-80% of the average market rent. 
+
+The system must enable reporting on affordable housing availability and occupancy. 
+
+The system must calculate and display a comparison between actual rent and market rent. 
+
+* **Req. No.: FR-027:** 
+* 
 
 
 
