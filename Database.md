@@ -102,34 +102,33 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 
 * Thereafter, the SQL Server was created in the new Azure Account. The following steps were followed:
 * Thereafter, login to the Azure account and make sure that you are in the Home page. Click on the 'create new resource'.
-* Search through the resources to find 'SQL Server (Logical Server) and create a logical server.
+* Search through the resources to find 'SQL Server (Logical Server) and create a logical SQL Server.
 * Then, specify the configurations as follows: 
 
+* Specify the Azure subscription from the drop down. 
+* Select the resource group. This is the resource group you create when you set up the server.
+* Create a server name and specify the location. The closest location is selected for a faster service. 
 
 <img width="1116" alt="1" src="https://github.com/user-attachments/assets/f1903dc7-b60c-4487-8a31-bb28dc9c0b2f" />
 
+* Specify the authentication method as 'SQL Authentication'. 
+* Then create a server admin login and password. You will use these credentials to access the database. Go to next.
 
 <img width="1114" alt="2" src="https://github.com/user-attachments/assets/fdebdbe7-63be-471c-8163-bf77f8ccdb9e" />
 
-
-<img width="1351" alt="3" src="https://github.com/user-attachments/assets/47113293-336b-4179-8ce1-6410c9c9612b" />
-
+* Review the settings you added as shown in the diagram below. Then create the database. The database will start deploying.
 
 <img width="1351" alt="4" src="https://github.com/user-attachments/assets/deb30b36-599f-4123-b07e-ce64ec087f4a" />
 
-
-<img width="1351" alt="5" src="https://github.com/user-attachments/assets/a0eb6561-a9f6-4c41-aa96-ef21b928c261" />
-
+* Once deployed, the following confirmation screen is displayed. 
 
 <img width="1351" alt="6" src="https://github.com/user-attachments/assets/bf4e0e6f-f490-4d72-9a90-84e289921b40" />
-
-
 
 * You have created a logical SQL Server. 
 
 ## Importing the DASH DB version 1 to the new SQL Server
 
-* 
+* Login to SQL Server Management Studio (SSMS) and connect to the new SQL Server. Click on 
 * 
 * 
 * 
