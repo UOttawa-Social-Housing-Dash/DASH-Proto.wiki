@@ -85,7 +85,7 @@ Use the username and password created in "Select  authentication method" step
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/27364ff8-f4be-48c6-97e5-b46a409de236)
 
 
-# Migrating the DB to a New Server (Fall 2024)
+# Migrating the DB to a New SQL Server in Azure (Fall 2024)
 
 As the first version database (source) was in a different Azure account, we created a new dedicated Azure account for the DASH project.
 Then, the SQL database was migrated to a new SQL Server (target) under a new Azure account. This section explains the process followed for migration. 
