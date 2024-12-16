@@ -8,7 +8,28 @@ The data framework for the DASH system is designed to centralize and organize so
 
 ## An explanation of the related tables and their responsibilities in the DASH DB v2:
 
-## Household Table
+### Individual Table
+
+![Individual](https://github.com/user-attachments/assets/d8af4b18-c1d7-488b-b778-1696a3cdacc6)
+
+**Responsibility:** Manages information about individuals.
+
+**Reason for Existence:** To store information about individuals associated with homelessness or low-income population, or/and social housing ecosystem. 
+
+**Relations**
+This table refers to each individual. Each individual in the individual table should have one, unique individual ID, while the Individual Disability table store the household ID to track the status of each family.
+
+**Data Dictionary**
+*  individualID: Unique identifier for each individual. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
+* yearOfBirth: The year and month an individual was born. 
+* yearOfDeath: The year and month an individual passed. 
+* citizenshipStatus: The citizenship of an individual. These values include citizen, PR holder, temporary worker, student, and refugee. 
+* genderType: The gender of an individual, including male, female or non-binary. 
+* diverseStatus: This is the diversity status of an individual. It can be indigenous, veteran, women affected with violence, black, minority or none. 
+* maritalStatus: The marital status of an individual. This includes single, married, separated, widowed, and common law. 
+* incomeStatus: This is the income status of an individual. It can be employed, unemployed, student, retired.
+
+### Household Table
 
 > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/456f46df-d1f8-400f-b819-c7ee8ea349ae)
  
