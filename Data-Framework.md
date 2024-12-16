@@ -18,6 +18,9 @@ The data framework for the DASH system is designed to centralize and organize so
 
 **Relations**
 This table refers to each individual. Each individual in the individual table should have one, unique individual ID, while the Individual Disability table store the household ID to track the status of each family.
+This table has 1 foreign key (household ID).Since each individual is associated with one household ID, and multiple individuals can belong to the same household, a many-to-one relationship between the individual table and the household table has been designed. "Individual" refers to each member of a family, and "household" refers to that family.
+
+As each individual can have multiple disabilities and require various types of disability support, the 'individual' table should establish a connection to the 'disabilitySupport' table using a junction table called 'individualDisability'.
 
 **Data Dictionary**
 *  individualID: Unique identifier for each individual. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
@@ -29,35 +32,30 @@ This table refers to each individual. Each individual in the individual table sh
 * maritalStatus: The marital status of an individual. This includes single, married, separated, widowed, and common law. 
 * incomeStatus: This is the income status of an individual. It can be employed, unemployed, student, retired.
 
+
 ### Household Table
-
-> ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/456f46df-d1f8-400f-b819-c7ee8ea349ae)
  
-> **Responsibility:** Manages information about households.
+**Responsibility:** Manages information about households.
 
-> **Reason for Existence:** To store information about households associated with individuals, occupations, and housing applications.
+**Reason for Existence:** To store information about households associated with individuals, occupations, and housing applications.
 
-> **Relations**
-> >This table refers to each family. Each individual in the individual table should have one household ID, while the housing application table and the occupation table store the household ID to track the status of each family.
+**Relations**
+This table refers to each family. Each individual in the individual table should have one household ID, while the housing application table and the occupation table store the household ID to track the status of each family.
 
- > > >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e722cd72-8a5a-42ff-b4f6-cc1f78578b1e)
-
- > **data dictionary**
-> >*  householdID: Unique identifier for each household. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
+**Data Dictionary**
+*  householdID: Unique identifier for each household. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
 
 ## HousingApplication Table
 
+![HousingApp](https://github.com/user-attachments/assets/483a11ae-ef1b-4fab-ba63-98b1a12f2a84)
 
->![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/9341b346-dc9c-42fd-9da5-60333a64c9c7)
+**Responsibility:** Manages housing applications.
 
+**Reason for Existence:** To store information about housing applications, their states, and related details. When a household submits an application, this table is used to track it through the 'state' field. Each time the state changes, the date of entry into that state is recorded in the "enterStateDate" field. For example, when a household's application is approved, its state changes to "awaiting," and when the household settles in social housing, its state changes to "living," and so on. The household can also populate the fields "BeforeSettlePlaceType" and "AfterMoveOutPlaceType," which refer to the place of residence before settling in social housing and the destination after moving out of social housing.
 
-> **Responsibility:** Manages housing applications.
+**Relations**
 
->**Reason for Existence:** To store information about housing applications, their states, and related details. When a household submits an application, this table is used to track it through the 'state' field. Each time the state changes, the date of entry into that state is recorded in the "enterStateDate" field. For example, when a household's application is approved, its state changes to "awaiting," and when the household settles in social housing, its state changes to "living," and so on. The household can also populate the fields "BeforeSettlePlaceType" and "AfterMoveOutPlaceType," which refer to the place of residence before settling in social housing and the destination after moving out of social housing.
-
-> **Relations**
-
-> >This table has 2 forien key.householdID (Foreign Key to the "household" table) .registryID (Foreign Key to the "HousingRegistry" table)
+This table has 2 foreign keys.householdID (Foreign Key to the "household" table) and registryID (Foreign Key to the "HousingRegistry" table)
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/a406893a-b81c-40be-bc32-40f7a6b212e9)
 
@@ -72,46 +70,39 @@ This table refers to each individual. Each individual in the individual table sh
 
 ## HousingRegistry Table
 
->![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/fdf83ee8-0228-450a-a3f4-eb40f1d37990)
+![registry](https://github.com/user-attachments/assets/d78e50d9-3199-42b6-9c93-4db61426d472)
 
-> **Responsibility:** Manages housing registries.
+**Responsibility:** Manages housing registries.
+**Reason for Existence:** To track housing registries associated with housing units and applications.Non-profit housing providers registered with Social housing registry.
 
->**Reason for Existence:** To track housing registries associated with housing units and applications.Non-profit housing providers registered with Social housing registry.
+**Relations**
+Housing providers can register more than one housing unit.
 
-> **Relations**
-
-> > Housing providers can register more than one housing unit.
-
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/7e214db4-aaaa-47c6-98b8-faf85ee1fb57)
-
-> **Data Dictionary**
-> * registryID:Acts as the unique identifier for each entry in the HousingRegistry. The use of bigint as the data type suggests a capacity for a very large range of unique values, accommodating a vast number of entries.
+**Data Dictionary**
+* registryID:Acts as the unique identifier for each entry in the HousingRegistry. The use of bigint as the data type suggests a capacity for a very large range of unique values, accommodating a vast number of entries.
 
 ## HousingUnit Table
 
->![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/d5610922-3c61-4b07-bf4d-6cd31c6ce2df)
+![HousingUnit](https://github.com/user-attachments/assets/af3ddc4a-69a7-47ba-a552-1b766cacb4b8)
 
-> **Responsibility:** Manages housing units and their attributes.
+**Responsibility:** Manages housing units and their attributes.
 
->**Reason for Existence:** To store detailed information about housing units available for social housing.
+**Reason for Existence:** To store detailed information about housing units available for social housing.
 
-> **Relations**
+**Relations**
+* This table has 1 foreign key (registryID), which is a foreign key referencing the 'HousingRegistry' table.
 
-> >This table has 1 foreign key (registryID), which is a foreign key referencing the 'HousingRegistry' table.
-
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/4f280310-6904-4a43-bcb7-9d19da8ba09c)
-
-> **Data Dictionary**
-> > * housingUnitID: Serves as the unique identifier for each housing unit. The bigint type allows for a very large range of values, accommodating a vast number of entries.
-> > * unitType: Describes the type of housing unit.
-> > * registryID: Links to an entry in the HousingRegistry table, indicating the registry the unit is associated with.
-> > * address: Provides the full address of the housing unit.
-> > * city: The city where the housing unit is located.
-> > * province: The province where the housing unit is located.
-> > * postalCode: The postal code of the housing unit's location.
-> > * numberOfBedrooms: Specifies the number of bedrooms in the housing unit.
-> > * wheelchairAccessible: Indicates whether the housing unit is wheelchair accessible (1 for yes, 0 for no).
-
+**Data Dictionary**
+* housingUnitID: Serves as the unique identifier for each housing unit. The bigint type allows for a very large range of values, accommodating a vast number of entries.
+* unitType: Describes the type of housing unit.
+* registryID: Links to an entry in the HousingRegistry table, indicating the registry the unit is associated with.
+ * address: Provides the full address of the housing unit.
+* city: The city where the housing unit is located.
+* province: The province where the housing unit is located.
+* postalCode: The postal code of the housing unit's location.
+* numberOfBedrooms: Specifies the number of bedrooms in the housing unit.
+* wheelchairAccessible: Indicates whether the housing unit is wheelchair accessible (1 for yes, 0 for no).
+* marketPrice: The market price of the housing if one was to own it themselves.
 
 ## Occupation Table
 
