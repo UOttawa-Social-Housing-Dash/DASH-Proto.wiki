@@ -80,5 +80,8 @@ The software will then populate the database with the configured data.
 It's important to acknowledge certain limitations of the tool. One significant limitation is its handling of cross-table constraints, particularly when these constraints involve complex relationships between different tables.dbForge Data Generator may struggle with constraints that require coordination between two different tables.
 For example, suppose there's a need to align the 'yearOfDeath' column in an 'Individual' table with the 'enterStateDate' in a 'HousingApplication' table. The tool might not be able to automatically enforce a constraint that ensures the 'yearOfDeath' in the 'Individual' table corresponds logically with the 'enterStateDate' in the 'HousingApplication' table.
 
+# DASH Data Generation for DASH DB v2
 
-
+* After the DASH DB v2 enhancements were implemented, a new set of data was generated into the tables. It was necessary to generate data for all tables and columns, as the tool was incapable of populating only the new tables and columns.
+* In this process, the above process was followed. However, several column data and data types were altered to accommodate Canadian Standards in information captured, for example gender types, housing types, marital status etc.
+* The database tables and attributes are explained in the Database Framework page of the WIKI.
