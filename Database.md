@@ -159,6 +159,48 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 ![Import 5](https://github.com/user-attachments/assets/397c9b23-0339-481a-84f0-55e26bee04c1)
 
 
+# Enhancing the SQL Database from v2 to v2 based on Solution Requirements
+
+* The imported SQL database v1 was enhanced to accommodate solution requirements from the interviews from Case 1. 
+* The enhanced SQL database is called v2. The new tables and attributes were created using SSMS.
+
+## The following Tables and Attributes were added to enhance the database into v2. 
+
+### New Attributes Added 
+
+* **Individual TABLE**
+* Attributes added: maritalStatus, incomeStatus
+
+* **Housing Unit TABLE**
+* Attributes added: marketPrice
+
+* **Occupation TABLE**
+* Attributes added: occStatusType, occType, monthlyRental
+
+* **IndividualDisability TABLE**
+* Attributes added: disabilityStatusType
+
+* **HousingRegistry TABLE**
+* Attributes added: registryStartDate
+
+* **Individual TABLE**
+* Attributes added: maritalStatus, incomeStatus
+
+### New Tables Added
+
+* Table added: **HousingAmenity TABLE**
+* Attributes added: amenityID, housingUnitID, amenityType
+
+* Table added: **HousingDeparture TABLE**
+* Attributes added: departureReasonID, occupationID, departureReasonType
+
+
+
+
+
+
+
+
 
 # Database Design and Relationships
 
