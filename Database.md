@@ -116,6 +116,11 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 
 <img width="1114" alt="2" src="https://github.com/user-attachments/assets/fdebdbe7-63be-471c-8163-bf77f8ccdb9e" />
 
+* Specify your workload environment as 'Production'. No SQL elastic pool. 
+* Computer storage is given as 'Basic - 2GB Storage as this is a prototype'.
+
+<img width="1182" alt="Screenshot 2024-11-12 at 5 34 20 PM" src="https://github.com/user-attachments/assets/5dc92265-4a20-4613-bdaa-505981973673" />
+
 * Review the settings you added as shown in the diagram below. Then create the database. The database will start deploying.
 
 <img width="1351" alt="4" src="https://github.com/user-attachments/assets/deb30b36-599f-4123-b07e-ce64ec087f4a" />
