@@ -164,37 +164,35 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 * The imported SQL database v1 was enhanced to accommodate solution requirements from the interviews from Case 1. 
 * The enhanced SQL database is called v2. The new tables and attributes were created using SSMS.
 
-## The following Tables and Attributes were added to enhance the database into v2. 
+## The following Tables and Attributes were added to DASH DB v2. 
 
 ### New Attributes Added 
 
-* **Individual TABLE**
+* Table: **Individual**
 * Attributes added: maritalStatus, incomeStatus
 
-* **Housing Unit TABLE**
+* Table: **Housing Unit**
 * Attributes added: marketPrice
 
-* **Occupation TABLE**
+* Table: **Occupation**
 * Attributes added: occStatusType, occType, monthlyRental
 
-* **IndividualDisability TABLE**
+* Table: **IndividualDisability TABLE**
 * Attributes added: disabilityStatusType
 
-* **HousingRegistry TABLE**
+* Table: **HousingRegistry**
 * Attributes added: registryStartDate
 
-* **Individual TABLE**
+* Table: **Individual**
 * Attributes added: maritalStatus, incomeStatus
 
 ### New Tables Added
 
-* Table added: **HousingAmenity TABLE**
+* Table added: **HousingAmenity**
 * Attributes added: amenityID, housingUnitID, amenityType
 
-* Table added: **HousingDeparture TABLE**
+* Table added: **HousingDeparture**
 * Attributes added: departureReasonID, occupationID, departureReasonType
-
-
 
 
 
@@ -204,7 +202,7 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 
 # Database Design and Relationships
 
-We actively worked on acquiring expertise in the art of designing database tables and creating appropriate relationships to ensure they are well-suited for use in analytics tools.Key achievements in this area include:
+We actively worked on acquiring expertise in the art of designing database tables and creating appropriate relationships to ensure they are well-suited for use in analytics tools. Key achievements in this area include:
 
 ## 1. Data Modeling
 
@@ -223,7 +221,6 @@ To ensure data accuracy and consistency, the team implemented data validation ru
 In addition to designing the database schema for current requirements, the team considered future scalability needs. This involved making design choices that would allow the system to accommodate growing data volumes and evolving analytics requirements.
 
 > This is The First version of Database diagram provided for DASH project
-
 
 ![drawSQL-dash-project-export-2023-10-21](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2d3eaa75-7e7d-4cdd-b481-e26808c1b7ad)
 
