@@ -92,7 +92,10 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 
 ## Exporting the DASH DB version 1
 
-* First, a copy of the DASH database schema version 1 was exported from the previous set up. For this, the database through SQL Server Management Studio, and exported using the 'Export as Data-Tier Application'. This generated a .bacpac file. This file can be found under the database folder in this documentation (i.e. 'Dash-Backup.bacpac). A useful example for the process is given at this link - https://manage.accuwebhosting.com/knowledgebase/3925/How-to-create-or-export-BACPAC-file-using-SSMS.html
+* First, a copy of the DASH database schema version 1 was exported from the previous set up. 
+* For this, the database through SQL Server Management Studio, and exported using the 'Export as Data-Tier Application'. This generated a .bacpac file. 
+* This file can be found under the database folder in this documentation (i.e. 'Dash-Backup.bacpac). 
+* A useful example for the process is given at this link - https://manage.accuwebhosting.com/knowledgebase/3925/How-to-create-or-export-BACPAC-file-using-SSMS.html
 
 ## Creation of the new SQL Server
 
