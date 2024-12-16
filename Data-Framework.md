@@ -1,12 +1,12 @@
-# Data Framework for DASH DB v2 (Fall 2024) and Data Dictionary
+## Data Framework for DASH DB v2 (Fall 2024) and Data Dictionary
 
 The data framework for the DASH system is designed to centralize and organize social housing-related information, enabling stakeholders to access and analyze critical data for better-informed decisions. The framework consists of several interconnected tables, each serving a specific purpose within the system. These tables include information about individuals, housing units, housing applications, disabilities, and more.
 
-## The complete data model for DASH DB v2 is depicted in the image below:
+### The complete data model for DASH DB v2 is depicted in the image below:
 
 ![Database Schema copy](https://github.com/user-attachments/assets/47065994-b227-4966-9112-bc0412ba6dd7)
 
-### An explanation of the related tables and their responsibilities in the DASH DB v2:
+## An explanation of the related tables and their responsibilities in the DASH DB v2:
 
 ## Household Table
 
