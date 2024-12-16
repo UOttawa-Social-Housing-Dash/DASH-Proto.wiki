@@ -84,23 +84,30 @@ Use the username and password created in "Select  authentication method" step
 
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/27364ff8-f4be-48c6-97e5-b46a409de236)
 
-## Migrating the DB to a New Server in Fall 2024
+
+# Migrating the DB to a New Server (Fall 2024)
 
 As the first version database (source) was in a different Azure account, we created a new dedicated Azure account for the DASH project.
-Then, the SQL database was migrated to a new SQL Server (target) under a new Azure account. The following steps were followed to ensure 
+Then, the SQL database was migrated to a new SQL Server (target) under a new Azure account. This section explains the process followed for migration. 
+
+## Exporting the DASH DB version 1
 
 * First, a copy of the DASH database schema version 1 was exported from the previous set up. For this, the database through SQL Server Management Studio, and exported using the 'Export as Data-Tier Application'. This generated a .bacpac file. This file can be found under the database folder in this documentation (i.e. 'Dash-Backup.bacpac). A useful example for the process is given at this link - https://manage.accuwebhosting.com/knowledgebase/3925/How-to-create-or-export-BACPAC-file-using-SSMS.html
 
+## Creation of the new SQL Server
+
 * Thereafter, the SQL Server was created in the new Azure Account. The following steps were followed:
-
 * Thereafter, login to the Azure account and make sure that you are in the Home page. Click on the 'create new resource'.
- 
 * Search through the resources to find 'SQL Server (Logical Server) and create a logical server.
-
 * Then, specify the configurations as follows: 
-
 * You have created a logical SQL Server. 
 
+## Importing the DASH DB version 1 to the new SQL Server
+
+* 
+* 
+* 
+* 
 
 
 
