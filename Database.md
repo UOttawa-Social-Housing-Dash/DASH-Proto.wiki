@@ -117,7 +117,8 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 <img width="1114" alt="2" src="https://github.com/user-attachments/assets/fdebdbe7-63be-471c-8163-bf77f8ccdb9e" />
 
 * Specify your workload environment as 'Production'. No SQL elastic pool. 
-* Computer storage is given as 'Basic - 2GB Storage as this is a prototype'.
+* Computer storage is given as 'Basic - 2GB Storage as this is a prototype'. 
+* Backup storage redundancy is selected as Geo-redundant backup storage. Go to next.
 
 <img width="1182" alt="Screenshot 2024-11-12 at 5 34 20 PM" src="https://github.com/user-attachments/assets/5dc92265-4a20-4613-bdaa-505981973673" />
 
@@ -133,10 +134,30 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 
 ## Importing the DASH DB version 1 to the new SQL Server
 
-* Login to SQL Server Management Studio (SSMS) and connect to the new SQL Server. Click on 
-* 
-* 
-* 
+* Open the SQL Server Management Studio (SSMS) and connect to the new SQL Server by providing the server name, username and password.
+* Once you connect to the Server, right click on the 'Database', and select 'Import to Data-Tier Application'. You will see the following screen. 
+* Select the .bacpac location of the file exported from the previous SQL database server. Go to next.
+
+![Import 1 2](https://github.com/user-attachments/assets/f12107c4-97b4-42f6-994c-e48afb3d387a)
+
+* Specify the database settings for the new database. Add the new database name and the database size as shown below. The name here follows the version as it is v2. 
+* Specify the database size as 2GB as we are setting up a prototype. Go to next.
+
+![Import 2](https://github.com/user-attachments/assets/2745aaff-c44b-4804-98cf-0a7c3bd13540)
+
+* Verify specified settings in this view. Then click 'Finish'.
+
+![Import 3](https://github.com/user-attachments/assets/78b59255-3c07-413a-9658-cedff6b50cb1)
+
+* The operation will run to import the database schema including tables and data. This will take some time. 
+* On successful import, you will see the following screen with success for each stage in the import process. 
+
+![Import 4](https://github.com/user-attachments/assets/7642c833-e51d-42eb-9d1a-837185ec43c9)
+
+* Once imported, verify the import by expanding the database structure on the left and viewing the tables. You should be able to see the existing tables, and data in the tables as shown below. 
+
+![Import 5](https://github.com/user-attachments/assets/397c9b23-0339-481a-84f0-55e26bee04c1)
+
 
 
 # Database Design and Relationships
