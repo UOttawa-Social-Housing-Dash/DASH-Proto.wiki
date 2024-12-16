@@ -104,6 +104,27 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 * Thereafter, login to the Azure account and make sure that you are in the Home page. Click on the 'create new resource'.
 * Search through the resources to find 'SQL Server (Logical Server) and create a logical server.
 * Then, specify the configurations as follows: 
+
+
+<img width="1116" alt="1" src="https://github.com/user-attachments/assets/f1903dc7-b60c-4487-8a31-bb28dc9c0b2f" />
+
+
+<img width="1114" alt="2" src="https://github.com/user-attachments/assets/fdebdbe7-63be-471c-8163-bf77f8ccdb9e" />
+
+
+<img width="1351" alt="3" src="https://github.com/user-attachments/assets/47113293-336b-4179-8ce1-6410c9c9612b" />
+
+
+<img width="1351" alt="4" src="https://github.com/user-attachments/assets/deb30b36-599f-4123-b07e-ce64ec087f4a" />
+
+
+<img width="1351" alt="5" src="https://github.com/user-attachments/assets/a0eb6561-a9f6-4c41-aa96-ef21b928c261" />
+
+
+<img width="1351" alt="6" src="https://github.com/user-attachments/assets/bf4e0e6f-f490-4d72-9a90-84e289921b40" />
+
+
+
 * You have created a logical SQL Server. 
 
 ## Importing the DASH DB version 1 to the new SQL Server
@@ -112,10 +133,6 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 * 
 * 
 * 
-
-
-
-
 
 
 # Database Design and Relationships
