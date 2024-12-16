@@ -220,7 +220,15 @@ To ensure data accuracy and consistency, the team implemented data validation ru
 
 In addition to designing the database schema for current requirements, the team considered future scalability needs. This involved making design choices that would allow the system to accommodate growing data volumes and evolving analytics requirements.
 
-> This is The First version of Database diagram provided for DASH project
+> This is The First version of Database diagram provided for DASH project in Fall 2023.
 
 ![drawSQL-dash-project-export-2023-10-21](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2d3eaa75-7e7d-4cdd-b481-e26808c1b7ad)
+
+# DASH DB v2
+
+This is the data model for the DASH DB v2 as deployed in Fall 2024. 
+
+![Database Schema](https://github.com/user-attachments/assets/3b8a36e3-8026-415b-aeae-31c946a844b8)
+
+
 
