@@ -2,7 +2,7 @@
 
 The data framework for the DASH system is designed to centralize and organize social housing-related information, enabling stakeholders to access and analyze critical data for better-informed decisions. The framework consists of several interconnected tables, each serving a specific purpose within the system. These tables include information about individuals, housing units, housing applications, disabilities, and more.
 
-## Overview
+### Overview
 - [Individual Table](#individual-table)
 - [HousingApplication Table](#housingapplication-table)
 - [HousingRegistry Table](#housingregistry-table)
@@ -11,7 +11,7 @@ The data framework for the DASH system is designed to centralize and organize so
 - [Household Table](#household-table)
 - [IndividualDisability Table](#individualdisability-table)
 - [DisabilitySupportType Table](#disabilitysupporttype-table)
-- [HousingAmenity Table] (#housingamenity-table) 
+- [HousingAmenity Table](#housingamenity-table) 
 - [HousingDeparture Table](#housingdeparture-table)
 
 ### The complete data model for DASH DB v2 is depicted in the image below:
