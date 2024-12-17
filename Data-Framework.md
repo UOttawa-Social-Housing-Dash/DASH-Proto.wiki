@@ -45,7 +45,7 @@ This table refers to each family. Each individual in the individual table should
 **Data Dictionary**
 *  householdID: Unique identifier for each household. As a BIGINT, it allows for a very, large range of values accommodating a vast number of records. This field is the primary key of the table, ensuring each record is unique and identifiable.
 
-## HousingApplication Table
+### HousingApplication Table
 
 ![HousingApp](https://github.com/user-attachments/assets/483a11ae-ef1b-4fab-ba63-98b1a12f2a84)
 
@@ -65,7 +65,7 @@ This table refers to each family. Each individual in the individual table should
 * BeforeSettlePlaceType:Describes the type of place where the applicant resided before applying.
 * AfterMoveOutPlaceType:Describes the type of place where the applicant  resides after moving out.
 
-## HousingRegistry Table
+### HousingRegistry Table
 
 ![registry](https://github.com/user-attachments/assets/d78e50d9-3199-42b6-9c93-4db61426d472)
 
@@ -78,7 +78,7 @@ Housing providers can register more than one housing unit.
 **Data Dictionary**
 * registryID:Acts as the unique identifier for each entry in the HousingRegistry. The use of bigint as the data type suggests a capacity for a very large range of unique values, accommodating a vast number of entries.
 
-## HousingUnit Table
+### HousingUnit Table
 
 ![HousingUnit](https://github.com/user-attachments/assets/af3ddc4a-69a7-47ba-a552-1b766cacb4b8)
 
@@ -101,7 +101,7 @@ Housing providers can register more than one housing unit.
 * wheelchairAccessible: Indicates whether the housing unit is wheelchair accessible (1 for yes, 0 for no).
 * marketPrice: The market price of the housing if one was to own it themselves.
 
-## Occupation Table
+### Occupation Table
 
 ![Occupation](https://github.com/user-attachments/assets/4364c680-bfdd-4654-8d51-ba270a8138de)
 
@@ -123,7 +123,7 @@ Housing providers can register more than one housing unit.
 * monthlyRental: The monthly rental of the unit.
 
 
-## IndividualDisability Table 
+### IndividualDisability Table 
 
 ![Indi disability](https://github.com/user-attachments/assets/ee669c24-6067-4246-93fb-30e90e94cf80)
 
@@ -139,7 +139,7 @@ As each individual can have multiple disabilities and require various types of d
 * DisabilitySupportTypeID: Associates the record with a specific type of disability support, linking to the DisabilitySupportType table.
 *disabilityStatusType: Records each disability type faced by individuals. These values are standard and include, vision, hearing, mobility, flexibility, dexterity, pain-related, learning, developmental, mental health related, memory related, and other.
 
-## DisabilitySupportType Table 
+### DisabilitySupportType Table 
 
 ![Indi disability](https://github.com/user-attachments/assets/ee669c24-6067-4246-93fb-30e90e94cf80)
 
@@ -154,7 +154,7 @@ As each individual can have one disability support type corresponding to a disab
 * type: Records each disability support type used by individuals. These values are standard and include, hearing aids, service dog, wheelchair, walker, visual aid, special education, assistive technology, and other. 
 
 
-## HousingAmenity Table 
+### HousingAmenity Table 
 
 ![Amenity](https://github.com/user-attachments/assets/e5456999-759e-4c0a-9a00-af4042d00635)
 
@@ -170,7 +170,7 @@ As each housing amenity can belong to one or many housing units, the HousingUnit
 * amenityType: Records each amenity type used by individuals. These values are standard and include, wheelchair accessibility, disability support, social integration, furniture, cleaning support, technology, food support. 
 * housingUnitID: Records the Foreign Key from the HousingUnit table. 
 
-## HousingDeparture Table 
+### HousingDeparture Table 
 
 ![departure](https://github.com/user-attachments/assets/f11fe483-4062-47fb-9361-c55a41b84556)
 
