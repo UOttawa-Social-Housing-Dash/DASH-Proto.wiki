@@ -11,7 +11,7 @@ The data framework for the DASH system is designed to centralize and organize so
 - [Household Table](#household-table)
 - [IndividualDisability Table](#individualdisability-table)
 - [DisabilitySupportType Table](#disabilitysupporttype-table)
-- [HousingAmenity Table] (#housingamenity-table)
+- [HousingAmenity Table] (#housingamenity-table) 
 - [HousingDeparture Table](#housingdeparture-table)
 
 ### The complete data model for DASH DB v2 is depicted in the image below:
