@@ -54,19 +54,16 @@ This table refers to each family. Each individual in the individual table should
 **Reason for Existence:** To store information about housing applications, their states, and related details. When a household submits an application, this table is used to track it through the 'state' field. Each time the state changes, the date of entry into that state is recorded in the "enterStateDate" field. For example, when a household's application is approved, its state changes to "awaiting," and when the household settles in social housing, its state changes to "living," and so on. The household can also populate the fields "BeforeSettlePlaceType" and "AfterMoveOutPlaceType," which refer to the place of residence before settling in social housing and the destination after moving out of social housing.
 
 **Relations**
+* This table has 2 foreign keys, householdID (Foreign Key to the "household" table) and registryID (Foreign Key to the "HousingRegistry" table)
 
-This table has 2 foreign keys.householdID (Foreign Key to the "household" table) and registryID (Foreign Key to the "HousingRegistry" table)
-
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/a406893a-b81c-40be-bc32-40f7a6b212e9)
-
-> **Data Dictionary**
-> > * applicationID: Acts as the unique identifier for each housing application.
-> > * householdID : Links to the Household table, identifying the household associated with the housing application.
-> > * registryID: Connects the application to an entry in the HousingRegistry table, indicating the registry to which it belongs.
-> > * State: Represents the current state or status of the housing application.
-> > * enterStateDate: The date when the application entered its current state.
-> > * BeforeSettlePlaceType:Describes the type of place where the applicant resided before applying.
-> > * AfterMoveOutPlaceType:Describes the type of place where the applicant  resides after moving out.
+**Data Dictionary**
+* applicationID: Acts as the unique identifier for each housing application.
+* householdID : Links to the Household table, identifying the household associated with the housing application.
+* registryID: Connects the application to an entry in the HousingRegistry table, indicating the registry to which it belongs.
+* State: Represents the current state or status of the housing application.
+* enterStateDate: The date when the application entered its current state.
+* BeforeSettlePlaceType:Describes the type of place where the applicant resided before applying.
+* AfterMoveOutPlaceType:Describes the type of place where the applicant  resides after moving out.
 
 ## HousingRegistry Table
 
@@ -106,99 +103,86 @@ Housing providers can register more than one housing unit.
 
 ## Occupation Table
 
->![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2992a6cf-9316-47f0-8f7a-1134c8d06865)
+![Occupation](https://github.com/user-attachments/assets/4364c680-bfdd-4654-8d51-ba270a8138de)
+
+**Responsibility:** Records occupation details.
+**Reason for Existence:** To store information about individuals' occupations and their association with households and housing units.This table stores information about the allocation of Household IDs to HousingUnit IDs during the period from the start to the end date of occupation.
+
+**Relations**
+* This table has 2 foreign keys, Foreign Key to the "household" table and Foreign Key to the "housingUnit" table.
+
+**Data Dictionary**
+* registryID: Connects each occupation record to an entry in the HousingRegistry table.
+* OccupationID: Serves as the unique identifier for each occupation record.
+* startDate: The date when the occupation of the housing unit started.
+* endDate: The date when the occupation of the housing unit ended.
+* householdID: Links to the Household table, identifying the household involved in the occupation.
+* housingUnitID: Associates the occupation record with a specific housing unit from the HousingUnit table.
+* occStatusType: This is the current status of the occupant, which means how stable they are. The status options are stable, in housing support, at risk, unstable, and inactive. 
+* occType: The occupation type is either rental or permanent. 
+* monthlyRental: The monthly rental of the unit.
 
 
-> **Responsibility:** Records occupation details.
+## IndividualDisability Table 
 
->**Reason for Existence:** To store information about individuals' occupations and their association with households and housing units.This table stores information about the allocation of Household IDs to HousingUnit IDs during the period from the start to the end date of occupation.
+![Indi disability](https://github.com/user-attachments/assets/ee669c24-6067-4246-93fb-30e90e94cf80)
 
+**Responsibility:** Manages and records disabilities of individuals.
+**Reason for Existence:** To store information about an individual's disabilities, and linking them to specific disability support types.
 
-> **Relations**
+**Relations**
+As each individual can have multiple disabilities and require various types of disability support, the 'Individual' table should establish a connection to the 'disabilitySupport' table using a junction table called 'individualDisability'.
 
-> > This table has 2 forien key.Foreign Key to the "household" table and Foreign Key to the "housingUnit" table.
+**Data Dictionary**
+* IndividualDisabilityID: Serves as the unique identifier for each record in the IndividualDisability table.
+* individualID: Links to the Individual table, identifying the individual associated with the disability record.
+* DisabilitySupportTypeID: Associates the record with a specific type of disability support, linking to the DisabilitySupportType table.
+*disabilityStatusType: Records each disability type faced by individuals. These values are standard and include, vision, hearing, mobility, flexibility, dexterity, pain-related, learning, developmental, mental health related, memory related, and other.
 
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/e5410d5a-a735-4f17-ab9c-1f22f62aecfd)
+## DisabilitySupportType Table 
 
-> **Data Dictionary**
-> > * registryID: Connects each occupation record to an entry in the HousingRegistry table.
-> > * OccupationID: Serves as the unique identifier for each occupation record.
-> > * startDate: The date when the occupation of the housing unit started.
-> > * endDate: The date when the occupation of the housing unit ended.
-> > * householdID: Links to the Household table, identifying the household involved in the occupation.
-> > * housingUnitID: Associates the occupation record with a specific housing unit from the HousingUnit table.
+![Indi disability](https://github.com/user-attachments/assets/ee669c24-6067-4246-93fb-30e90e94cf80)
 
-## Individual Table 
+**Responsibility:** Manages disability support types of individuals.
+**Reason for Existence:** To store information about an individual's disability support types, linking them to specific disability support types.
 
-> ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/dc943209-d160-4483-a7a4-2290db8f73bb)
+**Relations**
+As each individual can have one disability support type corresponding to a disability they have. The 'Individual' table should establish a connection to the 'DisabilitySupportType' table using a junction table called 'IndividualDisability'.
 
-> **Responsibility:** Manages information about individuals.
-
-> **Reason for Existence:** To store detailed information about individuals, including their demographic data.
-
-> **Relations**
-> > This table has 1 foreign key (household ID).Since each individual is associated with one household ID, and multiple individuals can belong to the same household, a many-to-one relationship between the individual table and the household table has been designed. "Individual" refers to each member of a family, and "household" refers to that family.
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/34723204-59ae-4488-a6cb-12e907eb7b2e)
-
-> > As each individual can have multiple disabilities and require various types of disability support, the 'individual' table should establish a connection to the 'disabilitySupport' table using a junction table called 'individualDisability'. Similarly, the same process applies to 'DiverseStatus,' and it should be connected using a junction table named 'IndividualDiverseStatus.
- 
-> > >![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/c90f7c84-a647-49f6-8fb0-ac67dc8337bc)
-
-> **Data Dictionary**
-
-> > * individualID: Serves as the unique identifier for each individual.
-> > * yearOfBirth: The year of birth of the individual.
-> > * householdID: Links to the Household table, identifying the household to which the individual belongs.
-> > * CitizenshipStatus: Indicates the citizenship status of the individual.
-> > * yearOfDeath: The year of death of the individual. Must be greater than the year of birth.
-> > * GenderType: Describes the gender of the individual.
-> > * diverseStatus: Provides information about the diverse status of the individual.
+**Data Dictionary**
+* disabilitySupportTypeID: Serves as the unique identifier for each record in the DisabilitySupportType table.
+* type: Records each disability support type used by individuals. These values are standard and include, hearing aids, service dog, wheelchair, walker, visual aid, special education, assistive technology, and other. 
 
 
-## individualDisability Table 
-> ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/2fb9a0fc-8b49-453d-9aa5-08951a63f42a)
+## HousingAmenity Table 
 
->**Responsibility:** Manages disability Support of individuals.
-
->**Reason for Existence:** To store information about an individual's disabilities, linking them to specific disability support types.
-
-> **Relations**
-
-> >As each individual can have multiple disabilities and require various types of disability support, the 'individual' table should establish a connection to the 'disabilitySupport' table using a junction table called 'individualDisability'.To design a database where an individual can have more than one disability, we should normalize the database design by creating a many-to-many relationship between individual Table and disabilitySupport table. We can create a junction table that links the these two tables.
-
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/ad72d0bb-ae57-476e-8957-9e16b9427d3f)
-
-> **Data Dictionary**
-> > * IndividualDisabilityId: Serves as the unique identifier for each record in the IndividualDisability table.
-> > * individualID: Links to the Individual table, identifying the individual associated with the disability record.
-> > * DisabilitySuportTypeID: Associates the record with a specific type of disability support, linking to the DisabilitySupportType table.
-
-## individualDiverseStatus Table 
-> ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/1b2a3da1-c6be-4203-b8f6-5841b6c490f8)
-
->**Responsibility:** manages the diverse status of individuals.
-
->**Reason for Existence:** To store information about an individual's diverse status, linking them to specific types of diversity.
-
-> **Relations**
-
-> >As each individual can have multiple diversities, the 'individual' table should establish a connection to the 'DiverseStatus' table using a junction table called 'individualDiverseStatus'.To design a database where an individual can have more than one diversity, we should normalize the database design by creating a many-to-many relationship between individual Table and DiverseStatus table. We can create a junction table that links the these two tables.
-
-> > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/36d481fa-4ef3-483d-aaa5-947756613e48)
+![Amenity](https://github.com/user-attachments/assets/e5456999-759e-4c0a-9a00-af4042d00635)
 
 
+**Responsibility:** Manages housing amenities in housing units. 
+**Reason for Existence:** To store information about the housing amenities available in housing units, linking them to housing units.
 
+**Relations**
+As each housing amenity can belong to one or many housing units, the HousingUnit table should establish a connection to the HousingAmenity table.
 
+**Data Dictionary**
+* amenityID: Serves as the unique identifier for each record in the HousingAmenity table.
+* amenityType: Records each amenity type used by individuals. These values are standard and include, wheelchair accessibility, disability support, social integration, furniture, cleaning support, technology, food support. 
+* housingUnitID: Records the Foreign Key from the HousingUnit table. 
 
+## HousingDeparture Table 
 
+![departure](https://github.com/user-attachments/assets/f11fe483-4062-47fb-9361-c55a41b84556)
 
+**Responsibility:** Records housing or occupation departures of individuals.
+**Reason for Existence:** To store information about an individual's reason for departure from a housing unit, linking them to occupations.
 
+**Relations**
+As each individual can have one disability support type corresponding to a disability they have. The 'Individual' table should establish a connection to the 'DisabilitySupportType' table using a junction table called 'IndividualDisability'.
 
-
-
-
-
-
+**Data Dictionary**
+* disabilitySupportTypeID: Serves as the unique identifier for each record in the DisabilitySupportType table.
+* type: Records each disability support type used by individuals. These values are standard and include, hearing aids, service dog, wheelchair, walker, visual aid, special education, assistive technology, and other. 
 
 
 
