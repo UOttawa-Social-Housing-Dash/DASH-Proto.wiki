@@ -10,7 +10,7 @@ The data framework for the DASH system is designed to centralize and organize so
 
 ### Individual Table
 
-![Individual](https://github.com/user-attachments/assets/d8af4b18-c1d7-488b-b778-1696a3cdacc6)
+![Database Schema copy](https://github.com/user-attachments/assets/d8f905f6-085b-49a1-9309-f661bbbca3f2)
 
 **Responsibility:** Manages information about individuals.
 
