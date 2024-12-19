@@ -2,8 +2,8 @@
 - [Cloud Technology Creation](#cloud-technology-creation)
   * [Azure Account Setup](#azure-account-setup)
   * [Connecting SQL database to Microsoft SQL Server Management Studio](#connecting-sql-database-to-microsoft-sql-server-management-studio)
-  * [Migrating the DB to a New Server](#migrating-the-db-to-a-new-server-fall-2024)
-- 
+- [Migrating the DB to a New Server (Fall 2024)](#migrating-the-db-to-a-new-server-fall-2024)
+- [Enhancing the SQL Database from v1 to v2 based on Solution Requirements]
 - [Database Design and Relationships](#database-design-and-relationships)
   * [1. Data Modeling](#1-data-modeling)
   * [2.Normalization](#2normalization)
@@ -159,7 +159,7 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 ![Import 5](https://github.com/user-attachments/assets/397c9b23-0339-481a-84f0-55e26bee04c1)
 
 
-# Enhancing the SQL Database from v2 to v2 based on Solution Requirements
+# Enhancing the SQL Database from v1 to v2 based on Solution Requirements
 
 * The imported SQL database v1 was enhanced to accommodate solution requirements from the interviews from Case 1. 
 * The enhanced SQL database is called v2. The new tables and attributes were created using SSMS.
