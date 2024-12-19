@@ -3,7 +3,7 @@
   * [Azure Account Setup](#azure-account-setup)
   * [Connecting SQL database to Microsoft SQL Server Management Studio](#connecting-sql-database-to-microsoft-sql-server-management-studio)
 - [Migrating the DB to a New Server (Fall 2024)](#migrating-the-db-to-a-new-server-fall-2024)
-- [Enhancing the SQL Database from v1 to v2 based on Solution Requirements]
+- [Enhancing the SQL Database from v1 to v2 based on Solution Requirements](#enhancing-the-sql-database-from-v1-to-v2-based-on-solution-requirements)
 - [Database Design and Relationships](#database-design-and-relationships)
   * [1. Data Modeling](#1-data-modeling)
   * [2.Normalization](#2normalization)
