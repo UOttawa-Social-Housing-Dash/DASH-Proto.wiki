@@ -2,7 +2,7 @@
 - [Cloud Technology Creation](#cloud-technology-creation)
   * [Azure Account Setup](#azure-account-setup)
   * [Connecting SQL database to Microsoft SQL Server Management Studio](#connecting-sql-database-to-microsoft-sql-server-management-studio)
-  * [Migrating the DB to a New Server](#migrating-the-db-to-a-new-server)
+  * [Migrating the DB to a New Server](#migrating-the-db-to-a-new-server-fall-2024)
 - 
 - [Database Design and Relationships](#database-design-and-relationships)
   * [1. Data Modeling](#1-data-modeling)
@@ -191,10 +191,6 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 
 * Table added: **HousingDeparture**
 * Attributes added: departureReasonID, occupationID, departureReasonType
-
-
-
-
 
 
 
