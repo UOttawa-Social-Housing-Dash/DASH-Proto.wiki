@@ -40,32 +40,27 @@ FR-030 | General | The visualizations on the dashboards should be self-explanato
 ## Non-Functional Requirements
 
 
-Req. No. | Category | Requirement
--- | -- | --
-NFR-001 | Confidentiality | An individual’s personal information including ID and SIN Number should not be captured by the system.
-NFR-002 | Confidentiality | An individual’s marital status, housing history, eviction reasons, employment status should not be personally identifiable.
-NFR-003 | Privacy | The system should destroy an individual’s personal data after a specified period as per the Canadian Privacy Laws. Refer to - https://www.canada.ca/en/government/system/digital-government/digital-privacy-playbook/when-keep-delete.html
-NFR-004 | Confidentiality | The system should provide access to sensitive data about victims of domestic abuse, only to a specific group of people at the high supervisory level of the organization. Only a small group of people should be able to view and access this information.
-NFR-005 | Confidentiality | The system should capture only the data that is required for decision makers in Funding entities such as Government (Municipal, Provincial and Federal) and Housing Providers.
-NFR-006 | Confidentiality | The system should query and display sensitive data in an aggregate manner to avoid personal identification of a person.
-NFR-007 | Confidentiality | The system should not be able to reverse engineer aggregated data to view sensitive individual data.
-NFR-008 | Confidentiality | The system should not share the data of birth of an individual or a specific date related to the individual’s personal data. Rather the age or age ranges are shared.
-NFR-009 | Consent Management | An individual should provide consent to share their information or file with the DASH system. The consent should be implicit or explicit depending on the data handled.
-NFR-010 | Security | The system should collect housing data that is only mandated by the province for the purpose of housing individuals.
-NFR-011 | Security | Each person inputting and accessing an individual’s data should have a separate username and password to login and access data.
-NFR-012 | Security | The system should be able to track who accessed what data and on which date and time, in an audit trail.
-NFR-013 | Security | The system should add an additional layer of security to be able to access authorized data, by whitelisting own IP addresses from authorized physical locations, networks and computers.
-NFR-014 | Data Quality | The system should ensure data quality to ensure accurate decision making. This can be achieved by cleaning, scrubbing and transforming information. For example, fix spelling mistakes, missing data, outliers, user input errors, duplicate clients etc.
-NFR-015 | Data Quality | The system should reduce the loss of data from planned or unplanned events.
-NFR-016 | Data Quality | The system should maintain only the data that is required for decision making and not additional that do not aid decisions.
-NFR-017 | Data Quality | The system should capture and store the exact data that is required for specific analysis to aid decisions.
-NFR-018 | Data Quality | The system should capture and maintain real-time data.
-NFR-019 | Usability | The system should enable automated, drillable charts and graphs for demographics
-NFR-020 | Usability | The system should be easily learnable in less than an hour and aided by visualizations which are self-explanatory with appropriate chart titles, legends, and named axes.
 
+Req. No. | Category | Requirement | Priority
+-- | -- | -- | --
+NFR-001 | Confidentiality | An individual’s personal information including ID and SIN Number should not be captured and used by the system. | 1
+NFR-002 | Confidentiality | An individual’s marital status, housing history, eviction reasons, employment status should not be personally identifiable. | 1
+NFR-003 | Privacy | The system should destroy an individual’s personal data after a specified period as per the Canadian Privacy Laws. The duration of storing and accessing such data should be defined by the organization and purged accordingly. Refer to - https://www.canada.ca/en/government/system/digital-government/digital-privacy-playbook/when-keep-delete.html | 1
+NFR-004 | Confidentiality | The system should provide access to sensitive data about victims of domestic abuse, only to a specific group of people at the high supervisory level of the organization. Only a small group of people should be able to view and access this information. | 1
+NFR-005 | Confidentiality | The system should capture only the data that is required for decision makers in Funding entities such as Government (Municipal, Provincial and Federal) and Housing Providers. | 1
+NFR-006 | Confidentiality | The system should query and display sensitive data such as marital status, housing history, eviction reasons, employment status in an aggregate manner to avoid personal identification of a person. | 1
+NFR-007 | Confidentiality | The system should not be able to reverse engineer aggregated data to view sensitive individual data. | 1
+NFR-008 | Confidentiality | The system should not share the data of birth of an individual or a specific date related to the individual’s personal data. The system can instead store and share the age or age ranges of an individual. | 1
+NFR-009 | Consent Management | An individual should provide consent to share their information or file with the DASH system. The consent should be explicit depending on the data handled. | 1
+NFR-010 | Security | The system should collect housing data that is only mandated by the province for the purpose of housing individuals. | 1
+NFR-011 | Security | Each person inputting and accessing an individual’s data should have a separate username and password to login and access data. | 1
+NFR-012 | Security | The system should be able to track who accessed what data and on which date and time, in an audit trail. | 1
+NFR-013 | Security | The system should add an additional layer of security to be able to access authorized data, by whitelisting own IP addresses from authorized physical locations, networks and computers. | 1
+NFR-014 | Data Quality | The system should ensure data quality to ensure accurate decision making. This can be achieved by cleaning, scrubbing and transforming information. For example, fix spelling mistakes, missing data, outliers, user input errors, duplicate clients etc. | 1
+NFR-015 | Data Quality | The system should reduce the loss of data from planned or unplanned events. | 1
+NFR-016 | Data Quality | The system should maintain only the data that is required for decision making and not additional that do not aid decisions. | 1
+NFR-017 | Data Quality | The system should capture and store the exact data that is required for specific analysis to aid decisions. | 1
+NFR-018 | Data Quality | The system should capture and maintain real-time data for decision-making. | 1
+NFR-019 | Usability | The system should enable automated, drillable charts and graphs for demographics. | 1
+NFR-020 | Usability | The system should be easily learnable in less than an hour and aided by visualizations which are self-explanatory with appropriate chart titles, legends, and named axes. | 1
 
-
-
-
-
---
