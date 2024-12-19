@@ -2,7 +2,7 @@
 - [Cloud Technology Creation](#cloud-technology-creation)
   * [Azure Account Setup](#azure-account-setup)
   * [Connecting SQL database to Microsoft SQL Server Management Studio](#connecting-sql-database-to-microsoft-sql-server-management-studio)
-- [Migrating the DB to a New Server (Fall 2024)](#migrating-the-db-to-a-new-server-fall-2024)
+- [Migrating the DB to a New Server in Azure](#migrating-the-db-to-a-new-server-in-azure)
 - [Enhancing the SQL Database from v1 to v2 based on Solution Requirements](#enhancing-the-sql-database-from-v1-to-v2-based-on-solution-requirements)
 - [Database Design and Relationships](#database-design-and-relationships)
   * [1. Data Modeling](#1-data-modeling)
@@ -86,7 +86,7 @@ Use the username and password created in "Select  authentication method" step
 ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/27364ff8-f4be-48c6-97e5-b46a409de236)
 
 
-# Migrating the DB to a New SQL Server in Azure (Fall 2024)
+# Migrating the DB to a New SQL Server in Azure
 
 As the first version database (source) was in a different Azure account, we created a new dedicated Azure account for the DASH project.
 Then, the SQL database was migrated to a new SQL Server (target) under a new Azure account. This section explains the process followed for migration. 
