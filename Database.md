@@ -166,7 +166,7 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 
 ## The following Tables and Attributes were added to DASH DB v2. 
 
-### New Attributes Added 
+### New Columns Added to Existing Tables
 
 * Table: **Individual**
 * Attributes added: maritalStatus, incomeStatus
@@ -183,8 +183,6 @@ Then, the SQL database was migrated to a new SQL Server (target) under a new Azu
 * Table: **HousingRegistry**
 * Attributes added: registryStartDate
 
-* Table: **Individual**
-* Attributes added: maritalStatus, incomeStatus
 
 ### New Tables Added
 
