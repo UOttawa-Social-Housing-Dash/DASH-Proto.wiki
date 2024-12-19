@@ -41,9 +41,10 @@ FR-030 | General | The visualizations on the dashboards should be self-explanato
 
 
 
+
 Req. No. | Category | Requirement | Priority
 -- | -- | -- | --
-NFR-001 | Confidentiality | An individual’s personal information including ID and SIN Number should not be captured and used by the system. | 1
+NFR-001 | Confidentiality | An individual’s personal information including ID and SIN Number should not be captured and used by the system. Instead, it should maintain anonymity of individuals. | 1
 NFR-002 | Confidentiality | An individual’s marital status, housing history, eviction reasons, employment status should not be personally identifiable. | 1
 NFR-003 | Privacy | The system should destroy an individual’s personal data after a specified period as per the Canadian Privacy Laws. The duration of storing and accessing such data should be defined by the organization and purged accordingly. Refer to - https://www.canada.ca/en/government/system/digital-government/digital-privacy-playbook/when-keep-delete.html | 1
 NFR-004 | Confidentiality | The system should provide access to sensitive data about victims of domestic abuse, only to a specific group of people at the high supervisory level of the organization. Only a small group of people should be able to view and access this information. | 1
@@ -57,9 +58,9 @@ NFR-011 | Security | Each person inputting and accessing an individual’s data 
 NFR-012 | Security | The system should be able to track who accessed what data and on which date and time, in an audit trail. | 1
 NFR-013 | Security | The system should add an additional layer of security to be able to access authorized data, by whitelisting own IP addresses from authorized physical locations, networks and computers. | 1
 NFR-014 | Data Quality | The system should ensure data quality to ensure accurate decision making. This can be achieved by cleaning, scrubbing and transforming information. For example, fix spelling mistakes, missing data, outliers, user input errors, duplicate clients etc. | 1
-NFR-015 | Data Quality | The system should reduce the loss of data from planned or unplanned events. | 1
-NFR-016 | Data Quality | The system should maintain only the data that is required for decision making and not additional that do not aid decisions. | 1
-NFR-017 | Data Quality | The system should capture and store the exact data that is required for specific analysis to aid decisions. | 1
+NFR-015 | Data Quality | The system should reduce the loss of data from planned or unplanned events, by maintaining a backup of data every 24 hours. | 1
+NFR-016 | Data Quality | The system should capture and store the exact data that is required for specific analysis to aid decisions. | 1
+NFR-017 | Data Quality | The system should not capture and store additional data that do not facilitate decisions. | 1
 NFR-018 | Data Quality | The system should capture and maintain real-time data for decision-making. | 1
 NFR-019 | Usability | The system should enable automated, drillable charts and graphs for demographics. | 1
 NFR-020 | Usability | The system should be easily learnable in less than an hour and aided by visualizations which are self-explanatory with appropriate chart titles, legends, and named axes. | 1
