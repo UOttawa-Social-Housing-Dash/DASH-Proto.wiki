@@ -204,6 +204,8 @@ Demographics Dashboard 2:
 ![Duration of Stay and Departures](https://github.com/user-attachments/assets/19a2ff6c-5198-43ee-ba8b-a3a48cc96d61)
 
 ## Housing Amenities Dashboard
+1. The Housing Amenity Types available in housing units is depicted in a pie chart which indicates the number or percentage of the housing amenities, which are also listed in the legend.
+2. The Effectiveness of the Housing Amenities by Housing Type are depicted in a bar chart. The number housed are indicated in the y-axis while the housing types are indicated in the x-axis. For each housing type, the total number of housed individuals is subdivided based on the effectiveness score for each housing unit. Furthermore, the bar charts are separated into multiples on the basis of the housing amenity type.
 ![Housing Amenities](https://github.com/user-attachments/assets/475ea499-0350-43cd-bb0b-510592176458)
 
 
