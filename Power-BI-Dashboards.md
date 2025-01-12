@@ -174,10 +174,19 @@ Demographics Dashboard 1:
 The total number of records are shown to indicate how many individuals are in the database at this point.
 ![Demographics 1](https://github.com/user-attachments/assets/cf2e48bb-24e3-4c8d-8f6d-fe30e6fc463f)
 
-Demographics Dashboard 2
+Demographics Dashboard 2:
+1. Income status of individuals is shown as the number of individuals in y-axis against the income status in x-axis. 
+2. The marital status pie chart displays the number of individuals or percentage of individuals under each marital status.
+3. Disability status type pie chart depicts the number or percentage of individuals having each disability status type. 
+4. Disability support type shows the number of individuals in x-axis using each disability support type in the y-axis. 
 ![Demographics 2](https://github.com/user-attachments/assets/ef9d3f89-3c7f-40dc-9b26-24c053912449)
 
 ## Housing Market Dashboard
+1. The Number of Housing Units by type indicate the housing types in the x-axis and the number of units in the y-axis. 
+2. The Housing locations by province are indicated in a map visualization, for which each province can be drilled to identify the number of housing locations for each province. 
+3. The Average Market Price for housing types are indicated in a bar chart for permanent housing units, by unit type. 
+4. The Average Market Rental Price for rental housing types are indicated in a bar chart for rental housing units, by unit type. 
+5. The average monthly rental at 75% of the market pricing, is indicated using a bar chart with rental price in the y-axis against the unit type in the x-axis. 
 ![Housing Market](https://github.com/user-attachments/assets/3d3d7f18-93f6-4843-8b9a-766938d19f24)
 
 ## Housing Status Dashboard
