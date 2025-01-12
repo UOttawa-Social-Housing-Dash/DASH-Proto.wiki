@@ -166,7 +166,12 @@ and then select "include relationship columns" and press "OK".
 
 ## Demographics Dashboards
 
-Demographics Dashboard 1
+Demographics Dashboard 1:
+1. Individual Diversity Status visualization displays the number of individuals on the y-axis and the diversity status in the x-axis.
+2. The Gender pie chart indicates the female, male and non-binary individuals as a number and percentage of the whole.
+3. The Age of individuals is indicated as a categorical variable derived from date of birth, as it is required to remain anonymous. The number of individuals in each of the age ranges are shown in this chart.
+4. The citizenship status is shown as a bar chart, indicating the number of individual in the x-axis and citizenship status in the y-axis.
+The total number of records are shown to indicate how many individuals are in the database at this point.
 ![Demographics 1](https://github.com/user-attachments/assets/cf2e48bb-24e3-4c8d-8f6d-fe30e6fc463f)
 
 Demographics Dashboard 2
