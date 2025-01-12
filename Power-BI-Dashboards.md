@@ -185,14 +185,22 @@ Demographics Dashboard 2:
 1. The Number of Housing Units by type indicate the housing types in the x-axis and the number of units in the y-axis. 
 2. The Housing locations by province are indicated in a map visualization, for which each province can be drilled to identify the number of housing locations for each province. 
 3. The Average Market Price for housing types are indicated in a bar chart for permanent housing units, by unit type. 
-4. The Average Market Rental Price for rental housing types are indicated in a bar chart for rental housing units, by unit type. 
-5. The average monthly rental at 75% of the market pricing, is indicated using a bar chart with rental price in the y-axis against the unit type in the x-axis. 
+4. The Average Market Rental Price for housing types are indicated in a bar chart for rental housing units, by unit type. 
+5. When the average monthly rental is at 75% of the market pricing, it is indicated using a bar chart with rental price in the y-axis against the unit type in the x-axis. 
 ![Housing Market](https://github.com/user-attachments/assets/3d3d7f18-93f6-4843-8b9a-766938d19f24)
 
 ## Housing Status Dashboard
+1. The count of people in the housing registry and with housing applications are indicated in the y-axis and the year in x-axis, in the form of a bar chart. 
+2. The Shelter in/out status is depicted in a pie chart with the status count or percentage separated as either in or out. 
+3. The number of individuals housed or unhoused is depicted in a bar chart with the number of individuals in the y-axis and the province or territories in the x-axis.
+4. The housing vacancy status in indicated in bar charts as occupied or vacant, with the Vacancy Status in the y-axis and the number of units in the x-axis, for each housing type. 
 ![Housing Status](https://github.com/user-attachments/assets/19e1446f-a5d9-494d-b9b0-12453cba34a5)
 
 ## Duration of Stay and Departures Dashboard
+1. Average Duration of Stay for Shelters and Transitional Housing is depicted in a bar chart with the duration of stay in years in the y-axis and the unit type in the x-axis. 
+2. Average Duration of Stay for Permanent Housing is depicted in a bar chart with the duration of stay in years in the y-axis and the unit type in the x-axis. The housing units are permanent.
+3. Average Duration of Stay for Rental Housing is depicted in a bar chart with the duration of stay in years in the y-axis and the unit type in the x-axis. The bar charts are subdivided into small multiples by year. 
+4. Reasons for Occupancy Departures are depicted in a bar chart with the number of individuals in the y-axis and the reasons for departure in the x-axis. The bar charts are subdivided into small multiples by year. 
 ![Duration of Stay and Departures](https://github.com/user-attachments/assets/19a2ff6c-5198-43ee-ba8b-a3a48cc96d61)
 
 ## Housing Amenities Dashboard
