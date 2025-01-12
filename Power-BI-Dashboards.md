@@ -158,3 +158,9 @@ and then select "include relationship columns" and press "OK".
 
 # Limitations
 1) The python script visuals cannot be seen in the published report as it uses local python environment to show the visual in the system and it does not have access to python environment when published, so python script visuals are not shown in the published report.
+
+# PowerBI
+
+
+
+
