@@ -159,8 +159,29 @@ and then select "include relationship columns" and press "OK".
 # Limitations
 1) The python script visuals cannot be seen in the published report as it uses local python environment to show the visual in the system and it does not have access to python environment when published, so python script visuals are not shown in the published report.
 
-# PowerBI
+# PowerBI Dashboards - DASH v2 Update Dec 2024
 
+1) Open Microsoft Power BI and open the v2 file "DASH v2 - Project Prototype.pbix". This file is available in the GitHub repository.
+2) The different dashboards are available under the tabs. 
 
+## Demographics Dashboards
+
+Demographics Dashboard 1
+![Demographics 1](https://github.com/user-attachments/assets/cf2e48bb-24e3-4c8d-8f6d-fe30e6fc463f)
+
+Demographics Dashboard 2
+![Demographics 2](https://github.com/user-attachments/assets/ef9d3f89-3c7f-40dc-9b26-24c053912449)
+
+## Housing Market Dashboard
+![Housing Market](https://github.com/user-attachments/assets/3d3d7f18-93f6-4843-8b9a-766938d19f24)
+
+## Housing Status Dashboard
+![Housing Status](https://github.com/user-attachments/assets/19e1446f-a5d9-494d-b9b0-12453cba34a5)
+
+## Duration of Stay and Departures Dashboard
+![Duration of Stay and Departures](https://github.com/user-attachments/assets/19a2ff6c-5198-43ee-ba8b-a3a48cc96d61)
+
+## Housing Amenities Dashboard
+![Housing Amenities](https://github.com/user-attachments/assets/475ea499-0350-43cd-bb0b-510592176458)
 
 
