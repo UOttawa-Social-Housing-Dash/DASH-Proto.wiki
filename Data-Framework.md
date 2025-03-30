@@ -16,6 +16,10 @@ The data framework for the DASH system is designed to centralize and organize so
 
 ### The complete data model for DASH DB v2 is depicted in the image below:
 
+Conceptual Design:
+![drawSQL-image-export-2025-03-29](https://github.com/user-attachments/assets/78cdbb19-3d03-4753-9f7e-6803103ca06e)
+
+Logical Design:
 ![Database Schema copy](https://github.com/user-attachments/assets/47065994-b227-4966-9112-bc0412ba6dd7)
 
 ## An explanation of the related tables and their responsibilities in the DASH DB v2:
