@@ -21,6 +21,8 @@ Conceptual Design:
 
 Logical Design:
 ![Database Schema copy](https://github.com/user-attachments/assets/47065994-b227-4966-9112-bc0412ba6dd7)
+Note: The logical design of v2 is different from the conceptual design due to constraints in the first version. 
+
 
 ## An explanation of the related tables and their responsibilities in the DASH DB v2:
 
