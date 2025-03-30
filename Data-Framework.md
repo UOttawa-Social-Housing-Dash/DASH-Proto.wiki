@@ -193,8 +193,9 @@ As each housing amenity can belong to one or many housing units, the HousingUnit
 As each individual can have one disability support type corresponding to a disability they have. The 'Individual' table should establish a connection to the 'DisabilitySupportType' table using a junction table called 'IndividualDisability'.
 
 **Data Dictionary**
-* disabilitySupportTypeID: Serves as the unique identifier for each record in the DisabilitySupportType table.
-* type: Records each disability support type used by individuals. These values are standard and include, hearing aids, service dog, wheelchair, walker, visual aid, special education, assistive technology, and other. 
+* depReasonID: Serves as the unique identifier for each record in the HousingDeparture table.
+* occupationID: Foreign key that links with a housing occupation, to which a departure is related.
+* depReasonType: Records each departure reason type faced by individuals. These values are standard and include, substance abuse, inability to pay bills, education needs, move to permanent housing, better neighbourhood, inability to pay rent, move to different housing type, job location change, mental health issues, and loss of employment. 
 
 
 
