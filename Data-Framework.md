@@ -23,7 +23,7 @@ The data framework for the DASH system is designed to centralize and organize so
 
 ### Individual Table
 
-![Database Schema copy](https://github.com/user-attachments/assets/d8f905f6-085b-49a1-9309-f661bbbca3f2)
+![Individual](https://github.com/user-attachments/assets/cd8c8f2b-36b4-4c90-ac56-002dcbd180f1)
 
 **Responsibility:** Manages information about individuals.
 
@@ -47,6 +47,8 @@ As each individual can have multiple disabilities and require various types of d
 
 
 ### Household Table
+
+![household](https://github.com/user-attachments/assets/e7b57048-242a-4d12-add8-eca0f87a3c9d)
  
 **Responsibility:** Manages information about households.
 
@@ -60,7 +62,7 @@ This table refers to each family. Each individual in the individual table should
 
 ### HousingApplication Table
 
-![HousingApp](https://github.com/user-attachments/assets/483a11ae-ef1b-4fab-ba63-98b1a12f2a84)
+![housing application](https://github.com/user-attachments/assets/650e538f-3ab6-4a23-9efa-5a779dd20321)
 
 **Responsibility:** Manages housing applications.
 
@@ -80,7 +82,7 @@ This table refers to each family. Each individual in the individual table should
 
 ### HousingRegistry Table
 
-![registry](https://github.com/user-attachments/assets/d78e50d9-3199-42b6-9c93-4db61426d472)
+![housing registry](https://github.com/user-attachments/assets/221e2173-e652-4f90-b1a1-aa82314b6c28)
 
 **Responsibility:** Manages housing registries.
 **Reason for Existence:** To track housing registries associated with housing units and applications.Non-profit housing providers registered with Social housing registry.
@@ -93,7 +95,7 @@ Housing providers can register more than one housing unit.
 
 ### HousingUnit Table
 
-![HousingUnit](https://github.com/user-attachments/assets/af3ddc4a-69a7-47ba-a552-1b766cacb4b8)
+![housing unit](https://github.com/user-attachments/assets/acda08e2-c5f5-48e7-8280-b8120f096a9f)
 
 **Responsibility:** Manages housing units and their attributes.
 
@@ -116,7 +118,7 @@ Housing providers can register more than one housing unit.
 
 ### Occupation Table
 
-![Occupation](https://github.com/user-attachments/assets/4364c680-bfdd-4654-8d51-ba270a8138de)
+![occupation](https://github.com/user-attachments/assets/ac35b821-a71d-491e-adb8-13b7784b59e5)
 
 **Responsibility:** Records occupation details.
 **Reason for Existence:** To store information about individuals' occupations and their association with households and housing units.This table stores information about the allocation of Household IDs to HousingUnit IDs during the period from the start to the end date of occupation.
@@ -138,7 +140,7 @@ Housing providers can register more than one housing unit.
 
 ### IndividualDisability Table 
 
-![Indi disability](https://github.com/user-attachments/assets/ee669c24-6067-4246-93fb-30e90e94cf80)
+![disability](https://github.com/user-attachments/assets/8c1ec219-3a1a-470c-a9d5-f58953826c59)
 
 **Responsibility:** Manages and records disabilities of individuals.
 **Reason for Existence:** To store information about an individual's disabilities, and linking them to specific disability support types.
@@ -154,7 +156,7 @@ As each individual can have multiple disabilities and require various types of d
 
 ### DisabilitySupportType Table 
 
-![Indi disability](https://github.com/user-attachments/assets/ee669c24-6067-4246-93fb-30e90e94cf80)
+![disability support](https://github.com/user-attachments/assets/ac72c012-e2c6-4061-bd1a-bb4751f22785)
 
 **Responsibility:** Manages disability support types of individuals.
 **Reason for Existence:** To store information about an individual's disability support types, linking them to specific disability support types.
@@ -169,8 +171,7 @@ As each individual can have one disability support type corresponding to a disab
 
 ### HousingAmenity Table 
 
-![Amenity](https://github.com/user-attachments/assets/e5456999-759e-4c0a-9a00-af4042d00635)
-
+![housing amenity](https://github.com/user-attachments/assets/a4597c58-b09f-4d71-b083-9c5fae6ea1e4)
 
 **Responsibility:** Manages housing amenities in housing units. 
 **Reason for Existence:** To store information about the housing amenities available in housing units, linking them to housing units.
@@ -185,7 +186,7 @@ As each housing amenity can belong to one or many housing units, the HousingUnit
 
 ### HousingDeparture Table 
 
-![departure](https://github.com/user-attachments/assets/f11fe483-4062-47fb-9361-c55a41b84556)
+![housing departure](https://github.com/user-attachments/assets/59eb7ded-d432-42e8-a04c-92dd9cb28021)
 
 **Responsibility:** Records housing or occupation departures of individuals.
 **Reason for Existence:** To store information about an individual's reason for departure from a housing unit, linking them to occupations.
