@@ -121,6 +121,7 @@ Housing providers can register more than one housing unit.
 ![occupation](https://github.com/user-attachments/assets/ac35b821-a71d-491e-adb8-13b7784b59e5)
 
 **Responsibility:** Records occupation details.
+
 **Reason for Existence:** To store information about individuals' occupations and their association with households and housing units.This table stores information about the allocation of Household IDs to HousingUnit IDs during the period from the start to the end date of occupation.
 
 **Relations**
@@ -143,6 +144,7 @@ Housing providers can register more than one housing unit.
 ![disability](https://github.com/user-attachments/assets/8c1ec219-3a1a-470c-a9d5-f58953826c59)
 
 **Responsibility:** Manages and records disabilities of individuals.
+
 **Reason for Existence:** To store information about an individual's disabilities, and linking them to specific disability support types.
 
 **Relations**
@@ -159,6 +161,7 @@ As each individual can have multiple disabilities and require various types of d
 ![disability support](https://github.com/user-attachments/assets/ac72c012-e2c6-4061-bd1a-bb4751f22785)
 
 **Responsibility:** Manages disability support types of individuals.
+
 **Reason for Existence:** To store information about an individual's disability support types, linking them to specific disability support types.
 
 **Relations**
@@ -174,6 +177,7 @@ As each individual can have one disability support type corresponding to a disab
 ![housing amenity](https://github.com/user-attachments/assets/a4597c58-b09f-4d71-b083-9c5fae6ea1e4)
 
 **Responsibility:** Manages housing amenities in housing units. 
+
 **Reason for Existence:** To store information about the housing amenities available in housing units, linking them to housing units.
 
 **Relations**
@@ -189,6 +193,7 @@ As each housing amenity can belong to one or many housing units, the HousingUnit
 ![housing departure](https://github.com/user-attachments/assets/59eb7ded-d432-42e8-a04c-92dd9cb28021)
 
 **Responsibility:** Records housing or occupation departures of individuals.
+
 **Reason for Existence:** To store information about an individual's reason for departure from a housing unit, linking them to occupations.
 
 **Relations**
@@ -233,7 +238,7 @@ The data framework for the DASH system is designed to centralize and organize so
 
 > **Relations**
 
-> >This table has 2 forien key.householdID (Foreign Key to the "household" table) .registryID (Foreign Key to the "HousingRegistry" table)
+> >This table has 2 foreign key.householdID (Foreign Key to the "household" table). registryID (Foreign Key to the "HousingRegistry" table)
 
 > > > ![image](https://github.com/UOttawa-Social-Housing-Dash/DASH-Proto/assets/133979058/a406893a-b81c-40be-bc32-40f7a6b212e9)
 
