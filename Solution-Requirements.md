@@ -65,3 +65,39 @@ NFR-018 | Data Quality | The system must capture and maintain real-time data for
 NFR-019 | Usability | The system must enable automated, drillable charts and graphs for demographics. 
 NFR-020 | Usability | The system should be easily learnable in less than an hour and aided by visualizations which are self-explanatory with appropriate chart titles, legends, and named axes. 
 
+
+
+
+Req. No. | Category | Subcategory | Requirement
+-- | -- | -- | --
+FR-001 | Registration and Login | User Access | The dashboard must enable decision makers to register using a username, password, and user type (Councilor, Housing Provider, Analyst), along with their full name, contact number, and verified ID by Q3 2025, and allow them to login securely.
+FR-002 | Demographic Information | Age | The dashboard must display individual ages grouped into categories (0-18, 19-34, 35-50, 51-64, 65+, Unknown) by launch date, and update this daily.
+FR-003 | Demographic Information | Marital Status | The dashboard must show marital status using Canadian-standard categories (single, married, separated, common law, widowed), with data refreshed weekly.
+FR-004 | Demographic Information | Gender | The dashboard must report gender data categorized as male, female, non-binary person, in accordance with Canadian standards, with accuracy > 95%.
+FR-005 | Demographic Information | Employment Status | The dashboard should visualize employment status (student, worker, open to work, unemployed, retired) with monthly updates.
+FR-006 | Demographic Information | Disability Status | The dashboard must categorize disability data based on Canadian definitions (e.g., memory, mobility, vision, etc.), ensuring 100% data validation upon entry.
+FR-007 | Demographic Information | Mental Health | The dashboard should include mental health categories (e.g., mood, anxiety, schizophrenia) as defined by Canadian guidelines, with annual updates for accuracy.
+FR-008 | Demographic Information | Origin Location | The dashboard should log each person’s origin (city, province/territory, or country), updating entries within 48 hours of intake.
+FR-009 | Demographic Information | Filters | The dashboard must support filtering by demographic attributes, and must reflect real-time filtered results within 2 seconds of selection.
+FR-010 | Housing | Housed/Unhoused Count | The dashboard must show the number of housed/unhoused individuals per city with monthly aggregation, for better decision making.
+FR-011 | Housing | Retention Rate | The dashboard must display housing retention rate by type, calculated annually using provided formula, with clear visual trendlines for the last 5 years.
+FR-012 | Housing | Amenities Effectiveness | The dashboard must analyze housing amenities and their effectiveness using client data, and update this bi-annually.
+FR-013 | Housing | Accessibility Accommodations | The dashboard must track accommodation types (e.g., hearing aids, assistive tech) with monthly reporting, and ensure alignment with Canadian standards.
+FR-014 | Housing | Duration of Stay | The dashboard must calculate average stay durations in permanent/rental units annually, and show changes year-over-year visually.
+FR-015 | Housing | Eviction Reasons | The dashboard must summarize reasons for losing housing, with counts per reason refreshed monthly.
+FR-016 | Housing | Landlord Information | The dashboard should store landlord details (name, contact, address), with verification for data accuracy semi-annually.
+FR-017 | Housing | Shelter Status | The dashboard must track shelter in/out statuses with occupancy dates updated in real-time.
+FR-018 | Housing | Housing Type and Location | The dashboard must map housing types and locations, with saturation indicators refreshed quarterly.
+FR-019 | Housing | Housing Prices | The dashboard should list unit prices per city for both permanent and rental housing, with updates every 3 months.
+FR-020 | Programs and Services | Client Success | The dashboard should evaluate program success (e.g., reduced substance use, improved well-being) by aggregating post-program ratings semi-annually.
+FR-021 | Programs and Services | Housing Outcome | The dashboard should show household statuses (stable, at-risk, inactive, etc.) and refresh data weekly.
+FR-022 | Programs and Services | Central Service Tracking | The dashboard must track all client-used services in one place updated daily for operational efficiency.
+FR-023 | Programs and Services | Program Analytics | The dashboard should provide analytics for program success (mental, physical, addiction support), with measurable KPIs reviewed quarterly.
+FR-024 | Programs and Services | Financial Data Tracking | The dashboard should collect financial data by organization and category (food, education, etc.), reviewed bi-annually for reporting.
+FR-025 | Housing Info Tracking | Vacancy Tracking | The dashboard must track unit-level vacancies and feed data to a waitlist system in real-time, with vacancy statuses clearly shown.
+FR-026 | Housing Info Tracking | Rent Data | The dashboard should show affordable unit rent data (70–80% of market rent) and market rent comparison updated quarterly.
+FR-027 | Housing Info Tracking | Eligibility Tracking | The dashboard must calculate the number of individuals eligible for supportive housing annually, categorized by application type.
+FR-028 | Housing Info Tracking | Eligibility History | The dashboard must retain annual eligibility records tied to registry ID with complete timestamped interactions.
+FR-029 | Housing Info Tracking | Program KPIs | The dashboard should allow program managers to track KPIs and outcome data, aggregated monthly.
+FR-030 | General | Visualization Standards | Dashboard visualizations should include titles, legends, labeled axes, and readable data labels to ensure clarity and comprehension.
+
