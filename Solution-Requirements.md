@@ -33,33 +33,33 @@ FR-028 | Housing Info Tracking | Eligibility History | The dashboard must retain
 FR-029 | Housing Info Tracking | Program KPIs | The dashboard should allow program managers to track KPIs and outcome data related to client interactions across various programs, aggregated monthly.
 FR-030 | General | Visualization Standards | Dashboard visualizations should include titles, legends, labeled axes, and readable data labels to ensure clarity and comprehension.
 
+
 ## Non-Functional Requirements
 
+Req. No. | Category | Subcategory | Requirement
+-- | -- | -- | --
+NFR-001 | Confidentiality | Data Collection | The system must not capture or use an individual’s Full Name and SIN Number at any time, ensuring complete anonymity of users.
+NFR-002 | Confidentiality | Data Identifiability | The system must ensure that personally identifiable information, including marital status, housing history, eviction reasons, and employment status, remains non-attributable to any individual, with verification mechanisms implemented.
+NFR-003 | Privacy | Data Retention | The system must automatically destroy an individual’s personal data after a period defined by the organization, in compliance with Canadian Privacy Laws. Data retention duration must be configured and reviewed annually. Reference: https://www.canada.ca/en/government/system/digital-government/digital-privacy-playbook/when-keep-delete.html
+NFR-004 | Confidentiality | Data Access Control | Access to sensitive victim information must be limited to a defined group of high-level supervisors, with access control rules configured and reviewed quarterly.
+NFR-005 | Confidentiality | Data Minimization | The system must capture only the minimum necessary data required by funding decision-makers (Municipal, Provincial and Federal Government), with a bi-annual review of data fields to ensure relevance and necessity.
+NFR-006 | Confidentiality | Data Aggregation | The system must display sensitive data (e.g., marital status, housing history, eviction reasons, employment status) in aggregated formats only, starting from the first production release, ensuring non-identifiability of individuals.
+NFR-007 | Confidentiality | Data De-anonymization Prevention | The system must implement technical safeguards (e.g., differential privacy, k-anonymity) to prevent reverse engineering of aggregated data to re-identify individuals, with effectiveness tested bi-annually.
+NFR-008 | Confidentiality | Personally Identifiable Data | The system must not share full birth dates or exact personal dates but may share age ranges or derived ages, with policies reviewed every six months.
+NFR-009 | Consent Management | Consent Collection | The system must collect explicit consent from users to share their data with DASH, with audit-ready consent records maintained and retrievable within 24 hours of request.
+NFR-010 | Security | Data Scope | The system must collect only provincially mandated housing data and no more, validated via monthly field audits.
+NFR-011 | Security | Identity Management | Every system user must have a unique login (username and password) before accessing any individual’s data, enforced via a centralized identity management system.
+NFR-012 | Security | Audit Logging | The system must maintain a secure audit trail capturing who accessed what data and when, with logs retained for at least 2 years.
+NFR-013 | Security | Network Security | The system must restrict access to sensitive data by whitelisting approved IP addresses from trusted physical locations, and enforce network-level controls.
+NFR-014 | Data Quality | Data Cleaning | The system must ensure clean, consistent data by implementing automated data scrubbing tools that correct misspellings, duplicates, and input errors upon data entry and during nightly ETL processes.
+NFR-015 | Data Quality | Data Backup | The system must perform daily automated data backups with verification checks, ensuring backup recovery time objectives (RTO) within 6 hours.
+NFR-016 | Data Quality | Relevant Data Capture | The system must be designed to capture exactly the data attributes required in the database, validated by monthly stakeholder reviews.
+NFR-017 | Data Quality | Data Minimization | The system must avoid storing non-decision-critical data, with irrelevant data fields flagged and deprecated during biannual reviews.
+NFR-018 | Data Quality | Real-Time Data | The system must capture and display real-time data updates, with latency not exceeding 5 seconds, for use in active decision-making environments.
+NFR-019 | Usability | Data Visualization | The system must provide automated, drillable charts and graphs for demographic data, location data and housing data dashboards.
+NFR-020 | Usability | Learnability | The system must be learnable within 1 hour through an onboarding interface with self-explanatory visuals, titled charts, clear legends, and labeled axes, verified through usability testing before final release.
 
 
-
-Req. No. | Category | Requirement 
--- | -- | -- 
-NFR-001 | Confidentiality | An individual’s personal information including Full Name and SIN Number must not be captured and used by the system. Instead, it should maintain anonymity of individuals. 
-NFR-002 | Confidentiality | An individual’s marital status, housing history, eviction reasons, employment status must not be personally identifiable. 
-NFR-003 | Privacy | The system must destroy an individual’s personal data after a specified period as per the Canadian Privacy Laws. The duration of storing and accessing such data should be defined by the organization and purged accordingly. Refer to - https://www.canada.ca/en/government/system/digital-government/digital-privacy-playbook/when-keep-delete.html 
-NFR-004 | Confidentiality | The system must provide access to sensitive data about victims of domestic abuse, only to a specific group of people at the high supervisory level of the organization. Only a small group of people should be able to view and access this information. 
-NFR-005 | Confidentiality | The system must capture only the data that is required for decision makers in Funding entities such as Government (Municipal, Provincial and Federal) and Housing Providers. 
-NFR-006 | Confidentiality | The system must query and display sensitive data such as marital status, housing history, eviction reasons, employment status in an aggregate manner to avoid personal identification of a person. 
-NFR-007 | Confidentiality | The system must not be able to reverse engineer aggregated data to view sensitive individual data. 
-NFR-008 | Confidentiality | The system must not share the data of birth of an individual or a specific date related to the individual’s personal data. The system can instead store and share the age or age ranges of an individual. 
-NFR-009 | Consent Management | An individual must provide consent to share their information or file with the DASH system. The consent should be explicit depending on the data handled. 
-NFR-010 | Security | The system must collect housing data that is only mandated by the province for the purpose of housing individuals. 
-NFR-011 | Security | Each person entering and accessing an individual’s data must have a separate username and password to login and access data. 
-NFR-012 | Security | The system must be able to track who accessed what data and on which date and time, in an audit trail. 
-NFR-013 | Security | The system must add an additional layer of security to be able to access authorized data, by whitelisting own IP addresses from authorized physical locations, networks and computers. 
-NFR-014 | Data Quality | The system must ensure data quality to ensure accurate decision making. This can be achieved by cleaning, scrubbing and transforming information. For example, fix spelling mistakes, missing data, outliers, user input errors, duplicate clients etc. 
-NFR-015 | Data Quality | The system must reduce the loss of data from planned or unplanned events, by maintaining a backup of data every 24 hours. 
-NFR-016 | Data Quality | The system must capture and store the exact data that is required for specific analysis to aid decisions. 
-NFR-017 | Data Quality | The system must not capture and store additional data that do not facilitate decisions. 
-NFR-018 | Data Quality | The system must capture and maintain real-time data for decision-making. 
-NFR-019 | Usability | The system must enable automated, drillable charts and graphs for demographics. 
-NFR-020 | Usability | The system should be easily learnable in less than an hour and aided by visualizations which are self-explanatory with appropriate chart titles, legends, and named axes. 
 
 
 
