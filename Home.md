@@ -3,7 +3,7 @@ Welcome to the **Decisions for Affordable/Social Housing (DASH)** prototype Wiki
 Visit the pages on the right side of the screen for developer and user documentation.
 
 ## Requirements Documentation
-- [Requirements](Requirements) for dashboards
+- [Requirements](Solution-Requirements) for dashboards
 - [Analysis of Existing Systems](Analysis-of-Existing-Systems)
 - [User Personas](User-Personas)
 - [Data Anonymization](Data-Anonymization)
