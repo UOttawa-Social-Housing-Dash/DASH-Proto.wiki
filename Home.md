@@ -6,6 +6,7 @@ Visit the pages on the right side of the screen for developer and user documenta
 - [Requirements](Solution-Requirements) for dashboards
 - [Analysis of Existing Systems](Analysis-of-Existing-Systems)
 - [User Personas](User-Personas)
+- [User Stories](User-Stories)
 - [Data Anonymization](Data-Anonymization)
 - [How to access the data](How-to-access-the-data) from other existing systems
 - See also the open and closed [Issues](../issues)
