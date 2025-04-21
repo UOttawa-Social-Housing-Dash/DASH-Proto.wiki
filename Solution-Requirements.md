@@ -48,10 +48,7 @@ NFR-007 | Privacy & Confidentiality | Data De-anonymization Prevention | The sys
 NFR-008 | Privacy & Confidentiality | Personally Identifiable Data | The system must not store an individual’s exact date of birth in any visualizations, reports or exports. Instead, the system must store and share only the individual’s age range (e.g., Child (0-12), Teen (13-17), Young Adult etc. There must be defined policies for review every six months.
 NFR-009 | Consent Management | Consent Collection | The system must require explicit, granular consent before sharing any individual's personal data with DASH. Users should provide consent via a checkbox, digital signature, or multi-step confirmation before data is shared. Consent logs must be stored for at least 5 years for compliance audits.
 NFR-010 | Security | Data Scope | The system must collect only provincially mandated housing data and no more, validated via monthly field audits.
-NFR-011 | Security | User permissions | The system must enforce role-based access control (RBAC), ensuring that:
-* Every user has a unique login ID.
-* Access permissions are assigned based on predefined roles.
-* Audit logs track user activity, showing who accessed or modified data, stored for at least 2 years.
+NFR-011 | Security | User permissions | The system must enforce role-based access control (RBAC), ensuring that: 1) Every user has a unique login ID. 2) Access permissions are assigned based on predefined roles. 3) Audit logs track user activity, showing who accessed or modified data, stored for at least 2 years.
 NFR-012 | Security | Audit Logging | The system must maintain a secure audit trail capturing who accessed what data and when, with logs retained for at least 2 years.
 NFR-013 | Security | Network Security | The system must restrict access to sensitive data by whitelisting approved IP addresses from trusted physical locations, and enforce network-level controls.
 NFR-014 | Data Quality | Data Cleaning | The system must ensure clean, consistent data by implementing automated data scrubbing tools that correct misspellings, duplicates, and input errors upon data entry and during nightly ETL processes.
