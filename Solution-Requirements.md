@@ -3,10 +3,10 @@
 Req. No. | Category | Subcategory | Requirement
 -- | -- | -- | --
 FR-001 | Registration and Login | User Access | The dashboard must enable decision makers to register using a username, password, and user type (Councilor, Housing Provider, Analyst), along with their full name, contact number, and verified ID by Q3 2025, and allow them to login securely.
-FR-002 | Demographic Information | Age | The dashboard must display individual ages grouped into categories as Child (0-12), Teen (13-17), Young Adult (18-24), Adult (25-49), Older Adult (50-64) Senior (65+), and update this daily.
-FR-003 | Demographic Information | Marital Status | The dashboard must show marital status using Canadian-standard categories (single, married, separated, common law, widowed), with data refreshed weekly. Reference: https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1314707
+FR-002 | Demographic Information | Age | The dashboard must display individual ages grouped into categories as Child (0-12), Teen (13-17), Young Adult (18-24), Adult (25-49), Older Adult (50-64) Senior (65+), and update this weekly.
+FR-003 | Demographic Information | Marital Status | The dashboard must show marital status using Canadian-standard categories (single, married, separated, common law, widowed), with data refreshed every three months. Reference: https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1314707
 FR-004 | Demographic Information | Gender | The dashboard must report gender data categorized as male, female, non-binary person, in accordance with Canadian standards, with 100% accuracy. Reference: https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1326727
-FR-005 | Demographic Information | Employment Status | The dashboard should visualize employment status (student, worker, open to work, unemployed, retired) with monthly updates.
+FR-005 | Demographic Information | Employment Status | The dashboard should visualize employment status (student, worker, open to work, unemployed, retired) with updates every 3 months.
 FR-006 | Demographic Information | Disability Status | The dashboard must categorize disability data based on Canadian definitions (e.g., memory, mobility, vision, etc.), ensuring 100% data validation upon entry.
 FR-007 | Demographic Information | Mental Health | The dashboard should include mental health categories (e.g., mood, anxiety, schizophrenia) as defined by Canadian guidelines, with annual updates for accuracy. Reference: https://www.canada.ca/en/public-health/services/chronic-diseases/mental-illness.html
 FR-008 | Demographic Information | Origin Location | The dashboard should log each person’s origin (city, province/territory, or country), updating entries within 48 hours of intake.
