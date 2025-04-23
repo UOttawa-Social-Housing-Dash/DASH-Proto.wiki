@@ -3,7 +3,7 @@
 Req. No. | Category | Subcategory | Requirement
 -- | -- | -- | --
 FR-001 | Registration and Login | User Access | The dashboard must enable decision makers to register using a username, password, and user type (Councilor, Housing Provider, Analyst), along with their full name, contact number, and verified ID by Q3 2025, and allow them to login securely.
-FR-002 | Demographic Information | Age | The dashboard must display individual ages grouped into categories (0-18, 19-34, 35-50, 51-64, 65+, Unknown) by launch date, and update this daily.
+FR-002 | Demographic Information | Age | The dashboard must display individual ages grouped into categories as Child (0-12), Teen (13-17), Young Adult (18-24), Adult (25-49), Older Adult (50-64) Senior (65+), and update this daily.
 FR-003 | Demographic Information | Marital Status | The dashboard must show marital status using Canadian-standard categories (single, married, separated, common law, widowed), with data refreshed weekly. Reference: https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1314707
 FR-004 | Demographic Information | Gender | The dashboard must report gender data categorized as male, female, non-binary person, in accordance with Canadian standards, with 100% accuracy. Reference: https://www23.statcan.gc.ca/imdb/p3VD.pl?Function=getVD&TVD=1326727
 FR-005 | Demographic Information | Employment Status | The dashboard should visualize employment status (student, worker, open to work, unemployed, retired) with monthly updates.
